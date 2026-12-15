@@ -1,0 +1,365 @@
+{
+ "title": "ByteDance's New 3D Generative AI Arrives",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's your news for Wednesday, December sixteenth.",
+   "show": "Good morning, and welcome to Mono Radio. It's your news for Wednesday, December 16."
+  },
+  {
+   "say": "We have five stories today, all about A I and three D.",
+   "show": "We have five stories today, all about AI and 3D."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were Seed three D three point zero and IntentNet. It's exciting to see A I refining both shapes and print settings.",
+   "show": "Today's highlights were Seed3D 3.0 and IntentNet. It's exciting to see AI refining both shapes and print settings."
+  },
+  {
+   "say": "That's all from Mono Radio. Have a great day out there.",
+   "show": "That's all from Mono Radio. Have a great day out there."
+  }
+ ],
+ "news": [
+  {
+   "label": "Seed3D 3.0 Arrives",
+   "points": [
+    "Up to 4K geometry, 8K textures",
+    "Regenerate part by part",
+    "3D-printed example released"
+   ],
+   "details": [
+    "It supports geometry at up to 4K-equivalent resolution and 8K PBR textures, with five levels of detail to choose from.",
+    "The feature for splitting complex models into parts and regenerating only the ones you select has been improved. The official announcement includes a 3D-printed example of a figure generated on the Ultra setting, showing that text and engraving can be reproduced as mesh."
+   ],
+   "lines": [
+    {
+     "say": "First up is Seed three D three point zero from ByteDance.",
+     "show": "First up is Seed3D 3.0 from ByteDance."
+    },
+    {
+     "say": "It supports up to four K geometry and eight K textures, and you can regenerate a model part by part.",
+     "show": "It supports up to 4K geometry and 8K textures, and you can regenerate a model part by part."
+    },
+    {
+     "say": "What's really fun is that even text and engraving can come out as real shapes.",
+     "show": "What's really fun is that even text and engraving can come out as real shapes."
+    }
+   ],
+   "url": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control",
+   "link": {
+    "url": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control",
+    "title": "Seed News - ByteDance Seed Team",
+    "site": "seed.bytedance.com",
+    "description": "Introducing Seed3D 3.0: Finer Detail, More Control",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Sakana Code Released",
+   "points": [
+    "Core and CLI under Apache 2.0",
+    "Extensible with plugins",
+    "Fugu Max v2 also debuts"
+   ],
+   "details": [
+    "The coding agent's core and CLI are released under Apache 2.0, with a macOS app and a CLI for macOS and Linux now available.",
+    "Tools, control loops and middleware can be changed through plugins, and WebAssembly extensions are supported. It combines multiple models and scored 72.2% on the officially evaluated Terminal-Bench 4.0, though the weights themselves are not released."
+   ],
+   "lines": [
+    {
+     "say": "Next, news from Japan. Sakana A I has released Sakana Code.",
+     "show": "Next, news from Japan. Sakana AI has released Sakana Code."
+    },
+    {
+     "say": "It's a coding agent whose insides you can change with plugins, released under Apache two point zero.",
+     "show": "It's a coding agent whose insides you can change with plugins, released under Apache 2.0."
+    },
+    {
+     "say": "Fugu Max version two has also made its debut.",
+     "show": "Fugu Max v2 has also made its debut."
+    }
+   ],
+   "url": "https://sakana.ai/sakana-code-release/",
+   "link": {
+    "url": "https://sakana.ai/sakana-code-release/",
+    "title": "Sakana AI",
+    "site": "sakana.ai",
+    "description": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+    "image": "https://sakana.ai/assets/home/sakana_ogp.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "OpenAI's \"Skydive\"",
+   "points": [
+    "Control Mac apps by voice",
+    "Over 10x faster operation",
+    "Starts with Pro and Business Premium"
+   ],
+   "details": [
+    "From the ChatGPT macOS app, it can see your screen, and you can tell it by voice or text to click, type and move between apps.",
+    "The official announcement says it operates more than ten times faster than the earlier Computer Use. It is rolling out first to Pro and Business Premium in supported regions, so it is not available on every plan."
+   ],
+   "lines": [
+    {
+     "say": "Now, Skydive from Open A I.",
+     "show": "Now, Skydive from OpenAI."
+    },
+    {
+     "say": "It lets you control Mac apps in real time with your voice.",
+     "show": "It lets you control Mac apps in real time with your voice."
+    },
+    {
+     "say": "Being able to hand off clicking and typing is a new twist.",
+     "show": "Being able to hand off clicking and typing is a new twist."
+    }
+   ],
+   "url": "https://openai.com/index/meet-skydive/",
+   "link": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "title": "Meet Skydive",
+    "site": "OpenAI",
+    "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "Amazing Hand Launches in Japan",
+   "points": [
+    "Four fingers, eight degrees of freedom",
+    "20,302 yen each, tax included",
+    "3D-printed swappable covers"
+   ],
+   "details": [
+    "Each finger is driven by two servos, and all eight servos fit inside the palm.",
+    "Switch Science has started selling the assembly kit, designed by Pollen Robotics, with the XIAO board and power supply sold separately. The resin frame and TPU covers can be swapped by 3D printing them."
+   ],
+   "lines": [
+    {
+     "say": "Here's one for the robot fans.",
+     "show": "Here's one for the robot fans."
+    },
+    {
+     "say": "A four-fingered robot hand called Amazing Hand has gone on sale in Japan.",
+     "show": "A four-fingered robot hand called Amazing Hand has gone on sale in Japan."
+    },
+    {
+     "say": "It's an assembly kit with covers you can swap by three D printing them.",
+     "show": "It's an assembly kit with covers you can swap by 3D printing them."
+    }
+   ],
+   "url": "https://fabscene.com/new/news/switch-science-amazing-hand-open-source-robot-hand-kit/",
+   "link": {
+    "url": "https://fabscene.com/new/news/switch-science-amazing-hand-open-source-robot-hand-kit/",
+    "title": "スイッチサイエンス、4本指のロボットハンド「Amazing Hand」発売 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "スイッチサイエンスは2026年12月14日、Pollen Roboticsが設計を公開している4本指のロボットハンド「Amazing Hand」の組み立てキットを、右手用・左手用とも2万302円（税込）で発売した。サーボ8個を手のひらに収め、8自由度で動く。制御用のXIAOと電源は別に用意する。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-130.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "IntentNet Works Backward from Strength",
+   "points": [
+    "Settings worked out from target strength",
+    "Trained on PLA, PETG and ABS",
+    "Accuracy on unseen conditions unproven"
+   ],
+   "details": [
+    "It searches for infill, wall count, layer height and other settings predicted to meet a target load, and lists them starting with the least material.",
+    "Based on three-point bending tests, a Transformer with about 157 thousand parameters learned how print conditions relate to bending strength. Of the 116 evaluation samples, 110 overlap in conditions with the training data, and the research has not yet been peer reviewed."
+   ],
+   "lines": [
+    {
+     "say": "Last up is a three D printing study.",
+     "show": "Last up is a 3D printing study."
+    },
+    {
+     "say": "IntentNet works backward from the strength you need to suggest slicer settings.",
+     "show": "IntentNet works backward from the strength you need to suggest slicer settings."
+    },
+    {
+     "say": "The idea of cutting down on wasted material is a neat one.",
+     "show": "The idea of cutting down on wasted material is a neat one."
+    }
+   ],
+   "url": "https://www.fabbaloo.com/news/intentnet-tries-to-choose-fff-strength-settings",
+   "link": {
+    "url": "https://www.fabbaloo.com/news/intentnet-tries-to-choose-fff-strength-settings",
+    "title": "IntentNet Tries To Choose FFF Strength Settings « Fabbaloo",
+    "site": "Fabbaloo",
+    "description": "A new research project attempts to turn a failure load requirements into a list of slicer settings.",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/research-intent-driven_strength_optimization_of_fdm_printed_parts_using_experimental_data_and_machine_learning-headline.jpg",
+    "icon": null
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-16",
+ "lang": "en",
+ "seconds": 89.35,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.04,
+   "show": "Good morning, and welcome to Mono Radio. It's your news for Wednesday, December 16.",
+   "part": 0
+  },
+  {
+   "start": 6.29,
+   "end": 9.511,
+   "show": "We have five stories today, all about AI and 3D.",
+   "part": 0
+  },
+  {
+   "start": 10.561,
+   "end": 14.039,
+   "show": "First up is Seed3D 3.0 from ByteDance.",
+   "part": 1
+  },
+  {
+   "start": 14.289,
+   "end": 20.838,
+   "show": "It supports up to 4K geometry and 8K textures, and you can regenerate a model part by part.",
+   "part": 1
+  },
+  {
+   "start": 21.088,
+   "end": 25.781,
+   "show": "What's really fun is that even text and engraving can come out as real shapes.",
+   "part": 1
+  },
+  {
+   "start": 26.831,
+   "end": 31.205,
+   "show": "Next, news from Japan. Sakana AI has released Sakana Code.",
+   "part": 2
+  },
+  {
+   "start": 31.455,
+   "end": 37.641,
+   "show": "It's a coding agent whose insides you can change with plugins, released under Apache 2.0.",
+   "part": 2
+  },
+  {
+   "start": 37.891,
+   "end": 40.963,
+   "show": "Fugu Max v2 has also made its debut.",
+   "part": 2
+  },
+  {
+   "start": 42.013,
+   "end": 43.848,
+   "show": "Now, Skydive from OpenAI.",
+   "part": 3
+  },
+  {
+   "start": 44.098,
+   "end": 47.277,
+   "show": "It lets you control Mac apps in real time with your voice.",
+   "part": 3
+  },
+  {
+   "start": 47.527,
+   "end": 50.62,
+   "show": "Being able to hand off clicking and typing is a new twist.",
+   "part": 3
+  },
+  {
+   "start": 51.67,
+   "end": 53.334,
+   "show": "Here's one for the robot fans.",
+   "part": 4
+  },
+  {
+   "start": 53.584,
+   "end": 58.299,
+   "show": "A four-fingered robot hand called Amazing Hand has gone on sale in Japan.",
+   "part": 4
+  },
+  {
+   "start": 58.549,
+   "end": 62.431,
+   "show": "It's an assembly kit with covers you can swap by 3D printing them.",
+   "part": 4
+  },
+  {
+   "start": 63.481,
+   "end": 65.764,
+   "show": "Last up is a 3D printing study.",
+   "part": 5
+  },
+  {
+   "start": 66.014,
+   "end": 70.238,
+   "show": "IntentNet works backward from the strength you need to suggest slicer settings.",
+   "part": 5
+  },
+  {
+   "start": 70.488,
+   "end": 74.221,
+   "show": "The idea of cutting down on wasted material is a neat one.",
+   "part": 5
+  },
+  {
+   "start": 75.271,
+   "end": 83.805,
+   "show": "Today's highlights were Seed3D 3.0 and IntentNet. It's exciting to see AI refining both shapes and print settings.",
+   "part": 6
+  },
+  {
+   "start": 84.055,
+   "end": 87.297,
+   "show": "That's all from Mono Radio. Have a great day out there.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.561
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.561,
+   "end": 26.831
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.831,
+   "end": 42.013
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 42.013,
+   "end": 51.67
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 51.67,
+   "end": 63.481
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.481,
+   "end": 75.271
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.271,
+   "end": 89.347
+  }
+ ],
+ "made_at": "2026-12-16T06:12:53"
+}
