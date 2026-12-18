@@ -1,0 +1,391 @@
+{
+ "title": "Light-Pointing Project Tracks Nearby Asteroids",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio.",
+   "show": "Good morning, and welcome to Mono Radio."
+  },
+  {
+   "say": "It's Sunday, December thirteenth, and we have five stories for you this morning.",
+   "show": "It's Sunday, December 13, and we have five stories for you this morning."
+  }
+ ],
+ "news": [
+  {
+   "label": "Kakao's Compact Multimodal AI",
+   "points": [
+    "Compact model, 1.53B total",
+    "Speaker ID and transcription",
+    "4-bit version, commercial use OK"
+   ],
+   "details": [
+    "It combines a language model of about 1.29 billion parameters with vision and audio encoders.",
+    "It supports streaming transcription, identifies up to seven speakers, and can call tools from voice input.",
+    "A 4-bit quantized version is also available, and commercial use is allowed under a custom license."
+   ],
+   "lines": [
+    {
+     "say": "Let's start with Kakao, from South Korea.",
+     "show": "Let's start with Kakao, from South Korea."
+    },
+    {
+     "say": "They've released a small AI that understands images, audio, and text.",
+     "show": "They've released a small AI that understands images, audio, and text."
+    },
+    {
+     "say": "I love that it can even tell different speakers apart.",
+     "show": "I love that it can even tell different speakers apart."
+    }
+   ],
+   "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/5112669c1f031c13c2e648c23fdaaa6e33ad88e3/README.md",
+   "link": {
+    "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/5112669c1f031c13c2e648c23fdaaa6e33ad88e3/README.md",
+    "title": "README.md · kakaocorp/kanana-2-o-1.3b at 5112669",
+    "site": "huggingface.co",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kakaocorp/kanana-2-o-1.3b.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "NeXus 2026.1 Is Here",
+   "points": [
+    "Snow, sand, liquid in one sim",
+    "Same engine as the C4D version",
+    "Requires Blender 4.3 or later"
+   ],
+   "details": [
+    "The new MPM solver lets you combine liquids, snow, sand, elastic bodies, metal, and more in a single simulation.",
+    "The calculation engines for the Cinema 4D and Blender versions have been unified.",
+    "You need a compatible GPU with at least 4 gigabytes of VRAM, and on macOS it uses Metal 3."
+   ],
+   "lines": [
+    {
+     "say": "Next up, some news for Blender fans.",
+     "show": "Next up, some news for Blender fans."
+    },
+    {
+     "say": "The full release of NeXus can now simulate snow, sand, and liquid all at once.",
+     "show": "The full release of NeXus can now simulate snow, sand, and liquid all at once."
+    },
+    {
+     "say": "That should open up a lot of new possibilities for visual creators.",
+     "show": "That should open up a lot of new possibilities for visual creators."
+    }
+   ],
+   "url": "https://insydium.ltd/news/latest-news/insydium-nexus-2026-1/",
+   "link": {
+    "url": "https://insydium.ltd/news/latest-news/insydium-nexus-2026-1/",
+    "title": "INSYDIUM LTD | INSYDIUM NeXus 2026.1",
+    "site": "insydium.ltd",
+    "description": null,
+    "image": null,
+    "icon": "https://insydium.ltd/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "A Light That Points to Asteroids",
+   "points": [
+    "Aims light at the closest asteroid",
+    "Raspberry Pi and two-axis motors",
+    "Base shows name and distance"
+   ],
+   "details": [
+    "It calculates the direction of the asteroid closest to Earth from orbital data and aims an orange LED beam at it.",
+    "Using GPS and two stepper motors, it narrows the beam spread to about 0.5 degrees.",
+    "The base displays the asteroid's name, distance, speed, and collision risk, and it moves to the next target once the asteroid sinks below the horizon."
+   ],
+   "lines": [
+    {
+     "say": "Now for something from the world of DIY electronics.",
+     "show": "Now for something from the world of DIY electronics."
+    },
+    {
+     "say": "A new project keeps a light pointed at an asteroid passing close to Earth.",
+     "show": "A new project keeps a light pointed at an asteroid passing close to Earth."
+    },
+    {
+     "say": "It runs on a Raspberry Pi and a pair of motors.",
+     "show": "It runs on a Raspberry Pi and a pair of motors."
+    },
+    {
+     "say": "Turning data from space into light is such a lovely idea.",
+     "show": "Turning data from space into light is such a lovely idea."
+    }
+   ],
+   "url": "https://rootkid.me/works/a-close-approach",
+   "link": {
+    "url": "https://rootkid.me/works/a-close-approach",
+    "title": "A Close Approach (2026)",
+    "site": "rootkid.me",
+    "description": "A kinetic light sculpture that aims a narrow beam of amber light, in real time, at the asteroid passing nearest to Earth.",
+    "image": "https://img.snaplink.dev/341c0c5da4/?w=1200&h=630",
+    "icon": null
+   }
+  },
+  {
+   "label": "3D-Printed Station Platform Design",
+   "points": [
+    "Refuge space for people who fall",
+    "Printed in a factory, built on site",
+    "Full-scale load tests next"
+   ],
+   "details": [
+    "They are studying a structure with legs that spread outward, creating a refuge space if someone falls onto the tracks.",
+    "This approach adapts more easily to curved sections and different platform sizes.",
+    "The outline design is done, and full-scale load tests are planned next. Which stations will get it, and when, hasn't been decided."
+   ],
+   "lines": [
+    {
+     "say": "From Japan, here's a story about 3D printing.",
+     "show": "From Japan, here's a story about 3D printing."
+    },
+    {
+     "say": "JR West has designed a station platform with a refuge space for people who fall onto the tracks.",
+     "show": "JR West has designed a station platform with a refuge space for people who fall onto the tracks."
+    },
+    {
+     "say": "The parts are printed in a factory and assembled on site.",
+     "show": "The parts are printed in a factory and assembled on site."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000056935.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000020.000056935.html",
+    "title": "セレンディクス、世界初の3Dプリンターによる駅プラットホームの実現に向けて検討に着手",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "セレンディクス株式会社のプレスリリース（2026年12月11日 10時00分）セレンディクス、世界初の3Dプリンターによる駅プラットホームの実現に向けて検討に着手",
+    "image": "https://prcdn.freetls.fastly.net/release_image/56935/20/56935-20-cc9b7b47d2c995c3db7bba11af19f023-1672x941.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Lychee Slicer 8.0.7",
+   "points": [
+    "Huge OBJ files load 14x faster",
+    "Batch export of multiple models",
+    "Old Windows build was tampered with"
+   ],
+   "details": [
+    "The speed figure comes from the developer's own measurements.",
+    "It also adds automatic fixing of conflicts between supports, and saves your scene before a crash.",
+    "The Windows version 8.0.5, distributed from November 30 to December 3, was tampered with. The current download is safe."
+   ],
+   "lines": [
+    {
+     "say": "And finally, a story for resin printing.",
+     "show": "And finally, a story for resin printing."
+    },
+    {
+     "say": "The new Lychee Slicer loads large files fourteen times faster.",
+     "show": "The new Lychee Slicer loads large files fourteen times faster."
+    },
+    {
+     "say": "But an older Windows version was distributed in a tampered form, so please be careful.",
+     "show": "But an older Windows version was distributed in a tampered form, so please be careful."
+    }
+   ],
+   "url": "https://lychee.co/changelogs/lychee-slicer-8-0-7",
+   "link": {
+    "url": "https://lychee.co/changelogs/lychee-slicer-8-0-7",
+    "title": "Lychee Slicer 8.0.7",
+    "site": "lychee.co",
+    "description": "Lychee Slicer 8.0.7 saves you time from import to export. You can now export several models in one click, Lychee remembers your raft settings for each shape, and your scene is saved automatically befo",
+    "image": "https://strapi.mango3d.net/uploads/slicer_8_changelog_0ceb43aabc.jpg",
+    "icon": "https://lychee.co/static/metas/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Our pick today is the project that points a light toward an asteroid.",
+   "show": "Our pick today is the project that points a light toward an asteroid."
+  },
+  {
+   "say": "I loved the idea of turning space data into light.",
+   "show": "I loved the idea of turning space data into light."
+  },
+  {
+   "say": "Have a lovely Sunday. This was Mono Radio.",
+   "show": "Have a lovely Sunday. This was Mono Radio."
+  }
+ ],
+ "highlight": 2,
+ "format": "monoradio/news-1",
+ "date": "2026-12-13",
+ "lang": "en",
+ "seconds": 86.18,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 3.139,
+   "show": "Good morning, and welcome to Mono Radio.",
+   "part": 0
+  },
+  {
+   "start": 3.389,
+   "end": 7.719,
+   "show": "It's Sunday, December 13, and we have five stories for you this morning.",
+   "part": 0
+  },
+  {
+   "start": 8.769,
+   "end": 11.116,
+   "show": "Let's start with Kakao, from South Korea.",
+   "part": 1
+  },
+  {
+   "start": 11.366,
+   "end": 15.697,
+   "show": "They've released a small AI that understands images, audio, and text.",
+   "part": 1
+  },
+  {
+   "start": 15.947,
+   "end": 18.699,
+   "show": "I love that it can even tell different speakers apart.",
+   "part": 1
+  },
+  {
+   "start": 19.749,
+   "end": 21.882,
+   "show": "Next up, some news for Blender fans.",
+   "part": 2
+  },
+  {
+   "start": 22.132,
+   "end": 27.188,
+   "show": "The full release of NeXus can now simulate snow, sand, and liquid all at once.",
+   "part": 2
+  },
+  {
+   "start": 27.438,
+   "end": 31.257,
+   "show": "That should open up a lot of new possibilities for visual creators.",
+   "part": 2
+  },
+  {
+   "start": 32.307,
+   "end": 35.421,
+   "show": "Now for something from the world of DIY electronics.",
+   "part": 3
+  },
+  {
+   "start": 35.671,
+   "end": 39.831,
+   "show": "A new project keeps a light pointed at an asteroid passing close to Earth.",
+   "part": 3
+  },
+  {
+   "start": 40.081,
+   "end": 42.876,
+   "show": "It runs on a Raspberry Pi and a pair of motors.",
+   "part": 3
+  },
+  {
+   "start": 43.126,
+   "end": 46.646,
+   "show": "Turning data from space into light is such a lovely idea.",
+   "part": 3
+  },
+  {
+   "start": 47.696,
+   "end": 50.683,
+   "show": "From Japan, here's a story about 3D printing.",
+   "part": 4
+  },
+  {
+   "start": 50.933,
+   "end": 57.077,
+   "show": "JR West has designed a station platform with a refuge space for people who fall onto the tracks.",
+   "part": 4
+  },
+  {
+   "start": 57.327,
+   "end": 60.42,
+   "show": "The parts are printed in a factory and assembled on site.",
+   "part": 4
+  },
+  {
+   "start": 61.47,
+   "end": 63.881,
+   "show": "And finally, a story for resin printing.",
+   "part": 5
+  },
+  {
+   "start": 64.131,
+   "end": 68.163,
+   "show": "The new Lychee Slicer loads large files fourteen times faster.",
+   "part": 5
+  },
+  {
+   "start": 68.413,
+   "end": 73.255,
+   "show": "But an older Windows version was distributed in a tampered form, so please be careful.",
+   "part": 5
+  },
+  {
+   "start": 74.305,
+   "end": 77.996,
+   "show": "Our pick today is the project that points a light toward an asteroid.",
+   "part": 6
+  },
+  {
+   "start": 78.246,
+   "end": 81.126,
+   "show": "I loved the idea of turning space data into light.",
+   "part": 6
+  },
+  {
+   "start": 81.376,
+   "end": 84.128,
+   "show": "Have a lovely Sunday. This was Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.769
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.769,
+   "end": 19.749
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 19.749,
+   "end": 32.307
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 32.307,
+   "end": 47.696
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 47.696,
+   "end": 61.47
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.47,
+   "end": 74.305
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 74.305,
+   "end": 86.178
+  }
+ ],
+ "made_at": "2026-12-13T06:12:59"
+}

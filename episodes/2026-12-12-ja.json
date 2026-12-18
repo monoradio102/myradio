@@ -1,0 +1,371 @@
+{
+ "title": "樹脂と銅配線を一緒に造形、ファラダイク登場",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十二日土曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月12日土曜日の朝のニュースです。"
+  },
+  {
+   "say": "今日はAIとスリーディーの話題を五本お届けします。",
+   "show": "今日はAIと3Dの話題を5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "GPT-6.3 Astra発表",
+   "points": [
+    "動画・音声を直接理解",
+    "長時間の自律作業に対応",
+    "API価格は据え置き"
+   ],
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "lines": [
+    {
+     "say": "まずはAIから、オープンエーアイがジーピーティーシックスポイントスリー、アストラを発表です。",
+     "show": "まずはAIから、OpenAIがGPT-6.3 Astraを発表です。"
+    },
+    {
+     "say": "音声や映像の動きを直接読めて、設計や基板の配線も得意になりました。",
+     "show": "音声や映像の動きを直接読めて、設計や基板の配線も得意になりました。"
+    },
+    {
+     "say": "長時間の自律作業もできます。",
+     "show": "長時間の自律作業もできます。"
+    }
+   ],
+   "details": [
+    "新モデルは音声と映像の動きを直接解析でき、機械設計やPCB配置・配線、3Dモデルからの製図にも改善が報告されています。",
+    "CodexとResponses APIにPersistent modeが入り、APIのベータ版では1ターン最大24時間を指定できます。",
+    "100万トークン当たり入力8ドル、出力40ドルのままです。評価は開発元の公表値で、製造前の検証は必要です。"
+   ],
+   "link": {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "title": "Introducing GPT‑6.3 Astra",
+    "site": "OpenAI",
+    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "ZAYA1.5-8B-Diffusion",
+   "points": [
+    "総8.8B・活性1.3Bの小型モデル",
+    "最大2.1倍のデコード速度",
+    "Apache 2.0で重みを公開"
+   ],
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "lines": [
+    {
+     "say": "続いてザイフィラのザヤ、八ビーディフュージョンです。",
+     "show": "続いてZyphraのZAYA1.5-8B-Diffusionです。"
+    },
+    {
+     "say": "同じ答えのまま、最大二・一倍の速さで文章を作ります。",
+     "show": "同じ答えのまま、最大2.1倍の速さで文章を作ります。"
+    },
+    {
+     "say": "コーディング向けにも期待ですね。",
+     "show": "コーディング向けにも期待ですね。"
+    }
+   ],
+   "details": [
+    "拡散方式で複数トークンの候補を作り、自己回帰で検証する処理を同じ重み・同じフォワードパスで行います。",
+    "自己回帰のみと同じ出力分布を保ったままの数字です。B200 1基の単一リクエストで約1,200トークン/秒と報告されています。",
+    "SWE-bench Verifiedは61.1%で、vLLMにも対応しています。速度はB200での測定値です。"
+   ],
+   "link": {
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "title": "ZAYA1.5-8B-Diffusion | Zyphra",
+    "site": "Zyphra",
+    "description": "ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters.",
+    "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop",
+    "icon": null
+   }
+  },
+  {
+   "label": "樹脂と銅配線を一体造形",
+   "points": [
+    "Voron V2.4を改造した試作機",
+    "配線の抵抗が約半分に低下",
+    "PLA絶縁層を挟む2層配線"
+   ],
+   "url": "https://faradaic-printer.netlify.app/",
+   "lines": [
+    {
+     "say": "ここからはものづくり、樹脂と銅配線を一緒に作るファラダイクです。",
+     "show": "ここからはものづくり、樹脂と銅配線を一緒に作るFaradaicです。"
+    },
+    {
+     "say": "ボロン改造機が、ヘッドを切り替えながら造形します。",
+     "show": "Voron改造機が、ヘッドを切り替えながら造形します。"
+    },
+    {
+     "say": "ただ抵抗はまだ高めで、試作段階ですね。",
+     "show": "ただ抵抗はまだ高めで、試作段階ですね。"
+    }
+   ],
+   "details": [
+    "樹脂押出機、導電塗料用エアブラシ、液体ポンプ、銅めっきヘッドを切り替えて造形します。",
+    "55mmの配線で125Ωから65.2Ω、29mmでは74.7Ωから40.3Ωに下がりました。",
+    "2層配線の導通も確認されています。ただし抵抗は通常のPCB銅配線より大幅に高く、実用回路の代替にはまだ遠いです。"
+   ],
+   "link": {
+    "url": "https://faradaic-printer.netlify.app/",
+    "title": "Faradaic Printer — Copper circuits on 3D-printed parts",
+    "site": "faradaic-printer.netlify.app",
+    "description": "The complete machine, toolheads, process recordings and circuit measurements.",
+    "image": "https://faradaic-printer.netlify.app/assets/00-cover-machine-wide.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Kanekata v1.3ベータ",
+   "points": [
+    "3DスキャンをFusion形状に",
+    "偏差表示とSTEP出力",
+    "商用利用も無料"
+   ],
+   "url": "https://github.com/cadman86/Kanekata#standout-features",
+   "lines": [
+    {
+     "say": "次はカネカタ。",
+     "show": "次はKanekata。"
+    },
+    {
+     "say": "スリーディースキャンを、寸法を直せるフュージョンの形状にする無料ツールです。",
+     "show": "3Dスキャンを、寸法を直せるFusionの形状にする無料ツールです。"
+    },
+    {
+     "say": "商用利用も無料で、手作業の手間が減りそうですね。",
+     "show": "商用利用も無料で、手作業の手間が減りそうですね。"
+    }
+   ],
+   "details": [
+    "STL・PLY・OBJを読み込み、平面・円筒・穴などを抽出して、寸法を後から変更できるスケッチや履歴付き形状に変換します。",
+    "CADとの偏差を±0.05mmを境に表示します。ただしこれは表示の基準で、精度保証ではありません。",
+    "Windows 10/11のx64でローカル動作します。ソースコードは非公開で、ベータ版かつインストーラーは未署名です。"
+   ],
+   "link": {
+    "url": "https://github.com/cadman86/Kanekata#standout-features",
+    "title": "GitHub - cadman86/Kanekata: Free, offline reverse-engineering co-pilot for Autodesk Fusion: 3D scan to native, editable CAD. Your scans never leave your PC.",
+    "site": "GitHub",
+    "description": "Free, offline reverse-engineering co-pilot for Autodesk Fusion: 3D scan to native, editable CAD. Your scans never leave your PC. - cadman86/Kanekata",
+    "image": "https://repository-images.githubusercontent.com/1486767228/cd134523-3944-435f-8d59-233200cff8d4",
+    "icon": null
+   }
+  },
+  {
+   "label": "卓上金属3Dプリンタ展示",
+   "points": [
+    "SnowPodが日本初展示",
+    "200Wレーザーで金属粉末を溶融",
+    "最小積層ピッチ30µm"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000294.000030909.html",
+   "lines": [
+    {
+     "say": "最後は卓上の金属スリーディープリンター、スノーポッドです。",
+     "show": "最後は卓上の金属3Dプリンター、SnowPodです。"
+    },
+    {
+     "say": "日本初展示が決まり、十二月十五日に名古屋、十八日に大阪で体験会があります。",
+     "show": "日本初展示が決まり、12月15日に名古屋、18日に大阪で体験会があります。"
+    },
+    {
+     "say": "金属粉末をレーザーで溶かして造形します。",
+     "show": "金属粉末をレーザーで溶かして造形します。"
+    }
+   ],
+   "details": [
+    "APPLE TREEが、12月15日の名古屋と18日の大阪の体験会で展示すると発表しました。",
+    "SLM方式で、本体は360×360×660mmです。",
+    "公称レーザースポット径は約40µmです。国内価格・納期や量産実績は未確認で、設置・防火・換気条件の確認が必須です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000294.000030909.html",
+    "title": "卓上型SLM金属3Dプリンター「SnowPod」の日本初披露が決定",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "APPLE TREE 株式会社のプレスリリース（2026年12月11日 11時00分）卓上型SLM金属3Dプリンター「SnowPod」の日本初披露が決定",
+    "image": "https://prcdn.freetls.fastly.net/release_image/30909/294/30909-294-a35dbc10d7c65d06e337693d214dd68f-1280x720.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、樹脂と導電経路を一台で作るファラダイクでした。",
+   "show": "今日の注目は、樹脂と導電経路を一台で作るFaradaicでした。"
+  },
+  {
+   "say": "それでは、よい土曜日を。ものラジオでした。",
+   "show": "それでは、よい土曜日を。ものラジオでした。"
+  }
+ ],
+ "highlight": 2,
+ "format": "monoradio/news-1",
+ "date": "2026-12-12",
+ "lang": "ja",
+ "seconds": 85.0,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.006,
+   "show": "おはようございます、ものラジオです。12月12日土曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 6.256,
+   "end": 9.503,
+   "show": "今日はAIと3Dの話題を5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.553,
+   "end": 16.308,
+   "show": "まずはAIから、OpenAIがGPT-6.3 Astraを発表です。",
+   "part": 1
+  },
+  {
+   "start": 16.558,
+   "end": 22.173,
+   "show": "音声や映像の動きを直接読めて、設計や基板の配線も得意になりました。",
+   "part": 1
+  },
+  {
+   "start": 22.423,
+   "end": 24.509,
+   "show": "長時間の自律作業もできます。",
+   "part": 1
+  },
+  {
+   "start": 25.559,
+   "end": 28.574,
+   "show": "続いてZyphraのZAYA1.5-8B-Diffusionです。",
+   "part": 2
+  },
+  {
+   "start": 28.824,
+   "end": 33.267,
+   "show": "同じ答えのまま、最大2.1倍の速さで文章を作ります。",
+   "part": 2
+  },
+  {
+   "start": 33.517,
+   "end": 35.405,
+   "show": "コーディング向けにも期待ですね。",
+   "part": 2
+  },
+  {
+   "start": 36.455,
+   "end": 40.793,
+   "show": "ここからはものづくり、樹脂と銅配線を一緒に作るFaradaicです。",
+   "part": 3
+  },
+  {
+   "start": 41.043,
+   "end": 44.603,
+   "show": "Voron改造機が、ヘッドを切り替えながら造形します。",
+   "part": 3
+  },
+  {
+   "start": 44.853,
+   "end": 48.158,
+   "show": "ただ抵抗はまだ高めで、試作段階ですね。",
+   "part": 3
+  },
+  {
+   "start": 49.208,
+   "end": 50.249,
+   "show": "次はKanekata。",
+   "part": 4
+  },
+  {
+   "start": 50.499,
+   "end": 55.093,
+   "show": "3Dスキャンを、寸法を直せるFusionの形状にする無料ツールです。",
+   "part": 4
+  },
+  {
+   "start": 55.343,
+   "end": 59.124,
+   "show": "商用利用も無料で、手作業の手間が減りそうですね。",
+   "part": 4
+  },
+  {
+   "start": 60.174,
+   "end": 64.001,
+   "show": "最後は卓上の金属3Dプリンター、SnowPodです。",
+   "part": 5
+  },
+  {
+   "start": 64.251,
+   "end": 70.923,
+   "show": "日本初展示が決まり、12月15日に名古屋、18日に大阪で体験会があります。",
+   "part": 5
+  },
+  {
+   "start": 71.173,
+   "end": 74.037,
+   "show": "金属粉末をレーザーで溶かして造形します。",
+   "part": 5
+  },
+  {
+   "start": 75.087,
+   "end": 79.704,
+   "show": "今日の注目は、樹脂と導電経路を一台で作るFaradaicでした。",
+   "part": 6
+  },
+  {
+   "start": 79.954,
+   "end": 82.945,
+   "show": "それでは、よい土曜日を。ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.553
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.553,
+   "end": 25.559
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.559,
+   "end": 36.455
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.455,
+   "end": 49.208
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.208,
+   "end": 60.174
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 60.174,
+   "end": 75.087
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.087,
+   "end": 84.995
+  }
+ ],
+ "made_at": "2026-12-12T06:11:50"
+}

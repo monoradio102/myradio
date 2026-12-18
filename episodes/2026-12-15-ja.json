@@ -1,0 +1,379 @@
+{
+ "title": "音声AIと液晶HDMI、自前で動かす一日",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十五日火曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月15日火曜日の朝のニュースです。"
+  },
+  {
+   "say": "今日は五本、さっそくいきましょう。",
+   "show": "今日は5本、さっそくいきましょう。"
+  }
+ ],
+ "news": [
+  {
+   "label": "DeepSeek V4.1 Flash",
+   "points": [
+    "並列ツール呼び出しで時短",
+    "OSWorld V2.1が83.3に向上",
+    "重み公開、料金は据え置き"
+   ],
+   "url": "https://api-docs.deepseek.com/news/news261214/",
+   "lines": [
+    {
+     "say": "まずは中国から、ディープシークの新バージョン。",
+     "show": "まずは中国から、DeepSeekの新バージョン。"
+    },
+    {
+     "say": "ツールの同時呼び出しで、パソコン操作や長い作業が強くなりました。",
+     "show": "ツールの同時呼び出しで、パソコン操作や長い作業が強くなりました。"
+    },
+    {
+     "say": "重みも公開で、料金は据え置きです。",
+     "show": "重みも公開で、料金は据え置きです。"
+    }
+   ],
+   "details": [
+    "並列ツール呼び出しによって、複雑な作業の完了時間を短縮した新バージョンです。",
+    "開発元の評価では、Terminal-Bench 4.1が39.2から61.1、OSWorld V2.1が74.9から83.3に向上しました。",
+    "重みも公開され、既存APIのモデル名と料金は据え置きです。"
+   ],
+   "link": {
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | DeepSeek API Docs",
+    "site": "api-docs.deepseek.com",
+    "description": "🚀 DeepSeek-V4.1-Flash-1214 is here!",
+    "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Fish Audio 音声AI公開",
+   "points": [
+    "相づちと割り込みを区別",
+    "320msごとに交代を判定",
+    "日本語を含む10言語で評価"
+   ],
+   "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+   "lines": [
+    {
+     "say": "続いては音声エーアイで、フィッシュオーディオが重みを公開しました。",
+     "show": "続いては音声AIで、Fish Audioが重みを公開しました。"
+    },
+    {
+     "say": "相づちと割り込みを聞き分けるのが面白いところ。",
+     "show": "相づちと割り込みを聞き分けるのが面白いところ。"
+    },
+    {
+     "say": "日本語を含む十言語で評価されています。",
+     "show": "日本語を含む10言語で評価されています。"
+    }
+   ],
+   "details": [
+    "文字起こしを介さず音声から応答やツール呼び出しを生成し、相づちと割り込みを区別します。",
+    "総35B・活性3Bの音声推論モデルと、320msごとに会話の交代を判定するATDモデルを公開しました。",
+    "日本語を含む10言語でATDを評価しており、クラウド版はOpenAI Realtime互換のWebSocket APIを備えます。"
+   ],
+   "link": {
+    "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+    "title": "Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent",
+    "site": "fish.audio",
+    "description": "Building a real-time voice agent that holds up on a live phone call comes down to two things working in lockstep: hearing what the caller actually said—names, a",
+    "image": "https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69",
+    "icon": "https://fish.audio/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Substance Designer 16.1",
+   "points": [
+    "MaterialXで書き出し",
+    "Illustratorのaiを読み込み",
+    "ノードグラフの外観を刷新"
+   ],
+   "url": "https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/release-notes/version-16-1",
+   "lines": [
+    {
+     "say": "お次はスリーディー制作、サブスタンススリーディーデザイナーの更新です。",
+     "show": "お次は3D制作、Substance 3D Designerの更新です。"
+    },
+    {
+     "say": "マテリアルエックスの書き出しと、イラストレーター連携が加わりました。",
+     "show": "MaterialXの書き出しと、Illustrator連携が加わりました。"
+    },
+    {
+     "say": "素材を使い回しやすくなりそう。",
+     "show": "素材を使い回しやすくなりそう。"
+    }
+   ],
+   "details": [
+    "MaterialX形式の.mtlxファイルとテクスチャ一式を書き出せるようになりました。",
+    "Illustratorの.aiファイルを画像リソースとして読み込み、元ファイルの変更を自動反映します。",
+    "ノードグラフの外観や検索も刷新されました。"
+   ],
+   "link": {
+    "url": "https://community.adobe.com/announcements-48/substance-3d-designer-16-1-is-here-with-a-refreshed-graph-and-illustrator-import-1659636",
+    "title": "Substance 3D Designer 16.1 is here, with a refreshed graph and Illustrator import | Community",
+    "site": "community.adobe.com",
+    "description": "We’ve just released Substance 3D Designer 16.1! This brings a refreshed, more colorful graph, along with changes that make it easier to read and follow, as well as native support for Illustrator files",
+    "image": "https://uploads-us-west-2.insided.com/adobedme-en/attachment/1440x640/d0b4e175-a983-4fc2-8d93-b636a91d1c02_thumb.png",
+    "icon": null,
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/release-notes/version-16-1",
+    "title": "Version 16.1 | Adobe Substance 3D Designer",
+    "site": "experienceleague.adobe.com",
+    "description": "Review release notes for Substance 3D Designer version 16.1 to learn about new features, improvements, and bug fixes.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "VirtualLcd HDMI",
+   "points": [
+    "SPI液晶をHDMIに変換",
+    "ST7789やILI9341に対応",
+    "GPL-3.0でコード公開"
+   ],
+   "url": "https://github.com/TomaszOp/VirtualLCDhdmi#what-it-does",
+   "lines": [
+    {
+     "say": "電子工作からは、イーエスピーサンジュウニの小さな液晶をエイチディーエムアイに映す仕組み。",
+     "show": "電子工作からは、ESP32の小さな液晶をHDMIに映す仕組み。"
+    },
+    {
+     "say": "アールピーツーサンサンゴーゼロが液晶のふりをするので、元のプログラムはそのままです。",
+     "show": "RP2350が液晶のふりをするので、元のプログラムはそのままです。"
+    },
+    {
+     "say": "展示や動画撮影に便利ですね。",
+     "show": "展示や動画撮影に便利ですね。"
+    }
+   ],
+   "details": [
+    "RP2350がSPI液晶コントローラーをエミュレートし、ファームウェアを変えずにHDMIへ映像を出力します。",
+    "640×480または720×480の60Hz出力、拡大、回転が可能です。",
+    "HDMI/DVI出力用ハードウェアが必要で、入力画面は最大320×480が対象です。"
+   ],
+   "link": {
+    "url": "https://github.com/TomaszOp/VirtualLCDhdmi#what-it-does",
+    "title": "GitHub - TomaszOp/VirtualLCDhdmi: VirtualLcd HDMI turns an RP2350 board into a virtual SPI display. Connect it to the LCD pins of any microcontroller (ESP32, ST",
+    "site": "GitHub",
+    "description": "VirtualLcd HDMI turns an RP2350 board into a virtual SPI display. Connect it to the LCD pins of any microcontroller (ESP32, STM32, RP2040, …) and the picture that the program draws on its \"LCD...",
+    "image": "https://opengraph.githubassets.com/0aadbd85bcff3c25a273c70a10dfbab99f6352995316c61c284836ff7c9cc0ce/TomaszOp/VirtualLCDhdmi",
+    "icon": null
+   }
+  },
+  {
+   "label": "EOS HELIOR 国内販売",
+   "points": [
+    "造形領域700×380×580mm",
+    "後処理負担を最大80%削減",
+    "TCT Japanで展示予定"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000022.000103715.html",
+   "lines": [
+    {
+     "say": "最後は産業用のスリーディープリンター、イーオーエスのヘリオールが国内販売開始です。",
+     "show": "最後は産業用の3Dプリンター、EOSのHELIORが国内販売開始です。"
+    },
+    {
+     "say": "大きな造形領域で、後処理の手間を減らせるとメーカーは言っています。",
+     "show": "大きな造形領域で、後処理の手間を減らせるとメーカーは言っています。"
+    },
+    {
+     "say": "十二月十六日からのティーシーティージャパンで展示予定ですよ。",
+     "show": "12月16日からのTCT Japanで展示予定ですよ。"
+    }
+   ],
+   "details": [
+    "70W CO₂レーザー3本を備えた大型のSLS樹脂3Dプリンターです。",
+    "粉末を敷くローラーの回転と移動速度を個別調整でき、メーカーは後処理負担を最大80%削減できるとしています。",
+    "12月16〜18日のTCT Japanで造形サンプルが展示される予定です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000103715.html",
+    "title": "新型樹脂3Dプリンター「EOS HELIOR」の国内販売を開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社NTTデータザムテクノロジーズのプレスリリース（2026年12月14日 13時00分）新型樹脂3Dプリンター「EOS HELIOR」の国内販売を開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/103715/22/103715-22-ee75241351f3afbde508bf0de233ef2e-600x400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、音声対話を自前で動かす話と、小さな液晶を大画面で見る話です。",
+   "show": "今日の注目は、音声対話を自前で動かす話と、小さな液晶を大画面で見る話です。"
+  },
+  {
+   "say": "ものラジオでした、また明日。",
+   "show": "ものラジオでした、また明日。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-15",
+ "lang": "ja",
+ "seconds": 87.62,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.018,
+   "show": "おはようございます、ものラジオです。12月15日火曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 6.268,
+   "end": 8.435,
+   "show": "今日は5本、さっそくいきましょう。",
+   "part": 0
+  },
+  {
+   "start": 9.485,
+   "end": 12.592,
+   "show": "まずは中国から、DeepSeekの新バージョン。",
+   "part": 1
+  },
+  {
+   "start": 12.842,
+   "end": 17.331,
+   "show": "ツールの同時呼び出しで、パソコン操作や長い作業が強くなりました。",
+   "part": 1
+  },
+  {
+   "start": 17.581,
+   "end": 20.329,
+   "show": "重みも公開で、料金は据え置きです。",
+   "part": 1
+  },
+  {
+   "start": 21.379,
+   "end": 25.497,
+   "show": "続いては音声AIで、Fish Audioが重みを公開しました。",
+   "part": 2
+  },
+  {
+   "start": 25.747,
+   "end": 28.971,
+   "show": "相づちと割り込みを聞き分けるのが面白いところ。",
+   "part": 2
+  },
+  {
+   "start": 29.221,
+   "end": 31.992,
+   "show": "日本語を含む10言語で評価されています。",
+   "part": 2
+  },
+  {
+   "start": 33.042,
+   "end": 37.554,
+   "show": "お次は3D制作、Substance 3D Designerの更新です。",
+   "part": 3
+  },
+  {
+   "start": 37.804,
+   "end": 42.189,
+   "show": "MaterialXの書き出しと、Illustrator連携が加わりました。",
+   "part": 3
+  },
+  {
+   "start": 42.439,
+   "end": 44.49,
+   "show": "素材を使い回しやすくなりそう。",
+   "part": 3
+  },
+  {
+   "start": 45.54,
+   "end": 51.62,
+   "show": "電子工作からは、ESP32の小さな液晶をHDMIに映す仕組み。",
+   "part": 4
+  },
+  {
+   "start": 51.87,
+   "end": 57.358,
+   "show": "RP2350が液晶のふりをするので、元のプログラムはそのままです。",
+   "part": 4
+  },
+  {
+   "start": 57.608,
+   "end": 59.833,
+   "show": "展示や動画撮影に便利ですね。",
+   "part": 4
+  },
+  {
+   "start": 60.883,
+   "end": 66.347,
+   "show": "最後は産業用の3Dプリンター、EOSのHELIORが国内販売開始です。",
+   "part": 5
+  },
+  {
+   "start": 66.597,
+   "end": 71.353,
+   "show": "大きな造形領域で、後処理の手間を減らせるとメーカーは言っています。",
+   "part": 5
+  },
+  {
+   "start": 71.603,
+   "end": 75.651,
+   "show": "12月16日からのTCT Japanで展示予定ですよ。",
+   "part": 5
+  },
+  {
+   "start": 76.701,
+   "end": 83.303,
+   "show": "今日の注目は、音声対話を自前で動かす話と、小さな液晶を大画面で見る話です。",
+   "part": 6
+  },
+  {
+   "start": 83.553,
+   "end": 85.569,
+   "show": "ものラジオでした、また明日。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.485
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.485,
+   "end": 21.379
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 21.379,
+   "end": 33.042
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 33.042,
+   "end": 45.54
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 45.54,
+   "end": 60.883
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 60.883,
+   "end": 76.701
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 76.701,
+   "end": 87.619
+  }
+ ],
+ "made_at": "2026-12-15T06:11:59"
+}

@@ -1,0 +1,350 @@
+{
+ "title": "Gemini Helium Arrives, and a Microcontroller Speaks Japanese",
+ "opening": [
+  {
+   "say": "Good morning, this is Mono Radio. It's Saturday morning, December nineteenth.",
+   "show": "Good morning, this is Mono Radio. It's Saturday morning, December 19."
+  },
+  {
+   "say": "We have five stories for you today.",
+   "show": "We have five stories for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were Koyori T T S Nano and Gemini Helium.",
+   "show": "Today's highlights were Koyori-TTS Nano and Gemini Helium."
+  },
+  {
+   "say": "That was Mono Radio. Have a great weekend!",
+   "show": "That was Mono Radio. Have a great weekend!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Gemini Helium Released",
+   "points": [
+    "Over 40% fewer output tokens",
+    "Plugins for four robotics areas",
+    "Jig design and grasping checked together"
+   ],
+   "details": [
+    "It reportedly cuts output tokens by more than 40% compared with the earlier Hydrogen. API pricing is $1.50 per million input tokens and $7.50 per million output tokens.",
+    "Antigravity gained plugins for robot control, MuJoCo simulation, hardware design, and human-robot interaction.",
+    "A worked example was also shared that checks jig design and grasping motion together and outputs STL and 3MF files."
+   ],
+   "lines": [
+    {
+     "say": "First up, Google. Gemini Helium has arrived, along with new plugins for robot design.",
+     "show": "First up, Google. Gemini Helium has arrived, along with new plugins for robot design."
+    },
+    {
+     "say": "There's a shared example that checks jig design and grasping together, and even outputs S T L files.",
+     "show": "A shared example checks jig design and grasping together, and even outputs STL files."
+    },
+    {
+     "say": "It feels like we're getting closer to checking that something works before you three D print it.",
+     "show": "We're getting closer to checking that something works before you 3D print it."
+    }
+   ],
+   "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+   "link": {
+    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity- Google Developers Blog",
+    "site": "developers.googleblog.com",
+    "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.",
+    "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+    "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "GPT-Live-1.2 Announced",
+   "points": [
+    "Audio and video processed together",
+    "Camera video and screen sharing",
+    "Adjustable timing for when AI speaks"
+   ],
+   "details": [
+    "It is a full-duplex video model that can hold a conversation while processing audio and video at the same time.",
+    "Eligible paid ChatGPT plans can use phone camera video and screen sharing, and the API supports live video input.",
+    "A new speech_eagerness parameter lets you adjust when the AI starts speaking."
+   ],
+   "lines": [
+    {
+     "say": "Next, OpenAI. G P T Live one point two is a model that can understand video while it talks.",
+     "show": "Next, OpenAI. GPT-Live-1.2 is a model that understands video while it talks."
+    },
+    {
+     "say": "I love that you can chat while it watches your phone's camera.",
+     "show": "I love that you can chat while it watches your phone's camera."
+    },
+    {
+     "say": "You can even adjust when it starts speaking.",
+     "show": "You can even adjust when it starts speaking."
+    }
+   ],
+   "url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
+   "link": {
+    "url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
+    "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介",
+    "site": "OpenAI",
+    "description": "GPT-Live-1.2 により、ChatGPT と OpenAI API が全二重ビデオに対応しました。共有された映像を見ながら、リアルタイムで話を聞き、応答できます。",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "Koyori-TTS Nano",
+   "points": [
+    "Japanese speech on an ESP32-S3 alone",
+    "One second of audio in about 0.44 seconds",
+    "Kana input, up to 64 phonemes"
+   ],
+   "details": [
+    "It is an offline Japanese speech synthesis engine that combines an acoustic model with digital signal processing.",
+    "On an AtomS3 Lite without PSRAM, static RAM for the whole measurement firmware came to 89.1 KiB.",
+    "Free text input on the microcontroller must be written in kana, up to 64 phonemes per sentence."
+   ],
+   "lines": [
+    {
+     "say": "Third, one made in Japan. Koyori T T S Nano synthesizes Japanese on an E S P thirty-two S three all by itself.",
+     "show": "Third, one made in Japan. Koyori-TTS Nano speaks Japanese on an ESP32-S3 by itself."
+    },
+    {
+     "say": "The appeal is that it can talk without any network connection.",
+     "show": "The appeal is that it can talk without any network connection."
+    },
+    {
+     "say": "Real-time speech on a microcontroller is pretty amazing.",
+     "show": "Real-time speech on a microcontroller is pretty amazing."
+    }
+   ],
+   "url": "https://github.com/yossy79/Koyori-TTS-Nano#合成速度",
+   "link": {
+    "url": "https://github.com/yossy79/Koyori-TTS-Nano#合成速度",
+    "title": "GitHub - yossy79/Koyori-TTS-Nano: ESP32-S3などのマイコンで動く軽量な日本語音声合成エンジン。ネット接続なしで音声を合成でき、ブラウザでも試せます。",
+    "site": "GitHub",
+    "description": "ESP32-S3などのマイコンで動く軽量な日本語音声合成エンジン。ネット接続なしで音声を合成でき、ブラウザでも試せます。 - yossy79/Koyori-TTS-Nano",
+    "image": "https://opengraph.githubassets.com/e9c1a9bfa6013317fdf1bae7731b3eadd4916d6cd73f5f503e316b228e0f4c17/yossy79/Koyori-TTS-Nano",
+    "icon": null
+   }
+  },
+  {
+   "label": "Blender Lazy Path",
+   "points": [
+    "Edit move keys in the 3D view",
+    "Paths color-coded by speed",
+    "30 easing types"
+   ],
+   "details": [
+    "This add-on lets you edit movement keyframes for objects and pose bones directly in the 3D view.",
+    "Paths and ghost displays are color-coded by speed, and changes update the regular F-curves in real time.",
+    "It supports Blender 4.2 through 5.3, with a regular price of $39."
+   ],
+   "lines": [
+    {
+     "say": "Next, a Blender add-on called Lazy Path. You can edit motion paths and speed right in the three D view.",
+     "show": "Next, a Blender add-on called Lazy Path. Edit motion paths and speed right in the 3D view."
+    },
+    {
+     "say": "It looks like an intuitive way to fine-tune your timing.",
+     "show": "It looks like an intuitive way to fine-tune your timing."
+    }
+   ],
+   "url": "https://superhivemarket.com/products/path?num=7&src=new_and_rising",
+   "link": {
+    "url": "https://superhivemarket.com/products/path?num=7&src=new_and_rising",
+    "title": "Lazy Path – Animate Speed in 3D. No Graph Editor.",
+    "site": "Superhive (formerly Blender Market)",
+    "description": "Animate speed right in the 3D View. See m/s on every key, drag to change timing, and get smooth motion without touching the Graph Editor.",
+    "image": "https://assets.superhivemarket.com/store/product/276931/image/xlarge-7c00bf2355df26f475d4a063d592cdf2.jpeg",
+    "icon": "https://assets.superhivemarket.com/site_assets/images/favicon/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Pixel Pump 2",
+   "points": [
+    "Placement shown via KiCad link",
+    "Supports parts down to 0402 size",
+    "$449 backer price"
+   ],
+   "details": [
+    "It works with Boardfactory, which shows part placement positions on screen from KiCad or Altium board data.",
+    "It supports USB-C power and foot pedal control, and a storage magazine for tape parts is also planned.",
+    "Shipping is scheduled for the end of August 2027."
+   ],
+   "lines": [
+    {
+     "say": "Last, something for the electronics fans. Pixel Pump 2 is a pick-up tool that helps with hand-soldered surface mount work.",
+     "show": "Last, for electronics fans: Pixel Pump 2 helps with hand-assembled surface mount work."
+    },
+    {
+     "say": "Having part positions show up on screen is a really neat touch.",
+     "show": "Having part positions show up on screen is a really neat touch."
+    }
+   ],
+   "url": "https://fabscene.com/new/news/robins-tools-pixel-pump-2-crowd-supply-pcb-hand-assembly/",
+   "link": {
+    "url": "https://fabscene.com/new/news/robins-tools-pixel-pump-2-crowd-supply-pcb-hand-assembly/",
+    "title": "ドイツの開発者、部品の位置を示す約7万3000円の基板実装ツールをクラファン開始 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "ドイツのRobins Toolsが、基板に部品を手作業で載せる作業を助ける吸着ツール「Pixel Pump 2」のクラウドファンディングをCrowd Supplyで始めた。PCソフトが次に置く部品と位置を示し、ボタンかペダルで次の部品に進む。本体は449ドル（約7万3000円）で、発送は2027年8月の予定。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-167.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-19",
+ "lang": "en",
+ "seconds": 88.91,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.336,
+   "show": "Good morning, this is Mono Radio. It's Saturday morning, December 19.",
+   "part": 0
+  },
+  {
+   "start": 5.586,
+   "end": 7.527,
+   "show": "We have five stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 8.577,
+   "end": 14.209,
+   "show": "First up, Google. Gemini Helium has arrived, along with new plugins for robot design.",
+   "part": 1
+  },
+  {
+   "start": 14.459,
+   "end": 20.433,
+   "show": "A shared example checks jig design and grasping together, and even outputs STL files.",
+   "part": 1
+  },
+  {
+   "start": 20.683,
+   "end": 25.355,
+   "show": "We're getting closer to checking that something works before you 3D print it.",
+   "part": 1
+  },
+  {
+   "start": 26.405,
+   "end": 33.082,
+   "show": "Next, OpenAI. GPT-Live-1.2 is a model that understands video while it talks.",
+   "part": 2
+  },
+  {
+   "start": 33.332,
+   "end": 36.447,
+   "show": "I love that you can chat while it watches your phone's camera.",
+   "part": 2
+  },
+  {
+   "start": 36.697,
+   "end": 38.894,
+   "show": "You can even adjust when it starts speaking.",
+   "part": 2
+  },
+  {
+   "start": 39.944,
+   "end": 48.776,
+   "show": "Third, one made in Japan. Koyori-TTS Nano speaks Japanese on an ESP32-S3 by itself.",
+   "part": 3
+  },
+  {
+   "start": 49.026,
+   "end": 52.119,
+   "show": "The appeal is that it can talk without any network connection.",
+   "part": 3
+  },
+  {
+   "start": 52.369,
+   "end": 55.783,
+   "show": "Real-time speech on a microcontroller is pretty amazing.",
+   "part": 3
+  },
+  {
+   "start": 56.833,
+   "end": 63.403,
+   "show": "Next, a Blender add-on called Lazy Path. Edit motion paths and speed right in the 3D view.",
+   "part": 4
+  },
+  {
+   "start": 63.653,
+   "end": 66.448,
+   "show": "It looks like an intuitive way to fine-tune your timing.",
+   "part": 4
+  },
+  {
+   "start": 67.498,
+   "end": 75.05,
+   "show": "Last, for electronics fans: Pixel Pump 2 helps with hand-assembled surface mount work.",
+   "part": 5
+  },
+  {
+   "start": 75.3,
+   "end": 78.905,
+   "show": "Having part positions show up on screen is a really neat touch.",
+   "part": 5
+  },
+  {
+   "start": 79.955,
+   "end": 84.094,
+   "show": "Today's highlights were Koyori-TTS Nano and Gemini Helium.",
+   "part": 6
+  },
+  {
+   "start": 84.344,
+   "end": 86.861,
+   "show": "That was Mono Radio. Have a great weekend!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.577
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.577,
+   "end": 26.405
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.405,
+   "end": 39.944
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 39.944,
+   "end": 56.833
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 56.833,
+   "end": 67.498
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 67.498,
+   "end": 79.955
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 79.955,
+   "end": 88.911
+  }
+ ],
+ "made_at": "2026-12-19T06:13:22"
+}
