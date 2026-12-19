@@ -1,0 +1,340 @@
+{
+ "title": "金属3Dプリントに9色アルマイト登場",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十日、日曜日の朝ですね。",
+   "show": "おはようございます、ものラジオです。12月20日、日曜日の朝ですね。"
+  },
+  {
+   "say": "今日は、金属スリーディープリントから国産エーアイまで、ニュースを五本お届けします。",
+   "show": "今日は、金属3Dプリントから国産AIまで、ニュースを5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "金属3Dプリントに9色アルマイト",
+   "points": [
+    "JLC3DPが9色のアルマイト開始",
+    "つやあり・つや消しを選択可",
+    "色むらや未処理部分に注意"
+   ],
+   "url": "https://jlc3dp.com/help/article/aluminum-anodizing-service",
+   "lines": [
+    {
+     "say": "まずは金属スリーディープリントの話題。ジェイエルシースリーディーピーが、アルミ部品に九色のアルマイト処理を始めました。",
+     "show": "まずは金属3Dプリントの話題。JLC3DPが、アルミ部品に9色のアルマイト処理を始めました。"
+    },
+    {
+     "say": "つやありとつや消しがあって、一個から注文できるんです。",
+     "show": "つやありとつや消しがあって、1個から注文できるんです。"
+    }
+   ],
+   "details": [
+    "SLM方式で造形した6061アルミ合金部品に、9色のアルマイト処理を指定できるようになりました。",
+    "各色につやありとつや消しがあり、1個から注文できます。",
+    "酸化皮膜は通常8〜25µmで、深い止まり穴や治具の接触部分には色むらや未処理部分が出ることがあります。"
+   ],
+   "link": {
+    "url": "https://jlc3dp.com/help/article/aluminum-anodizing-service",
+    "title": "Aluminum Anodizing Service: Colors & Finishes",
+    "site": "jlc3dp.com",
+    "description": "Explore JLC3DP's aluminum anodizing service. 9 Aluminum anodizing colors and matte or glossy finishes. Learn about design limitations and color variation.",
+    "image": "https://jlc3dp.com/logo-og.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "国産LLM Noetraの利用申請",
+   "points": [
+    "110BとMoE 226B-A20B",
+    "学習済み重みの申請を受付",
+    "国内の非商用に限定"
+   ],
+   "url": "https://www.nedo.go.jp/news/press/AA5_101993.html",
+   "lines": [
+    {
+     "say": "続いては国産のエーアイ。ノエトラの大規模言語モデルが二種類発表されて、利用申請が始まりました。",
+     "show": "続いては国産のAI。Noetraの大規模言語モデルが2種類発表されて、利用申請が始まりました。"
+    },
+    {
+     "say": "ただ、使えるのは国内の法人や団体の非商用に限られます。",
+     "show": "ただ、使えるのは国内の法人や団体の非商用に限られます。"
+    }
+   ],
+   "details": [
+    "FRONTiaプロジェクトの初成果として、110Bの通常モデルと総226B・活性20BのMoEモデルが発表されました。",
+    "学習済み重みの提供申請を12月18日から受け付けており、12月22日に成果報告会を予定しています。",
+    "利用は国内法人・団体の非商用目的に限られ、一般向けの自由な重み公開ではありません。"
+   ],
+   "link": {
+    "url": "https://businessnetwork.jp/article/39190/",
+    "title": "ソフトバンクらが主導するノエトラ、1100億・2260億パラメーターの国産LLMを開発｜BUSINESS NETWORK",
+    "site": "BUSINESS NETWORK",
+    "description": null,
+    "image": "https://businessnetwork.jp/wp-content/uploads/2026/12/1-15.jpg",
+    "icon": null,
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.nedo.go.jp/news/press/AA5_101993.html",
+    "title": "AIロボットやフィジカルAIを見据えた国産マルチモーダル基盤モデルの実現に向けた第一歩として、大規模言語モデルを開発しました | ニュース | NEDO",
+    "site": "www.nedo.go.jp",
+    "description": "NEDOと経済産業省が推進する「FRONTiaプロジェクト」において、Noetra株式会社が1100億・2260億パラメーターの大規模言語モデルを開発しました。モデルの利用申請受付を開始するとともに、2026年12月22日に成果報告会を開催します。",
+    "image": null,
+    "icon": "https://www.nedo.go.jp/content/800059315.png"
+   }
+  },
+  {
+   "label": "Meta Muse Image 2/Video 2",
+   "points": [
+    "参照画像から動画を生成",
+    "720pで4〜30秒の音声付き",
+    "画像は複数参照・部分編集"
+   ],
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+   "lines": [
+    {
+     "say": "お次は動画生成。メタが、ミューズイメージツーとミューズビデオツーを発表しました。",
+     "show": "お次は動画生成。Metaが、Muse Image 2とMuse Video 2を発表しました。"
+    },
+    {
+     "say": "参照画像から、音声つきで最長三十秒の動画が作れます。",
+     "show": "参照画像から、音声つきで最長30秒の動画が作れます。"
+    }
+   ],
+   "details": [
+    "動画モデルはテキスト・画像・映像・音声を入力にでき、既存クリップの延長や編集にも対応します。",
+    null,
+    "画像モデルは複数の参照画像や部分編集に対応しています。"
+   ],
+   "link": {
+    "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+    "title": "Start creating with Muse Image 2 and Muse Video 2",
+    "site": "Meta Model API",
+    "description": "Built to work together, Muse Image 2 and Muse Video 2 help you and your coding agent create the look you want and bring it to life with motion and sound.",
+    "image": "https://dev.meta.ai/media/1026",
+    "icon": "https://dev.meta.ai/favicon.ico?favicon.0__pei86aoyzg.ico"
+   }
+  },
+  {
+   "label": "M5Stack Cardputer UNO Q",
+   "points": [
+    "UNO Qを携帯端末にするキット",
+    "LinuxとSTM32U585を併用",
+    "2027年第2四半期に出荷予定"
+   ],
+   "url": "https://shop.m5stack.com/blogs/news/m5stack-introduces-cardputer-x-arduino%C2%AE-uno%E2%84%A2-q-waitlist-now-open",
+   "lines": [
+    {
+     "say": "電子工作ファンにはこちら。エムファイブスタックが、カードピューターユーノキューを発表しました。",
+     "show": "電子工作ファンにはこちら。M5Stackが、Cardputer UNO Qを発表しました。"
+    },
+    {
+     "say": "リナックスが動くプロセッサーとマイコンを積んだ、キーボードつきの携帯端末です。",
+     "show": "Linuxが動くプロセッサーとマイコンを積んだ、キーボードつきの携帯端末です。"
+    },
+    {
+     "say": "出荷は来年の第二四半期の予定です。",
+     "show": "出荷は来年の第2四半期の予定です。"
+    }
+   ],
+   "details": [
+    "46キーのキーボード、1.9インチ液晶、8MPカメラ、マイク、スピーカー、電池が付きます。",
+    "2.0GHzの4コアLinuxプロセッサーとSTM32U585を併用し、同梱版はRAM 2GB・eMMC 16GBです。",
+    "2027年第1四半期に予約、第2四半期に出荷予定で、価格は未発表です。"
+   ],
+   "link": {
+    "url": "https://shop.m5stack.com/blogs/news/m5stack-introduces-cardputer-x-arduino%C2%AE-uno%E2%84%A2-q-waitlist-now-open",
+    "title": "M5Stack Introduces Cardputer x Arduino® UNO™ Q, Waitlist Now Open",
+    "site": "M5Stack-Store",
+    "description": "Dec 18, 2026 — M5Stack has opened the waitlist for Cardputer x Arduino® UNO™ Q, a pocket computer that combines M5Stack's Cardputer hardware with the Arduino® UNO™ Q development board. Pre-orders open",
+    "image": "http://shop.m5stack.com/cdn/shop/articles/banner_final_1200x1200.jpg?v=1797566390",
+    "icon": null
+   }
+  },
+  {
+   "label": "CO₂で数秒で固まる樹脂",
+   "points": [
+    "約2秒で分子集合体が成長",
+    "常温・常圧・無触媒で合成",
+    "加熱で再成形・原料回収"
+   ],
+   "url": "https://www.riken.jp/press/2026/20261218_1/index.html",
+   "lines": [
+    {
+     "say": "最後は新素材。理研と東大が、二酸化炭素で数秒のうちに固まるプラスチックを開発しました。",
+     "show": "最後は新素材。理研と東大が、CO₂で数秒のうちに固まるプラスチックを開発しました。"
+    },
+    {
+     "say": "加熱で再成形できて、原料も再利用できるそうですよ。",
+     "show": "加熱で再成形できて、原料も再利用できるそうですよ。"
+    }
+   ],
+   "details": [
+    "多価アミンと多価グアニジンの混合物にCO₂を加えると、溶液中で約2秒で分子集合体が急成長します。",
+    null,
+    "多くの材料で、加熱による再成形や原料の回収・再利用が確認されました。"
+   ],
+   "link": {
+    "url": "https://www.riken.jp/press/2026/20261218_1/index.html",
+    "title": "二酸化炭素から「超分子プラスチック」を高速合成",
+    "site": "www.riken.jp",
+    "description": "理研は、低速の大強度ヘリウムイオンビームに対して、少量のフッ化物ガスを加えるだけで、ビームを効率よく輸送する方法を開発しました。この方法を使って、ヘリウム2価イオン（He2+）ビーム強度をこれまでの手法より倍増させることができました。",
+    "image": "https://www.riken.jp/medialibrary/riken/pr/press/2026/20261218_1/20261218_1_twitter.png",
+    "icon": "https://www.riken.jp/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、アルマイト仕上げの金属スリーディープリント。小ロットでも製品らしい金属筐体が作れます。",
+   "show": "今日の注目は、アルマイト仕上げの金属3Dプリント。小ロットでも製品らしい金属筐体が作れます。"
+  },
+  {
+   "say": "それでは、よい日曜日を。ものラジオでした。",
+   "show": "それでは、よい日曜日を。ものラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-20",
+ "lang": "ja",
+ "seconds": 89.88,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.018,
+   "show": "おはようございます、ものラジオです。12月20日、日曜日の朝ですね。",
+   "part": 0
+  },
+  {
+   "start": 6.268,
+   "end": 11.872,
+   "show": "今日は、金属3Dプリントから国産AIまで、ニュースを5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 12.922,
+   "end": 20.824,
+   "show": "まずは金属3Dプリントの話題。JLC3DPが、アルミ部品に9色のアルマイト処理を始めました。",
+   "part": 1
+  },
+  {
+   "start": 21.074,
+   "end": 24.681,
+   "show": "つやありとつや消しがあって、1個から注文できるんです。",
+   "part": 1
+  },
+  {
+   "start": 25.731,
+   "end": 32.89,
+   "show": "続いては国産のAI。Noetraの大規模言語モデルが2種類発表されて、利用申請が始まりました。",
+   "part": 2
+  },
+  {
+   "start": 33.14,
+   "end": 37.455,
+   "show": "ただ、使えるのは国内の法人や団体の非商用に限られます。",
+   "part": 2
+  },
+  {
+   "start": 38.505,
+   "end": 44.097,
+   "show": "お次は動画生成。Metaが、Muse Image 2とMuse Video 2を発表しました。",
+   "part": 3
+  },
+  {
+   "start": 44.347,
+   "end": 48.755,
+   "show": "参照画像から、音声つきで最長30秒の動画が作れます。",
+   "part": 3
+  },
+  {
+   "start": 49.805,
+   "end": 55.478,
+   "show": "電子工作ファンにはこちら。M5Stackが、Cardputer UNO Qを発表しました。",
+   "part": 4
+  },
+  {
+   "start": 55.728,
+   "end": 60.925,
+   "show": "Linuxが動くプロセッサーとマイコンを積んだ、キーボードつきの携帯端末です。",
+   "part": 4
+  },
+  {
+   "start": 61.175,
+   "end": 63.818,
+   "show": "出荷は来年の第2四半期の予定です。",
+   "part": 4
+  },
+  {
+   "start": 64.868,
+   "end": 71.784,
+   "show": "最後は新素材。理研と東大が、CO₂で数秒のうちに固まるプラスチックを開発しました。",
+   "part": 5
+  },
+  {
+   "start": 72.034,
+   "end": 76.035,
+   "show": "加熱で再成形できて、原料も再利用できるそうですよ。",
+   "part": 5
+  },
+  {
+   "start": 77.085,
+   "end": 84.465,
+   "show": "今日の注目は、アルマイト仕上げの金属3Dプリント。小ロットでも製品らしい金属筐体が作れます。",
+   "part": 6
+  },
+  {
+   "start": 84.715,
+   "end": 87.834,
+   "show": "それでは、よい日曜日を。ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.922
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.922,
+   "end": 25.731
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.731,
+   "end": 38.505
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 38.505,
+   "end": 49.805
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.805,
+   "end": 64.868
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 64.868,
+   "end": 77.085
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.085,
+   "end": 89.884
+  }
+ ],
+ "made_at": "2026-12-20T06:12:21"
+}
