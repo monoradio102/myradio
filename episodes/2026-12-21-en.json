@@ -1,0 +1,370 @@
+{
+ "title": "FlipTrack: A Mechanical Display That Shares Its Drive",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Monday morning, December twenty first.",
+   "show": "Good morning, and welcome to Mono Radio. It's Monday morning, December 21."
+  },
+  {
+   "say": "Today we have five stories from the worlds of A I, three D printing, and electronics.",
+   "show": "Today we have five stories from the worlds of AI, 3D printing, and electronics."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Our highlights today were Flip Track, a display that shares its drive, and Piaf, built with A I from design all the way to manufacturing.",
+   "show": "Our highlights: FlipTrack, a display that shares its drive, and Piaf, built with AI."
+  },
+  {
+   "say": "Have a wonderful day, everyone. This was Mono Radio.",
+   "show": "Have a wonderful day, everyone. This was Mono Radio."
+  }
+ ],
+ "news": [
+  {
+   "label": "Meta Muse Glimmer 1.5",
+   "points": [
+    "30B model for images and video",
+    "One million tokens in 32GB RAM",
+    "Works with llama.cpp and vLLM"
+   ],
+   "details": [
+    "Meta has released a 30B dense model that accepts image and video input, under the Apache 2.0 license.",
+    "With INT4 and NVFP4 quantized versions and a 4-bit KV cache, Meta says it can handle one million tokens in 32GB of RAM.",
+    "It also supports SGLang and more, which widens the options for local coding agents and image recognition apps."
+   ],
+   "lines": [
+    {
+     "say": "Let's start with Meta, and some news about A I you can run at home.",
+     "show": "Let's start with Meta, and some news about AI you can run at home."
+    },
+    {
+     "say": "Meta has released a thirty billion parameter model that can read images and video, under the Apache two point zero license.",
+     "show": "Meta released a 30B model that reads images and video, under Apache 2.0."
+    },
+    {
+     "say": "There are quantized versions too, and they say it can handle one million tokens in thirty two gigabytes of memory.",
+     "show": "Quantized versions can reportedly handle one million tokens in 32GB of memory."
+    }
+   ],
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "link": {
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+    "site": "Meta AI Research",
+    "description": "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.",
+    "image": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp",
+    "icon": null
+   }
+  },
+  {
+   "label": "AI-Designed Air Quality Monitor",
+   "points": [
+    "Board and case designed with AI",
+    "Built in 15 days for about 718 euros",
+    "Connector orientation error fixed"
+   ],
+   "details": [
+    "The air quality monitor Piaf was built using Gemini and Antigravity.",
+    "Costs for five boards, two enclosures and more came to about 718 euros. It uses an ESP32 and a 4.26 inch e-paper display.",
+    "The contact direction of the e-paper connector was wrong, but the physical board was modified to finish the build."
+   ],
+   "lines": [
+    {
+     "say": "Next, an electronics project made together with A I.",
+     "show": "Next, an electronics project made together with AI."
+    },
+    {
+     "say": "An air quality monitor called Piaf was designed with A I, and a prototype came together in just fifteen days.",
+     "show": "An air quality monitor called Piaf was designed with AI and prototyped in 15 days."
+    },
+    {
+     "say": "The connector was facing the wrong way, but the board was fixed and the project was finished.",
+     "show": "The connector faced the wrong way, but the board was fixed and finished."
+    }
+   ],
+   "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+   "link": {
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "title": "My first hardware project in Shenzhen",
+    "site": "livingmechanisms.com",
+    "description": "I gave myself 15 days to build an air quality monitor before flying back to France. I’d never designed a PCB or used CAD, so my plan was to “vibe code” the whole thing.",
+    "image": "https://livingmechanisms.com/share.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "FlipTrack Mechanical Display",
+   "points": [
+    "441 pixels with nine solenoids",
+    "ESP32-S3 and a single motor",
+    "CAD, PCB and firmware released"
+   ],
+   "details": [
+    "Each 3D-printed pixel is flipped, column by column, by nine solenoids on a belt-driven carriage.",
+    "Text, pictures and a clock can be shown from a browser.",
+    "CAD files, KiCad boards and firmware are public. Noise and scaling up remain challenges."
+   ],
+   "lines": [
+    {
+     "say": "Now for a three D printing project called Flip Track.",
+     "show": "Now for a 3D printing project called FlipTrack."
+    },
+    {
+     "say": "It's a mechanical display that flips four hundred forty one pixels using just nine solenoids.",
+     "show": "It's a mechanical display that flips 441 pixels using just nine solenoids."
+    },
+    {
+     "say": "I love the idea of sharing the drive instead of adding parts to every single pixel.",
+     "show": "I love the idea of sharing the drive instead of adding parts to every pixel."
+    }
+   ],
+   "url": "https://github.com/griffotron/FlipTrack#introduction",
+   "link": {
+    "url": "https://github.com/griffotron/FlipTrack#introduction",
+    "title": "GitHub - griffotron/FlipTrack",
+    "site": "GitHub",
+    "description": "Contribute to griffotron/FlipTrack development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/0673e97ea68442a6f01e4c46711fcf2efca7d66127c4897ce0e768cb9c8d1565/griffotron/FlipTrack",
+    "icon": null
+   }
+  },
+  {
+   "label": "12 Hours of Flight on Laser Power",
+   "points": [
+    "Powers a drone over 100 m away",
+    "Sustained 12 hours of flight",
+    "Also powers a moving aircraft"
+   ],
+   "details": [
+    "Wireless power transfer by laser was carried out in a tunnel in Saitama Prefecture.",
+    "Japanese company SolaNika announced it. The maximum received power is 225 watts.",
+    "In a separate test, power delivery to an aircraft moving within roughly 100 to 150 meters was also confirmed."
+   ],
+   "lines": [
+    {
+     "say": "Next, a story on a much bigger scale.",
+     "show": "Next, a story on a much bigger scale."
+    },
+    {
+     "say": "Japan's Sola Nika used a laser to power a drone more than one hundred meters away, and kept it flying for twelve hours.",
+     "show": "Japan's SolaNika powered a drone over 100 m away by laser for 12 hours of flight."
+    },
+    {
+     "say": "The maximum received power was two hundred twenty five watts.",
+     "show": "The maximum received power was 225 watts."
+    }
+   ],
+   "url": "https://prtimes.com/main/html/rd/p/000000009.000170243.html",
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000000009.000170243.html",
+    "title": "レーザー無線給電のSolaNika飛行中のドローンへ12時間連続給電に成功（世界初※）",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社SolaNikaのプレスリリース（2026年12月18日 08時00分）レーザー無線給電のSolaNika飛行中のドローンへ12時間連続給電に成功（世界初※）",
+    "image": "https://prcdn.freetls.fastly.net/release_image/170243/9/170243-9-4c65dd046a5174a4e94f1633c63ba9cd-1531x852.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Blender Project Management",
+   "points": [
+    "Blender 5.3 feature explained",
+    "Share settings across multiple files",
+    "Settings kept in .blender_project"
+   ],
+   "details": [
+    "Blender 5.3 was released on November 10 with project management, and Japanese site Mado no Mori has published an explainer.",
+    "Setting a project root lets you share path variables, asset libraries and color management settings.",
+    null
+   ],
+   "lines": [
+    {
+     "say": "And finally, some news about Blender.",
+     "show": "And finally, some news about Blender."
+    },
+    {
+     "say": "A detailed Japanese guide to the project management feature in Blender five point three has been published.",
+     "show": "A detailed Japanese guide to Blender 5.3's project management feature is out."
+    },
+    {
+     "say": "The key point is that multiple files can share path variables and asset libraries.",
+     "show": "The key point: multiple files can share path variables and asset libraries."
+    }
+   ],
+   "url": "https://code.blender.org/2026/11/project-setup-whats-in-and-whats-next/",
+   "link": {
+    "url": "https://code.blender.org/2026/11/project-setup-whats-in-and-whats-next/",
+    "title": "Project Setup: What’s In and What’s Next — Blender Developers Blog",
+    "site": "Blender Developers Blog",
+    "description": "Blender 5.3 introduces Project Setup, a shared environment for .blend files that belong to the same project.",
+    "image": "https://code.blender.org/wp-content/uploads/2026/11/project_setup-480x270.jpg",
+    "icon": "https://code.blender.org/wp-content/uploads/2024/07/blender_developers_logo_512-200x200.png?x95207"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-21",
+ "lang": "en",
+ "seconds": 108.5,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.912,
+   "show": "Good morning, and welcome to Mono Radio. It's Monday morning, December 21.",
+   "part": 0
+  },
+  {
+   "start": 6.162,
+   "end": 11.218,
+   "show": "Today we have five stories from the worlds of AI, 3D printing, and electronics.",
+   "part": 0
+  },
+  {
+   "start": 12.268,
+   "end": 15.852,
+   "show": "Let's start with Meta, and some news about AI you can run at home.",
+   "part": 1
+  },
+  {
+   "start": 16.102,
+   "end": 24.273,
+   "show": "Meta released a 30B model that reads images and video, under Apache 2.0.",
+   "part": 1
+  },
+  {
+   "start": 24.523,
+   "end": 31.093,
+   "show": "Quantized versions can reportedly handle one million tokens in 32GB of memory.",
+   "part": 1
+  },
+  {
+   "start": 32.143,
+   "end": 35.301,
+   "show": "Next, an electronics project made together with AI.",
+   "part": 2
+  },
+  {
+   "start": 35.551,
+   "end": 42.185,
+   "show": "An air quality monitor called Piaf was designed with AI and prototyped in 15 days.",
+   "part": 2
+  },
+  {
+   "start": 42.435,
+   "end": 47.299,
+   "show": "The connector faced the wrong way, but the board was fixed and finished.",
+   "part": 2
+  },
+  {
+   "start": 48.349,
+   "end": 51.315,
+   "show": "Now for a 3D printing project called FlipTrack.",
+   "part": 3
+  },
+  {
+   "start": 51.565,
+   "end": 57.431,
+   "show": "It's a mechanical display that flips 441 pixels using just nine solenoids.",
+   "part": 3
+  },
+  {
+   "start": 57.681,
+   "end": 62.673,
+   "show": "I love the idea of sharing the drive instead of adding parts to every pixel.",
+   "part": 3
+  },
+  {
+   "start": 63.723,
+   "end": 65.942,
+   "show": "Next, a story on a much bigger scale.",
+   "part": 4
+  },
+  {
+   "start": 66.192,
+   "end": 74.085,
+   "show": "Japan's SolaNika powered a drone over 100 m away by laser for 12 hours of flight.",
+   "part": 4
+  },
+  {
+   "start": 74.335,
+   "end": 77.855,
+   "show": "The maximum received power was 225 watts.",
+   "part": 4
+  },
+  {
+   "start": 78.905,
+   "end": 81.124,
+   "show": "And finally, some news about Blender.",
+   "part": 5
+  },
+  {
+   "start": 81.374,
+   "end": 88.009,
+   "show": "A detailed Japanese guide to Blender 5.3's project management feature is out.",
+   "part": 5
+  },
+  {
+   "start": 88.259,
+   "end": 93.357,
+   "show": "The key point: multiple files can share path variables and asset libraries.",
+   "part": 5
+  },
+  {
+   "start": 94.407,
+   "end": 102.749,
+   "show": "Our highlights: FlipTrack, a display that shares its drive, and Piaf, built with AI.",
+   "part": 6
+  },
+  {
+   "start": 102.999,
+   "end": 106.455,
+   "show": "Have a wonderful day, everyone. This was Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.268
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.268,
+   "end": 32.143
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.143,
+   "end": 48.349
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.349,
+   "end": 63.723
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 63.723,
+   "end": 78.905
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 78.905,
+   "end": 94.407
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 94.407,
+   "end": 108.505
+  }
+ ],
+ "made_at": "2026-12-21T06:12:54"
+}
