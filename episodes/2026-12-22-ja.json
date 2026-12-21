@@ -1,0 +1,320 @@
+{
+ "title": "P1Sの造形監視と、AIで改造する模型電光",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十二日、火曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月22日、火曜日の朝です。"
+  },
+  {
+   "say": "今日はエーアイとスリーディーの話題を五本お届けします。",
+   "show": "今日はAIと3Dの話題を5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "P1Sの造形失敗をAIなしで検知",
+   "points": [
+    "カメラ画像とG-codeを比較",
+    "ピンの転倒を8秒で検知",
+    "実機検証はP1S 1台のみ"
+   ],
+   "url": "https://github.com/kdmukAI-bot/3d-print-monitor/blob/main/docs/checks.md",
+   "lines": [
+    {
+     "say": "まずはスリーディープリンターから、造形の失敗をエーアイなしで見つける監視ツールが出ました。",
+     "show": "まずは3Dプリンターから、造形の失敗をAIなしで見つける監視ツールが出ました。"
+    },
+    {
+     "say": "ジーコードから作った想定画像と見比べて、倒れたピンを八秒で検知したそうです。",
+     "show": "G-codeから作った想定画像と見比べて、倒れたピンを8秒で検知したそうです。"
+    }
+   ],
+   "details": [
+    "カメラ画像と、G-codeから再現した各層の想定画像を1〜2秒ごとに比べます。",
+    "記録映像の再生試験での結果です。転倒や想定外のフィラメントを検出し、Telegramに通知します。",
+    "自動停止は模擬環境での検証にとどまり、停止・較正にはDeveloper Modeが必要です。"
+   ],
+   "link": {
+    "url": "https://github.com/kdmukAI-bot/3d-print-monitor/blob/main/docs/checks.md",
+    "title": "3d-print-monitor/docs/checks.md at main · kdmukAI-bot/3d-print-monitor",
+    "site": "GitHub",
+    "description": "Failure detection for 3D prints from the printer's own camera: stills compared with the G-code, an AI review, Telegram alerts, and automatic pause. Built and tested on a Bambu Lab P1S. - kdmukA...",
+    "image": "https://opengraph.githubassets.com/b800f7bb740e08a2d02b171dbc596d3ee9018e648e702add9d17ef241abc3af4/kdmukAI-bot/3d-print-monitor",
+    "icon": null
+   }
+  },
+  {
+   "label": "AIで模型電光のLEDを改造",
+   "points": [
+    "MODKitを無償公開",
+    "ファームとアプリを一括変更",
+    "20〜30分で改造版が完成"
+   ],
+   "url": "https://bit-trade-one.co.jp/modmagic/2026/12/21/mmlb6modkitblog/",
+   "lines": [
+    {
+     "say": "続いては電子工作。もけいでんこうをエーアイで改造できるキットを、ビットトレードワンが無料公開しました。",
+     "show": "続いては電子工作。模型電光をAIで改造できるキットを、ビット・トレード・ワンが無料公開しました。"
+    },
+    {
+     "say": "順調なら二十分ほどで、新しい光り方が完成します。",
+     "show": "順調なら20分ほどで、新しい光り方が完成します。"
+    }
+   ],
+   "details": [
+    "Codex、Claude Code、Google Antigravityで新しい発光パターンを追加できます。",
+    "AIがファームウェアとPC・Web設定アプリをまとめて変更し、ビルド・検証まで進めます。",
+    "メーカーによると順調な場合で、USB経由で書き込めます。Windows環境が前提で、書き込み時は設定が消去されます。"
+   ],
+   "link": {
+    "url": "https://bit-trade-one.co.jp/modmagic/2026/12/21/mmlb6modkitblog/",
+    "title": "模型電光をAIとともに改造できる！“MODKit”を公開しました – MODMAGIC",
+    "site": "bit-trade-one.co.jp",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Metaの音声API公開",
+   "points": [
+    "既存エージェントに音声を追加",
+    "日本語含む11言語に対応",
+    "接続1分あたり0.02ドル"
+   ],
+   "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+   "lines": [
+    {
+     "say": "お次は音声エーアイ、メタのミューズ・リアルタイム・ボイスです。",
+     "show": "お次は音声AI、MetaのMuse Realtime Voiceです。"
+    },
+    {
+     "say": "会話しながら、むずかしい処理を裏のエージェントにまかせられるのが面白いですね。",
+     "show": "会話しながら、むずかしい処理を裏のエージェントにまかせられるのが面白いですね。"
+    }
+   ],
+   "details": [
+    "音声会話を続けながら、複雑な推論やツール実行を自前のエージェントやMuseのテキストモデルへ非同期で委任できます。",
+    "200種類以上の音声と、最大60分のWebSocketセッションに対応します。",
+    "1時間1.20ドルです。委任先の推論料金などは別途必要です。"
+   ],
+   "link": {
+    "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+    "title": "Muse Realtime Voice: Give a voice to your agent",
+    "site": "Meta Model API",
+    "description": "A frontier voice for the agents you already run.",
+    "image": "https://dev.meta.ai/media/1451",
+    "icon": "https://dev.meta.ai/favicon.ico?favicon.0__pei86aoyzg.ico"
+   }
+  },
+  {
+   "label": "約2,000円の木製アーム学習",
+   "points": [
+    "ESP32とSG90サーボ4個",
+    "ACTで学習しCPUで25Hz制御",
+    "10回中8回以上成功"
+   ],
+   "url": "https://github.com/lamlilac123/cheap_arm_act/blob/main/README.md",
+   "lines": [
+    {
+     "say": "さらにロボットの話題。約二千円の木製アームで、模倣学習を試せる教材が公開されました。",
+     "show": "さらにロボットの話題。約2,000円の木製アームで、模倣学習を試せる教材が公開されました。"
+    },
+    {
+     "say": "手持ちのスマホで動きを記録するのがポイントです。",
+     "show": "手持ちのスマホで動きを記録するのがポイントです。"
+    }
+   ],
+   "details": [
+    "レーザーカット木製アームと手持ちのスマートフォンを使う教材です。",
+    "操作を記録してLeRobot形式に変換し、ACTで学習。ONNXモデルをノートPCのCPUで実行します。",
+    "ボトルキャップの移動課題で、開発者が合格基準を達成したと報告しています。"
+   ],
+   "link": {
+    "url": "https://github.com/lamlilac123/cheap_arm_act/blob/main/README.md",
+    "title": "cheap_arm_act/README.md at main · lamlilac123/cheap_arm_act",
+    "site": "GitHub",
+    "description": "Low-cost 4-DOF robotic arm powered by ACT & ROS 2 Humble - lamlilac123/cheap_arm_act",
+    "image": "https://opengraph.githubassets.com/d4e902cd1dfb886876f380e79dace07f27f551c5973a7f2ae12ab648004a32d9/lamlilac123/cheap_arm_act",
+    "icon": null
+   }
+  },
+  {
+   "label": "tyFlow 2.5の新エンジン",
+   "points": [
+    "剛体演算エンジンIMPACT追加",
+    "旧PhysX比で最大100倍高速",
+    "破砕処理も2〜100倍高速化"
+   ],
+   "url": "https://docs.tyflow.com/faq/impact/",
+   "lines": [
+    {
+     "say": "最後はスリーディーの制作から。ティーワイフローに、新しい演算エンジンのインパクトが加わりました。",
+     "show": "最後は3Dの制作から。tyFlowに、新しい演算エンジンのIMPACTが加わりました。"
+    },
+    {
+     "say": "開発元によると、従来より最大百倍速いそうです。",
+     "show": "開発元によると、従来より最大100倍速いそうです。"
+    }
+   ],
+   "details": [
+    "3ds Max向けの物理演算プラグインに、CPU・CUDA対応の新エンジンが加わりました。",
+    "開発元の公表値で、数百万個の剛体のシミュレーションにも対応するとしています。",
+    "Voronoiなどの破砕処理がメッシュによって速くなりました。GPUアクセラレーションとCPUマルチスレッドには有償Pro版が必要です。"
+   ],
+   "link": {
+    "url": "https://docs.tyflow.com/faq/impact/",
+    "title": "IMPACT :: tyFlow Documentation",
+    "site": "docs.tyflow.com",
+    "description": "tyFlow Documentation",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、造形監視ともけいでんこうのキット。失敗を見つける工夫も、みんなで改造を楽しむ仕組みも面白かったです。",
+   "show": "今日の注目は、造形監視と模型電光のキット。失敗を見つける工夫も、みんなで改造を楽しむ仕組みも面白かったです。"
+  },
+  {
+   "say": "以上、ものラジオでした。また明日。",
+   "show": "以上、ものラジオでした。また明日。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-22",
+ "lang": "ja",
+ "seconds": 83.16,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.018,
+   "show": "おはようございます、ものラジオです。12月22日、火曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.268,
+   "end": 9.515,
+   "show": "今日はAIと3Dの話題を5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.565,
+   "end": 16.262,
+   "show": "まずは3Dプリンターから、造形の失敗をAIなしで見つける監視ツールが出ました。",
+   "part": 1
+  },
+  {
+   "start": 16.512,
+   "end": 21.976,
+   "show": "G-codeから作った想定画像と見比べて、倒れたピンを8秒で検知したそうです。",
+   "part": 1
+  },
+  {
+   "start": 23.026,
+   "end": 30.092,
+   "show": "続いては電子工作。模型電光をAIで改造できるキットを、ビット・トレード・ワンが無料公開しました。",
+   "part": 2
+  },
+  {
+   "start": 30.342,
+   "end": 34.402,
+   "show": "順調なら20分ほどで、新しい光り方が完成します。",
+   "part": 2
+  },
+  {
+   "start": 35.452,
+   "end": 40.104,
+   "show": "お次は音声AI、MetaのMuse Realtime Voiceです。",
+   "part": 3
+  },
+  {
+   "start": 40.354,
+   "end": 45.54,
+   "show": "会話しながら、むずかしい処理を裏のエージェントにまかせられるのが面白いですね。",
+   "part": 3
+  },
+  {
+   "start": 46.59,
+   "end": 53.448,
+   "show": "さらにロボットの話題。約2,000円の木製アームで、模倣学習を試せる教材が公開されました。",
+   "part": 4
+  },
+  {
+   "start": 53.698,
+   "end": 56.829,
+   "show": "手持ちのスマホで動きを記録するのがポイントです。",
+   "part": 4
+  },
+  {
+   "start": 57.879,
+   "end": 64.342,
+   "show": "最後は3Dの制作から。tyFlowに、新しい演算エンジンのIMPACTが加わりました。",
+   "part": 5
+  },
+  {
+   "start": 64.592,
+   "end": 68.605,
+   "show": "開発元によると、従来より最大100倍速いそうです。",
+   "part": 5
+  },
+  {
+   "start": 69.655,
+   "end": 78.184,
+   "show": "今日の注目は、造形監視と模型電光のキット。失敗を見つける工夫も、みんなで改造を楽しむ仕組みも面白かったです。",
+   "part": 6
+  },
+  {
+   "start": 78.434,
+   "end": 81.112,
+   "show": "以上、ものラジオでした。また明日。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.565
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.565,
+   "end": 23.026
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.026,
+   "end": 35.452
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.452,
+   "end": 46.59
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 46.59,
+   "end": 57.879
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 57.879,
+   "end": 69.655
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 69.655,
+   "end": 83.162
+  }
+ ],
+ "made_at": "2026-12-22T06:12:17"
+}
