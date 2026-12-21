@@ -1,0 +1,320 @@
+{
+ "title": "P1S Print Monitoring, and AI-Modded Model Lighting",
+ "opening": [
+  {
+   "say": "Good morning, this is Mono Radio. It's Tuesday, December twenty-second.",
+   "show": "Good morning, this is Mono Radio. It's Tuesday, December 22."
+  },
+  {
+   "say": "Today we have five stories on AI and three D.",
+   "show": "Today we have five stories on AI and 3D."
+  }
+ ],
+ "news": [
+  {
+   "label": "Catching P1S print failures without AI",
+   "points": [
+    "Compares camera images with G-code renders",
+    "Toppled pin caught in 8 seconds",
+    "Tested on a single P1S only"
+   ],
+   "details": [
+    "It compares camera images with expected images of each layer, rebuilt from the G-code, every one to two seconds.",
+    "These results come from replaying recorded footage. It detects toppled parts and unexpected filament, and sends alerts through Telegram.",
+    "Automatic stopping was only verified in a simulated setup, and stopping and calibration require Developer Mode."
+   ],
+   "lines": [
+    {
+     "say": "First, three D printing. A new monitoring tool spots print failures without using AI.",
+     "show": "First, 3D printing. A new monitoring tool spots print failures without using AI."
+    },
+    {
+     "say": "It compares the camera view with images built from the G code, and reportedly caught a toppled pin in eight seconds.",
+     "show": "It compares the camera view with images built from the G-code, and reportedly caught a toppled pin in 8 seconds."
+    }
+   ],
+   "url": "https://github.com/kdmukAI-bot/3d-print-monitor/blob/main/docs/checks.md",
+   "link": {
+    "url": "https://github.com/kdmukAI-bot/3d-print-monitor/blob/main/docs/checks.md",
+    "title": "3d-print-monitor/docs/checks.md at main · kdmukAI-bot/3d-print-monitor",
+    "site": "GitHub",
+    "description": "Failure detection for 3D prints from the printer's own camera: stills compared with the G-code, an AI review, Telegram alerts, and automatic pause. Built and tested on a Bambu Lab P1S. - kdmukA...",
+    "image": "https://opengraph.githubassets.com/b800f7bb740e08a2d02b171dbc596d3ee9018e648e702add9d17ef241abc3af4/kdmukAI-bot/3d-print-monitor",
+    "icon": null
+   }
+  },
+  {
+   "label": "Modding model illumination LEDs with AI",
+   "points": [
+    "MODKit released for free",
+    "Firmware and app changed together",
+    "Modded version in 20 to 30 minutes"
+   ],
+   "details": [
+    "Codex, Claude Code, and Google Antigravity can add new lighting patterns.",
+    "The AI changes the firmware and the PC and web settings app together, then goes on to build and verify.",
+    "The maker says that's when all goes well. You flash over USB. Windows is assumed, and settings are erased when you flash."
+   ],
+   "lines": [
+    {
+     "say": "Next, electronics. Bit Trade One has released a free kit for modding its model illumination LEDs with AI.",
+     "show": "Next, electronics. Bit Trade One has released a free kit for modding its model illumination LEDs with AI."
+    },
+    {
+     "say": "If all goes well, a new lighting pattern can be ready in about twenty minutes.",
+     "show": "If all goes well, a new lighting pattern can be ready in about 20 minutes."
+    }
+   ],
+   "url": "https://bit-trade-one.co.jp/modmagic/2026/12/21/mmlb6modkitblog/",
+   "link": {
+    "url": "https://bit-trade-one.co.jp/modmagic/2026/12/21/mmlb6modkitblog/",
+    "title": "模型電光をAIとともに改造できる！“MODKit”を公開しました – MODMAGIC",
+    "site": "bit-trade-one.co.jp",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Meta releases a voice API",
+   "points": [
+    "Add voice to existing agents",
+    "11 languages including Japanese",
+    "$0.02 per connected minute"
+   ],
+   "details": [
+    "While the voice conversation continues, complex reasoning and tool use can be handed off asynchronously to your own agent or to a Muse text model.",
+    "It offers over 200 voices and WebSocket sessions of up to 60 minutes.",
+    "It costs $1.20 per hour. Reasoning fees for the delegated work and similar costs are separate."
+   ],
+   "lines": [
+    {
+     "say": "Up next, voice AI. Meta's Muse Realtime Voice.",
+     "show": "Up next, voice AI. Meta's Muse Realtime Voice."
+    },
+    {
+     "say": "What's neat is that it can keep chatting while a background agent handles the tough work.",
+     "show": "What's neat is that it can keep chatting while a background agent handles the tough work."
+    }
+   ],
+   "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+   "link": {
+    "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+    "title": "Muse Realtime Voice: Give a voice to your agent",
+    "site": "Meta Model API",
+    "description": "A frontier voice for the agents you already run.",
+    "image": "https://dev.meta.ai/media/1451",
+    "icon": "https://dev.meta.ai/favicon.ico?favicon.0__pei86aoyzg.ico"
+   }
+  },
+  {
+   "label": "Robot learning with a 2,000 yen wooden arm",
+   "points": [
+    "ESP32 and four SG90 servos",
+    "Trained with ACT, 25Hz on a CPU",
+    "8 or more successes out of 10"
+   ],
+   "details": [
+    "It's a teaching kit built around a laser-cut wooden arm and a smartphone.",
+    "Operations are recorded, converted to LeRobot format, and trained with ACT. The ONNX model then runs on a laptop CPU.",
+    "On a bottle cap moving task, the developer reports meeting the pass criteria."
+   ],
+   "lines": [
+    {
+     "say": "Now, robots. A teaching kit lets you try imitation learning with a wooden arm that costs about two thousand yen.",
+     "show": "Now, robots. A teaching kit lets you try imitation learning with a wooden arm that costs about 2,000 yen."
+    },
+    {
+     "say": "The trick is using a smartphone to record the movements.",
+     "show": "The trick is using a smartphone to record the movements."
+    }
+   ],
+   "url": "https://github.com/lamlilac123/cheap_arm_act/blob/main/README.md",
+   "link": {
+    "url": "https://github.com/lamlilac123/cheap_arm_act/blob/main/README.md",
+    "title": "cheap_arm_act/README.md at main · lamlilac123/cheap_arm_act",
+    "site": "GitHub",
+    "description": "Low-cost 4-DOF robotic arm powered by ACT & ROS 2 Humble - lamlilac123/cheap_arm_act",
+    "image": "https://opengraph.githubassets.com/d4e902cd1dfb886876f380e79dace07f27f551c5973a7f2ae12ab648004a32d9/lamlilac123/cheap_arm_act",
+    "icon": null
+   }
+  },
+  {
+   "label": "tyFlow 2.5 adds a new engine",
+   "points": [
+    "New rigid body engine IMPACT added",
+    "Up to 100x faster than old PhysX",
+    "Fracturing also 2 to 100x faster"
+   ],
+   "details": [
+    "The physics plugin for three D S Max gains a new engine that supports both CPU and CUDA.",
+    "The developer states it can handle simulations with millions of rigid bodies.",
+    "Fracturing such as Voronoi got faster, depending on the mesh. GPU acceleration and CPU multithreading require the paid Pro version."
+   ],
+   "lines": [
+    {
+     "say": "Last, three D production. tyFlow has added a new simulation engine called Impact.",
+     "show": "Last, 3D production. tyFlow has added a new simulation engine called IMPACT."
+    },
+    {
+     "say": "According to the developer, it's up to one hundred times faster than before.",
+     "show": "According to the developer, it's up to 100 times faster than before."
+    }
+   ],
+   "url": "https://docs.tyflow.com/faq/impact/",
+   "link": {
+    "url": "https://docs.tyflow.com/faq/impact/",
+    "title": "IMPACT :: tyFlow Documentation",
+    "site": "docs.tyflow.com",
+    "description": "tyFlow Documentation",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlight is print monitoring and the model lighting kit. Clever ways to catch failures and to let everyone enjoy modding were both fun to see.",
+   "show": "Today's highlight: print monitoring and the model lighting kit. Catching failures and sharing mods were both fun to see."
+  },
+  {
+   "say": "That's all from Mono Radio. See you tomorrow.",
+   "show": "That's all from Mono Radio. See you tomorrow."
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-22",
+ "lang": "en",
+ "seconds": 81.46,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.037,
+   "show": "Good morning, this is Mono Radio. It's Tuesday, December 22.",
+   "part": 0
+  },
+  {
+   "start": 5.287,
+   "end": 8.21,
+   "show": "Today we have five stories on AI and 3D.",
+   "part": 0
+  },
+  {
+   "start": 9.26,
+   "end": 14.871,
+   "show": "First, 3D printing. A new monitoring tool spots print failures without using AI.",
+   "part": 1
+  },
+  {
+   "start": 15.121,
+   "end": 21.713,
+   "show": "It compares the camera view with images built from the G-code, and reportedly caught a toppled pin in 8 seconds.",
+   "part": 1
+  },
+  {
+   "start": 22.763,
+   "end": 30.549,
+   "show": "Next, electronics. Bit Trade One has released a free kit for modding its model illumination LEDs with AI.",
+   "part": 2
+  },
+  {
+   "start": 30.799,
+   "end": 34.981,
+   "show": "If all goes well, a new lighting pattern can be ready in about 20 minutes.",
+   "part": 2
+  },
+  {
+   "start": 36.031,
+   "end": 39.359,
+   "show": "Up next, voice AI. Meta's Muse Realtime Voice.",
+   "part": 3
+  },
+  {
+   "start": 39.609,
+   "end": 44.131,
+   "show": "What's neat is that it can keep chatting while a background agent handles the tough work.",
+   "part": 3
+  },
+  {
+   "start": 45.181,
+   "end": 52.243,
+   "show": "Now, robots. A teaching kit lets you try imitation learning with a wooden arm that costs about 2,000 yen.",
+   "part": 4
+  },
+  {
+   "start": 52.493,
+   "end": 55.543,
+   "show": "The trick is using a smartphone to record the movements.",
+   "part": 4
+  },
+  {
+   "start": 56.593,
+   "end": 62.055,
+   "show": "Last, 3D production. tyFlow has added a new simulation engine called IMPACT.",
+   "part": 5
+  },
+  {
+   "start": 62.305,
+   "end": 66.23,
+   "show": "According to the developer, it's up to 100 times faster than before.",
+   "part": 5
+  },
+  {
+   "start": 67.28,
+   "end": 76.432,
+   "show": "Today's highlight: print monitoring and the model lighting kit. Catching failures and sharing mods were both fun to see.",
+   "part": 6
+  },
+  {
+   "start": 76.682,
+   "end": 79.413,
+   "show": "That's all from Mono Radio. See you tomorrow.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.26
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.26,
+   "end": 22.763
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 22.763,
+   "end": 36.031
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.031,
+   "end": 45.181
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 45.181,
+   "end": 56.593
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 56.593,
+   "end": 67.28
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 67.28,
+   "end": 81.463
+  }
+ ],
+ "made_at": "2026-12-22T06:13:15"
+}
