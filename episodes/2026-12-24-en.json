@@ -1,0 +1,360 @@
+{
+ "title": "Blender-Based Angelo and Pebble Radio: A Morning of 3D and DIY Electronics",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Thursday, December twenty-fourth.",
+   "show": "Good morning, and welcome to Mono Radio. It's Thursday, December 24."
+  },
+  {
+   "say": "We have five stories lined up for you today.",
+   "show": "We have five stories lined up for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were Angelo and Pebble Radio. Both the 3D automation and the startup tuning are easy to borrow for your own projects.",
+   "show": "Today's highlights were Angelo and Pebble Radio, both easy to borrow ideas from for your own projects."
+  },
+  {
+   "say": "That's Mono Radio. Have a great day, and happy holidays!",
+   "show": "That's Mono Radio. Have a great day, and happy holidays!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Kimi K3.2 Flash arrives",
+   "points": [
+    "Supports one million tokens",
+    "API input priced at $0.30",
+    "API and weights in a few weeks"
+   ],
+   "details": [
+    "It's a model built for speed and low cost, and it accepts image and video input too.",
+    "Planned pricing per million tokens is $0.30 for input, $1.20 for output, and $0.006 for cached input.",
+    "It's already live in Kimi's own services, and the API and model weights are due over the next few weeks."
+   ],
+   "lines": [
+    {
+     "say": "First up, a new model from Moonshot A I called Kimi K three point two Flash.",
+     "show": "First up, a new model from Moonshot AI called Kimi K3.2 Flash."
+    },
+    {
+     "say": "It handles one million tokens, reads images and video, and focuses on being fast and affordable.",
+     "show": "It handles one million tokens, reads images and video, and focuses on speed and low cost."
+    },
+    {
+     "say": "It could help keep agent running costs down, which is great news.",
+     "show": "It could help keep agent running costs down, which is great news."
+    }
+   ],
+   "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+   "link": {
+    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+    "site": "www.kimi.com",
+    "description": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks.",
+    "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
+    "icon": "https://www.kimi.com/favicon.ico?favicon.36c2dc54.ico"
+   }
+  },
+  {
+   "label": "Angelo goes headless",
+   "points": [
+    "3D import and export without a screen",
+    "Makes PBR materials from photos",
+    "Up to 75x faster iterative rendering"
+   ],
+   "details": [
+    "From M C P or the command line, you can import and export formats like S T L, STEP, three M F, and G L B without opening the interface.",
+    "It also generates P B R materials from photos, right on your own machine.",
+    "In the developer's tests, iterative Cycles rendering with changing camera angles ran up to 75.3 times faster, under specific conditions."
+   ],
+   "lines": [
+    {
+     "say": "Next, a 3D story: Angelo, which is built on Blender.",
+     "show": "Next, a 3D story: Angelo, which is built on Blender."
+    },
+    {
+     "say": "You can now convert file formats from M C P or the command line, without ever opening a window.",
+     "show": "You can now convert file formats from MCP or the command line, without ever opening a window."
+    },
+    {
+     "say": "It's an interesting foundation for automating 3D work.",
+     "show": "It's an interesting foundation for automating 3D work."
+    }
+   ],
+   "url": "https://angelo.studio/whats-new",
+   "link": {
+    "url": "https://angelo.studio/whats-new",
+    "title": "What's new in Angelo 3.3.1 — Hair Studios, Image to PBR, Fracture, Live-Link v2 & 3-OS Speed",
+    "site": "Angelo",
+    "description": "Explore Angelo 3.3.1 (macOS, Windows & Linux (beta)): Hair Card & Stylized Hair Studios, local Image to PBR, Procedural Fracture, Reference Studio, per-light anime shading, Live-Link v2, all-format he",
+    "image": "https://angelo.studio/og/features.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Japan's YUBI Gripper launches",
+   "points": [
+    "Matches its data-collection glove",
+    "About 244 g for 115,000 yen",
+    "Converts to LeRobot format"
+   ],
+   "details": [
+    "Algomatic Dynamics has released a two-finger gripper whose finger structure matches its data-collection glove.",
+    "It weighs about 244 grams without the mounting bracket, and costs 115,000 yen before tax.",
+    "The glove records video at up to 120 frames per second and finger movement at 100 hertz, and it supports conversion to LeRobot format."
+   ],
+   "lines": [
+    {
+     "say": "Let's talk robots now, with the YUBI Gripper, made in Japan.",
+     "show": "Let's talk robots now, with the YUBI Gripper, made in Japan."
+    },
+    {
+     "say": "It pairs a glove that collects human work data with a gripper that has the same finger structure.",
+     "show": "It pairs a glove that collects human work data with a gripper that has the same finger structure."
+    },
+    {
+     "say": "Closing the gap between human and robot hands through hardware is a neat idea.",
+     "show": "Closing the gap between human and robot hands through hardware is a neat idea."
+    }
+   ],
+   "url": "https://prtimes.com/main/html/rd/p/000000005.000186966.html",
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000000005.000186966.html",
+    "title": "Algomatic Dynamics、データ収集用グローブと対になる二指グリッパー「AD YUBI Gripper」を12月23日より販売開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社Algomatic Dynamicsのプレスリリース（2026年12月23日 13時00分）Algomatic Dynamics、データ収集用グローブと対になる二指グリッパー「AD YUBI Gripper」を12月23日より販売開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/186966/5/186966-5-2e188356d38fda861e2cfb65e949aeae-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "ComfyUI builds a 3D game",
+   "points": [
+    "Built over five streams",
+    "One AI creates, another codes",
+    "Source code is public"
+   ],
+   "details": [
+    "Using tools like Claude Code and the Comfy Cloud M C P, the team built a browser-based 3D game over five streams totaling five hours and twenty-three minutes.",
+    "One AI generates characters and furniture, while a separate AI handles the game implementation.",
+    "It's built with three.js, WebSocket, and Vite, and the source code is public."
+   ],
+   "lines": [
+    {
+     "say": "Also, the ComfyUI team built a 3D game using A I agents.",
+     "show": "Also, the ComfyUI team built a 3D game using AI agents."
+    },
+    {
+     "say": "The key idea is splitting the work, with one A I generating assets and another implementing the game.",
+     "show": "The key idea is splitting the work: one AI generates assets, another implements the game."
+    }
+   ],
+   "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+   "link": {
+    "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+    "title": "We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+    "site": "blog.comfy.org",
+    "description": "How we used Claude Code and Comfy to build a multiplayer 3D world from scratch.",
+    "image": "https://substackcdn.com/image/fetch/$s_!Bzei!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dc907c1-f13f-4675-9298-50d46cc63c84_1920x1080.png",
+    "icon": "https://substackcdn.com/image/fetch/$s_!mRLw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa818d99a-56bb-47b9-a144-434ed0417e7e%2Fapple-touch-icon-1024x1024.png"
+   }
+  },
+  {
+   "label": "Pebble Radio boots fast",
+   "points": [
+    "Sound in 4.7 seconds from kernel boot",
+    "Pi Zero W with a 3D-printed case",
+    "STL and STEP files under MIT"
+   ],
+   "details": [
+    "It takes 4.7 seconds from kernel boot to the first sound, and about 6.7 seconds until the music starts. These aren't measured from power on.",
+    "The case measures 82 by 82 by 76 millimeters, and there's no battery included.",
+    "The S T L and STEP files and the program are released under the MIT license."
+   ],
+   "lines": [
+    {
+     "say": "And finally, from the world of DIY electronics, Pebble Radio.",
+     "show": "And finally, from the world of DIY electronics, Pebble Radio."
+    },
+    {
+     "say": "It's a tiny music player built on a Raspberry Pi Zero W, and it makes sound just four point seven seconds after the kernel boots.",
+     "show": "It's a tiny Raspberry Pi Zero W music player that makes sound 4.7 seconds after kernel boot."
+    },
+    {
+     "say": "Its startup tricks are worth a look.",
+     "show": "Its startup tricks are worth a look."
+    }
+   ],
+   "url": "https://github.com/Tinymaxi/Pebble-Radio/blob/main/README.md",
+   "link": {
+    "url": "https://github.com/Tinymaxi/Pebble-Radio/blob/main/README.md",
+    "title": "Pebble-Radio/README.md at main · Tinymaxi/Pebble-Radio",
+    "site": "GitHub",
+    "description": "A music player the size of a fist: a Raspberry Pi Zero W whose first sound comes 5 seconds after Linux starts. C, Python, electronics and a 3D-printed housing. - Tinymaxi/Pebble-Radio",
+    "image": "https://opengraph.githubassets.com/5fa5a9029b91cbedd0f2ec31b0de4b0c0ad626ba8c0d7a10f0217b6edfef144a/Tinymaxi/Pebble-Radio",
+    "icon": null
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-24",
+ "lang": "en",
+ "seconds": 97.69,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.464,
+   "show": "Good morning, and welcome to Mono Radio. It's Thursday, December 24.",
+   "part": 0
+  },
+  {
+   "start": 5.714,
+   "end": 8.125,
+   "show": "We have five stories lined up for you today.",
+   "part": 0
+  },
+  {
+   "start": 9.175,
+   "end": 13.911,
+   "show": "First up, a new model from Moonshot AI called Kimi K3.2 Flash.",
+   "part": 1
+  },
+  {
+   "start": 14.161,
+   "end": 20.369,
+   "show": "It handles one million tokens, reads images and video, and focuses on speed and low cost.",
+   "part": 1
+  },
+  {
+   "start": 20.619,
+   "end": 24.267,
+   "show": "It could help keep agent running costs down, which is great news.",
+   "part": 1
+  },
+  {
+   "start": 25.317,
+   "end": 29.05,
+   "show": "Next, a 3D story: Angelo, which is built on Blender.",
+   "part": 2
+  },
+  {
+   "start": 29.3,
+   "end": 35.593,
+   "show": "You can now convert file formats from MCP or the command line, without ever opening a window.",
+   "part": 2
+  },
+  {
+   "start": 35.843,
+   "end": 39.214,
+   "show": "It's an interesting foundation for automating 3D work.",
+   "part": 2
+  },
+  {
+   "start": 40.264,
+   "end": 43.997,
+   "show": "Let's talk robots now, with the YUBI Gripper, made in Japan.",
+   "part": 3
+  },
+  {
+   "start": 44.247,
+   "end": 49.73,
+   "show": "It pairs a glove that collects human work data with a gripper that has the same finger structure.",
+   "part": 3
+  },
+  {
+   "start": 49.98,
+   "end": 54.695,
+   "show": "Closing the gap between human and robot hands through hardware is a neat idea.",
+   "part": 3
+  },
+  {
+   "start": 55.745,
+   "end": 59.969,
+   "show": "Also, the ComfyUI team built a 3D game using AI agents.",
+   "part": 4
+  },
+  {
+   "start": 60.219,
+   "end": 66.128,
+   "show": "The key idea is splitting the work: one AI generates assets, another implements the game.",
+   "part": 4
+  },
+  {
+   "start": 67.178,
+   "end": 71.21,
+   "show": "And finally, from the world of DIY electronics, Pebble Radio.",
+   "part": 5
+  },
+  {
+   "start": 71.46,
+   "end": 79.759,
+   "show": "It's a tiny Raspberry Pi Zero W music player that makes sound 4.7 seconds after kernel boot.",
+   "part": 5
+  },
+  {
+   "start": 80.009,
+   "end": 81.801,
+   "show": "Its startup tricks are worth a look.",
+   "part": 5
+  },
+  {
+   "start": 82.851,
+   "end": 91.875,
+   "show": "Today's highlights were Angelo and Pebble Radio, both easy to borrow ideas from for your own projects.",
+   "part": 6
+  },
+  {
+   "start": 92.125,
+   "end": 95.645,
+   "show": "That's Mono Radio. Have a great day, and happy holidays!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.175
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.175,
+   "end": 25.317
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.317,
+   "end": 40.264
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 40.264,
+   "end": 55.745
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 55.745,
+   "end": 67.178
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 67.178,
+   "end": 82.851
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 82.851,
+   "end": 97.695
+  }
+ ],
+ "made_at": "2026-12-24T06:12:34"
+}
