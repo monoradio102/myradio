@@ -1,0 +1,370 @@
+{
+ "title": "Edit 3D Worlds Object by Object with Hy World 3",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Friday, December twenty fifth, and here are your morning headlines.",
+   "show": "Good morning, and welcome to Mono Radio. It's Friday, December 25."
+  },
+  {
+   "say": "We've got five stories lined up for you today, so let's jump right in.",
+   "show": "We've got five stories lined up for you today, so let's jump right in."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's spotlight is Hy World three and the clever use of jigs in three D printing.",
+   "show": "Today's spotlight is Hy World 3 and the clever use of jigs in 3D printing."
+  },
+  {
+   "say": "Whether it's AI made material or a smart printing trick, there's real fun in adding your own touch to finish things off. That was Mono Radio. Have a great day!",
+   "show": "There's real fun in adding your own touch to finish things off. That was Mono Radio. Have a great day!"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAI adds sound effect and music models",
+   "points": [
+    "Stereo sound effects, music, dialogue",
+    "Rolling out on paid plans",
+    "No API or voice cloning yet"
+   ],
+   "details": [
+    "From text prompts, it generates sound effects, ambient sound, instrumental music and dialogue in stereo, and you can layer them to match the timing of video or games.",
+    "It's rolling out gradually on paid plans for web and desktop, and ChatGPT uses high reasoning Work.",
+    "API access, editing of existing recordings and voice cloning are not supported at this time."
+   ],
+   "lines": [
+    {
+     "say": "First up, OpenAI.",
+     "show": "First up, OpenAI."
+    },
+    {
+     "say": "ChatGPT and Codex now have a dedicated model for creating sound effects and background music.",
+     "show": "ChatGPT and Codex now have a dedicated model for sound effects and background music."
+    },
+    {
+     "say": "I love that you can layer the audio to fit your video or game.",
+     "show": "I love that you can layer the audio to fit your video or game."
+    }
+   ],
+   "url": "https://help.openai.com/ja-jp/articles/20001764-generating-sound-in-chatgpt-and-codex",
+   "link": {
+    "url": "https://help.openai.com/ja-jp/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center",
+    "site": "OpenAI Help Center",
+    "description": "Learn how to add sound effects, ambient sounds, instrumental music, and speech to a project.",
+    "image": "https://help.openai.com/og-image.png",
+    "icon": "https://help.openai.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Tencent Hy World 3",
+   "points": [
+    "Builds 3D spaces from images",
+    "Objects split into meshes",
+    "Weights and pricing unconfirmed"
+   ],
+   "details": [
+    "It generates an eight K panorama from text or an image, then combines different viewpoints to build an explorable 3D Gaussian Splatting space.",
+    "Foreground objects are separated from the background and turned into textured meshes, so you can rearrange things like chairs one by one in Blender.",
+    "An online demo has been announced, but whether the weights will be released and what it will cost are not yet confirmed."
+   ],
+   "lines": [
+    {
+     "say": "Next, from China, Tencent's Hy World three.",
+     "show": "Next, from China, Tencent's Hy World 3."
+    },
+    {
+     "say": "You can edit objects in a three D space made from an image, one by one, in Blender.",
+     "show": "You can edit objects in a 3D space made from an image, one by one, in Blender."
+    },
+    {
+     "say": "No need to rebuild the whole background, which is really handy.",
+     "show": "No need to rebuild the whole background, which is really handy."
+    }
+   ],
+   "url": "https://tech.ifeng.com/c/8z4CYkWDf6T",
+   "link": {
+    "url": "https://tech.ifeng.com/c/8z4CYkWDf6T",
+    "title": "腾讯混元推出Hy World 3：一张图生成可自由探索、能单独挪动物体的3D世界",
+    "site": "凤凰网",
+    "description": "腾讯混元12月22日宣布推出世界模型Hy World 3，输入文字或一张图片即可生成可自由探索、编辑的3D世界。场景中的物体可以单独调整，例如在Blender中移动一把椅子，无需重新构建整个房间，用户还可切换视角漫游或借助专业3D软件重新布置场景。",
+    "image": "https://x0.ifengimg.com/ucms/2026_52/A8B9201067187C8CA951808722A633B12B7C64AB_size286_w496_h278.png",
+    "icon": "https://x0.ifengimg.com/fe/custom/ifeng.f52bd6.png"
+   }
+  },
+  {
+   "label": "Flipping FDM prints mid-build",
+   "points": [
+    "Flip the part with a jig mid-print",
+    "Blender generates the jig",
+    "Avoids support marks"
+   ],
+   "details": [
+    "After printing one side of a part, you flip it into a reusable jig and print the rest on top.",
+    "One approach prints alignment guides on the plate and uses a Blender add-on to generate the jig.",
+    "It's a useful idea for outer parts and curved surfaces where you want to avoid support marks, though positioning accuracy and joint strength need to be checked case by case."
+   ],
+   "lines": [
+    {
+     "say": "Story number three is about three D printing.",
+     "show": "Story number three is about 3D printing."
+    },
+    {
+     "say": "A method was shared for flipping a part partway through a print to cut down on support material.",
+     "show": "A method was shared for flipping a part mid-print to cut down on support material."
+    },
+    {
+     "say": "Using a jig is the neat little trick here.",
+     "show": "Using a jig is the neat little trick here."
+    }
+   ],
+   "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+   "link": {
+    "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+    "title": "Fixture Based 3D Printing For No Supports",
+    "site": "Hackaday",
+    "description": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and not have any overhangs that need support. Neve…",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png",
+    "icon": "https://hackaday.com/wp-content/themes/hackaday-2/img/hackaday-logo_1024x1024.png?v=3"
+   }
+  },
+  {
+   "label": "A stretchable display for your skin",
+   "points": [
+    "Under 6 micrometers, 2 V drive",
+    "Still displays at 50% stretch",
+    "16 pixels driven on an arm"
+   ],
+   "details": [
+    "It's an ultrathin electrochromic display using a stretchable conductive polymer and an electrolyte, changing from translucent to deep blue at two volts.",
+    "Display was confirmed when stretched by fifty percent, and after one thousand cycles of twenty percent stretching.",
+    "Researchers successfully drove a four by four grid of sixteen pixels individually on an arm."
+   ],
+   "lines": [
+    {
+     "say": "Next, from Japan, a stretchable display that can be worn on the skin.",
+     "show": "Next, from Japan, a stretchable display that can be worn on the skin."
+    },
+    {
+     "say": "It's less than six micrometers thick and changes color with electricity.",
+     "show": "It's under 6 micrometers thick and changes color with electricity."
+    },
+    {
+     "say": "Getting sixteen pixels working on an arm is impressive.",
+     "show": "Getting 16 pixels working on an arm is impressive."
+    }
+   ],
+   "url": "https://www.rcast.u-tokyo.ac.jp/ja/news/release/20261223_2.html",
+   "link": {
+    "url": "https://www.rcast.u-tokyo.ac.jp/ja/news/release/20261223_2.html",
+    "title": "皮膚そのものがディスプレイに―肌に密着し、伸び縮みして蒸れない極薄ディスプレイを開発― | 東京大学 先端科学技術研究センター",
+    "site": "東京大学 先端科学技術研究センター",
+    "description": null,
+    "image": "https://www.rcast.u-tokyo.ac.jp/content/000028205.jpg",
+    "icon": "https://www.rcast.u-tokyo.ac.jp/content/000017986.png"
+   }
+  },
+  {
+   "label": "Japan's MoE model edama-petit",
+   "points": [
+    "31.2B total, 3.2B active",
+    "Built by three in about 2.8 months",
+    "Weights open under Apache 2.0"
+   ],
+   "details": [
+    "It's a Mixture of Experts model for Japanese and English, trained without inheriting weights from any existing model.",
+    "In the developer's evaluation, it beat the comparison models overall at about one third of the pretraining cost of a similar sized NVIDIA model.",
+    "The weights are available as a research preview. Even with four bit quantization, the weights alone need about fifteen point six gigabytes in theory."
+   ],
+   "lines": [
+    {
+     "say": "Last up, a homegrown model called edama petit zero point one.",
+     "show": "Last up, a homegrown model called edama-petit-0.1."
+    },
+    {
+     "say": "A team of three built this Japanese and English model in about two point eight months.",
+     "show": "A team of three built this Japanese and English model in about 2.8 months."
+    },
+    {
+     "say": "With the weights available as a research preview, there are more options to explore.",
+     "show": "With weights available as a research preview, there are more options to explore."
+    }
+   ],
+   "url": "https://prtimes.com/main/html/rd/p/000000011.000163535.html",
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000000011.000163535.html",
+    "title": "Third Intelligenceが小規模言語モデル「edama-petit-0.1」を公開、日本国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社Third Intelligenceのプレスリリース（2026年12月21日 17時00分）Third Intelligenceが小規模言語モデル「edama-petit-0.1」を公開、日本国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能",
+    "image": "https://prcdn.freetls.fastly.net/release_image/163535/11/163535-11-5bb2bf5b470bfe40f8db6b9d2563ea18-2000x766.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-25",
+ "lang": "en",
+ "seconds": 95.24,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.341,
+   "show": "Good morning, and welcome to Mono Radio. It's Friday, December 25.",
+   "part": 0
+  },
+  {
+   "start": 7.591,
+   "end": 11.41,
+   "show": "We've got five stories lined up for you today, so let's jump right in.",
+   "part": 0
+  },
+  {
+   "start": 12.46,
+   "end": 14.039,
+   "show": "First up, OpenAI.",
+   "part": 1
+  },
+  {
+   "start": 14.289,
+   "end": 20.689,
+   "show": "ChatGPT and Codex now have a dedicated model for sound effects and background music.",
+   "part": 1
+  },
+  {
+   "start": 20.939,
+   "end": 24.309,
+   "show": "I love that you can layer the audio to fit your video or game.",
+   "part": 1
+  },
+  {
+   "start": 25.359,
+   "end": 28.047,
+   "show": "Next, from China, Tencent's Hy World 3.",
+   "part": 2
+  },
+  {
+   "start": 28.297,
+   "end": 33.289,
+   "show": "You can edit objects in a 3D space made from an image, one by one, in Blender.",
+   "part": 2
+  },
+  {
+   "start": 33.539,
+   "end": 36.953,
+   "show": "No need to rebuild the whole background, which is really handy.",
+   "part": 2
+  },
+  {
+   "start": 38.003,
+   "end": 40.669,
+   "show": "Story number three is about 3D printing.",
+   "part": 3
+  },
+  {
+   "start": 40.919,
+   "end": 46.295,
+   "show": "A method was shared for flipping a part mid-print to cut down on support material.",
+   "part": 3
+  },
+  {
+   "start": 46.545,
+   "end": 48.999,
+   "show": "Using a jig is the neat little trick here.",
+   "part": 3
+  },
+  {
+   "start": 50.049,
+   "end": 54.123,
+   "show": "Next, from Japan, a stretchable display that can be worn on the skin.",
+   "part": 4
+  },
+  {
+   "start": 54.373,
+   "end": 58.555,
+   "show": "It's under 6 micrometers thick and changes color with electricity.",
+   "part": 4
+  },
+  {
+   "start": 58.805,
+   "end": 61.898,
+   "show": "Getting 16 pixels working on an arm is impressive.",
+   "part": 4
+  },
+  {
+   "start": 62.948,
+   "end": 67.172,
+   "show": "Last up, a homegrown model called edama-petit-0.1.",
+   "part": 5
+  },
+  {
+   "start": 67.422,
+   "end": 72.243,
+   "show": "A team of three built this Japanese and English model in about 2.8 months.",
+   "part": 5
+  },
+  {
+   "start": 72.493,
+   "end": 76.931,
+   "show": "With weights available as a research preview, there are more options to explore.",
+   "part": 5
+  },
+  {
+   "start": 77.981,
+   "end": 83.079,
+   "show": "Today's spotlight is Hy World 3 and the clever use of jigs in 3D printing.",
+   "part": 6
+  },
+  {
+   "start": 83.329,
+   "end": 93.185,
+   "show": "There's real fun in adding your own touch to finish things off. That was Mono Radio. Have a great day!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.46
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.46,
+   "end": 25.359
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.359,
+   "end": 38.003
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 38.003,
+   "end": 50.049
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.049,
+   "end": 62.948
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 62.948,
+   "end": 77.981
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.981,
+   "end": 95.235
+  }
+ ],
+ "made_at": "2026-12-25T06:12:49"
+}
