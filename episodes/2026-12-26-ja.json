@@ -1,0 +1,338 @@
+{
+ "title": "日本語の音声AIとESP32動画再生が話題",
+ "opening": [
+  {
+   "say": "おはようございます、十二月二十六日土曜日のものラジオです。",
+   "show": "おはようございます、12月26日土曜日のものラジオです。"
+  },
+  {
+   "say": "今日はニュースを五本、まとめてお届けします。",
+   "show": "今日はニュースを5本、まとめてお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "日本語の全二重音声AI",
+   "points": [
+    "Apache 2.0で一般公開",
+    "聞きながら応答、相づち対応",
+    "人手評価でHaru-4Bに勝率68%"
+   ],
+   "url": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+   "lines": [
+    {
+     "say": "まずは日本語の音声エーアイ、国立情報学研究所がエルエルエムジェーピーライブを公開しました。",
+     "show": "まずは日本語の音声AI、国立情報学研究所がLLM-jp-Liveを公開しました。"
+    },
+    {
+     "say": "聞きながら話せて、相づちや割り込みにも対応するんです。",
+     "show": "聞きながら話せて、相づちや割り込みにも対応するんです。"
+    }
+   ],
+   "details": [
+    "LLM-jp-4 8B Instructを基盤とする音声対話モデルです。",
+    "相手の音声を聞きながら応答を生成し、割り込みにも対応します。",
+    "引き分けを除く勝率です。Haru-122Bとの総合評価では有意差がありませんでした。"
+   ],
+   "link": {
+    "url": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+    "title": "同時双方向音声対話モデル「LLM-jp-Live」の公開 ～日本語大規模言語モデルを起点とした学習により 質問応答能力を大幅に向上～ - 国立情報学研究所 / National Institute of Informatics",
+    "site": "国立情報学研究所 / National Institute of Informatics",
+    "description": "国立情報学研究所は、情報学という新しい研究分野での「未来価値創成」を目指すわが国唯一の学術総合研究所として、ネットワーク、ソフトウェア、コンテンツなどの情報関連分野の新しい理論・方法論から応用展開までの研究開発を総合的に推進しています。",
+    "image": "https://www.nii.ac.jp/_img/ogp.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Nano Code2Video公開",
+   "points": [
+    "Blender映像をコードで制作",
+    "コード量51.4%・費用53.2%減",
+    "40秒の映像に約4,500ドル"
+   ],
+   "url": "https://nanolize.github.io/nanolize-code2video-page/",
+   "lines": [
+    {
+     "say": "続いては三ディーの話題、エヌビディアの研究チームがナノコードツービデオを公開しました。",
+     "show": "続いては3Dの話題、NVIDIAの研究チームがNano Code2Videoを公開しました。"
+    },
+    {
+     "say": "ブレンダーのシーンをコードで作るので、あとから編集できるのがポイントです。",
+     "show": "Blenderのシーンをコードで作るので、あとから編集できるのがポイントです。"
+    }
+   ],
+   "details": [
+    "単体のコーディングエージェント向けスキルと、複数エージェントの制作基盤を公開しました。",
+    "23件の比較での平均です。セッショントークンは68.7%減と報告されています。",
+    "515エージェントセッションを使い、モデル費は4,518.60ドルです。GPU費は別途です。"
+   ],
+   "link": {
+    "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+    "site": "The Decoder",
+    "description": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 ho",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+    "icon": "https://the-decoder.com/resources/favicons/android-chrome-256x256.png?v=3",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://nanolize.github.io/nanolize-code2video-page/",
+    "title": "Code to Video, but Nano",
+    "site": "nanolize.github.io",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "ESP32-S3で動画再生",
+   "points": [
+    "800×448・24fpsで再生",
+    "MITライセンスで公開",
+    "1時間の映像で約195MB"
+   ],
+   "url": "https://github.com/emresurucu/ELV1/blob/main/docs/DESIGN.md",
+   "lines": [
+    {
+     "say": "電子工作では、イーエスピーサーティツーエススリーだけで動画を滑らかに再生するイーエルブイワンが登場です。",
+     "show": "電子工作では、ESP32-S3だけで動画を滑らかに再生するELV1が登場です。"
+    },
+    {
+     "say": "八百かける四百四十八の映像を、毎秒二十四コマで動かします。",
+     "show": "800×448の映像を、毎秒24コマで動かします。"
+    }
+   ],
+   "details": [
+    "8MB PSRAMの実機で60秒の動画を再生し、表示遅延フレームは0でした。",
+    "動画コーデック、PC用変換ツール、再生ソフトを公開しています。",
+    "音声込みの目安です。PC側で復号負荷を予測して圧縮を調整する設計です。"
+   ],
+   "link": {
+    "url": "https://github.com/emresurucu/ELV1/blob/main/docs/DESIGN.md",
+    "title": "ELV1/docs/DESIGN.md at main · emresurucu/ELV1",
+    "site": "GitHub",
+    "description": "Real-time 24 FPS 800x448 video on an ESP32-S3. No video hardware, better compression than H.264. - emresurucu/ELV1",
+    "image": "https://opengraph.githubassets.com/fcb800c6db8b2e5a51dcb6d89d945736ce5ff381c7f90b74681850236d576414/emresurucu/ELV1",
+    "icon": null
+   }
+  },
+  {
+   "label": "VENTUNO Q国内発売",
+   "points": [
+    "40 TOPSのAI演算性能",
+    "税込72,800円で発売",
+    "技適番号つき、60W電源推奨"
+   ],
+   "url": "https://fabscene.com/new/news/akizuki-arduino-ventuno-q/",
+   "lines": [
+    {
+     "say": "ここからは国内発売の話題、秋月電子でアルデュイーノ ベンチュノキューが発売されました。",
+     "show": "ここからは国内発売の話題、秋月電子でArduino VENTUNO Qが発売されました。"
+    },
+    {
+     "say": "四十トップスのエッジエーアイボードで、画像認識とモーター制御を一枚で担えます。",
+     "show": "40 TOPSのエッジAIボードで、画像認識とモーター制御を一枚で担えます。"
+    }
+   ],
+   "details": [
+    "公称値です。16GB LPDDR5 RAMと64GB eMMCを備えます。",
+    "Qualcomm Dragonwing IQ8とSTM32H5F5を搭載するAI・ロボット向けボードです。",
+    "国内販売品には技適番号が記載され、高負荷時は60W以上の電源が推奨されます。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/news/akizuki-arduino-ventuno-q/",
+    "title": "秋月電子通商、ArduinoのAI向けボード「VENTUNO Q」を発売 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "秋月電子通商が、ArduinoのエッジAI向けボード「VENTUNO Q」を7万2800円（税込）で発売した。商品ページには工事設計認証（技適）の番号も記載されている。番号はQualcommの無線モジュールの認証として登録されている。AI処理などで負荷が高い場合は、60W以上の電源を推奨している。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-248.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "Pi向けTinyGo移植",
+   "points": [
+    "OSなしでPiを直接実行",
+    "Pi Picoでリセット制御",
+    "現在は0.46開発版"
+   ],
+   "url": "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
+   "lines": [
+    {
+     "say": "最後はラズベリーパイの話です。デイブ・チェイニーさんがタイニーゴーの移植を公開しました。",
+     "show": "最後はRaspberry Piの話です。Dave Cheneyさんが TinyGo の移植を公開しました。"
+    },
+    {
+     "say": "リナックスなしで、直接プログラムを動かせてしまいます。",
+     "show": "Linuxなしで、直接プログラムを動かせてしまいます。"
+    }
+   ],
+   "details": [
+    "U-Bootを使い、シリアル経由でプログラムをRAMに転送して実行します。",
+    "Pi Picoがシリアル変換器兼リセット制御になり、SDカードの抜き差しが不要になります。",
+    "Raspberry Pi BCM283xシリーズ向けで、Pi 4・5は対応表に含まれません。"
+   ],
+   "link": {
+    "url": "https://devfeed.tech/articles/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x-195978",
+    "title": "Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x · DevFeed",
+    "site": "DevFeed",
+    "description": "For December I ported TinyGo to run on the Raspberry Pi BCM283x series of single board computers. This will ship in TinyGo 0.46 early next year, but thanks to our recently",
+    "image": "https://devfeed.tech/opengraph.png",
+    "icon": "https://devfeed.tech/_next/static/media/devfeed-icon-180.378a064_cleed.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
+    "title": "Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x · The acme of foolishness",
+    "site": "The acme of foolishness",
+    "description": "Not so tiny now",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、日本語の音声エーアイと、動画再生のイーエルブイワンです。",
+   "show": "今日の注目は、日本語の音声AIと、動画再生のELV1です。"
+  },
+  {
+   "say": "組み合わせたら面白そうですね。それでは、よい週末を。",
+   "show": "組み合わせたら面白そうですね。それでは、よい週末を。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-26",
+ "lang": "ja",
+ "seconds": 81.94,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.938,
+   "show": "おはようございます、12月26日土曜日のものラジオです。",
+   "part": 0
+  },
+  {
+   "start": 5.188,
+   "end": 8.075,
+   "show": "今日はニュースを5本、まとめてお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.125,
+   "end": 15.739,
+   "show": "まずは日本語の音声AI、国立情報学研究所がLLM-jp-Liveを公開しました。",
+   "part": 1
+  },
+  {
+   "start": 15.989,
+   "end": 19.77,
+   "show": "聞きながら話せて、相づちや割り込みにも対応するんです。",
+   "part": 1
+  },
+  {
+   "start": 20.82,
+   "end": 26.528,
+   "show": "続いては3Dの話題、NVIDIAの研究チームがNano Code2Videoを公開しました。",
+   "part": 2
+  },
+  {
+   "start": 26.778,
+   "end": 31.534,
+   "show": "Blenderのシーンをコードで作るので、あとから編集できるのがポイントです。",
+   "part": 2
+  },
+  {
+   "start": 32.584,
+   "end": 39.569,
+   "show": "電子工作では、ESP32-S3だけで動画を滑らかに再生するELV1が登場です。",
+   "part": 3
+  },
+  {
+   "start": 39.819,
+   "end": 44.993,
+   "show": "800×448の映像を、毎秒24コマで動かします。",
+   "part": 3
+  },
+  {
+   "start": 46.043,
+   "end": 52.436,
+   "show": "ここからは国内発売の話題、秋月電子でArduino VENTUNO Qが発売されました。",
+   "part": 4
+  },
+  {
+   "start": 52.686,
+   "end": 58.162,
+   "show": "40 TOPSのエッジAIボードで、画像認識とモーター制御を一枚で担えます。",
+   "part": 4
+  },
+  {
+   "start": 59.212,
+   "end": 65.292,
+   "show": "最後はRaspberry Piの話です。Dave Cheneyさんが TinyGo の移植を公開しました。",
+   "part": 5
+  },
+  {
+   "start": 65.542,
+   "end": 69.253,
+   "show": "Linuxなしで、直接プログラムを動かせてしまいます。",
+   "part": 5
+  },
+  {
+   "start": 70.303,
+   "end": 75.57,
+   "show": "今日の注目は、日本語の音声AIと、動画再生のELV1です。",
+   "part": 6
+  },
+  {
+   "start": 75.82,
+   "end": 79.891,
+   "show": "組み合わせたら面白そうですね。それでは、よい週末を。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.125
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.125,
+   "end": 20.82
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 20.82,
+   "end": 32.584
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 32.584,
+   "end": 46.043
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 46.043,
+   "end": 59.212
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.212,
+   "end": 70.303
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 70.303,
+   "end": 81.941
+  }
+ ],
+ "made_at": "2026-12-26T06:12:14"
+}
