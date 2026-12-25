@@ -1,0 +1,338 @@
+{
+ "title": "Japanese Voice AI and Video Playback on ESP32 Make Waves",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio on this Saturday, December twenty-sixth.",
+   "show": "Good morning, and welcome to Mono Radio on this Saturday, December 26."
+  },
+  {
+   "say": "We have five stories for you today, all rolled into one.",
+   "show": "We have five stories for you today, all rolled into one."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were a Japanese voice A I and E L V one for video playback.",
+   "show": "Today's highlights were a Japanese voice AI and ELV1 for video playback."
+  },
+  {
+   "say": "Imagine putting them together. That would be fun. Have a great weekend, everyone.",
+   "show": "Imagine putting them together. That would be fun. Have a great weekend, everyone."
+  }
+ ],
+ "news": [
+  {
+   "label": "Full-duplex Japanese voice AI",
+   "points": [
+    "Released openly under Apache 2.0",
+    "Responds while listening, handles backchannels",
+    "68% win rate vs Haru-4B in human evals"
+   ],
+   "details": [
+    "It is a spoken dialogue model built on LLM-jp-4 8B Instruct.",
+    "It generates replies while still listening to the speaker and handles interruptions.",
+    "That win rate excludes ties. Overall, there was no significant difference against Haru-122B."
+   ],
+   "lines": [
+    {
+     "say": "First up, a Japanese voice A I. The National Institute of Informatics has released L L M J P Live.",
+     "show": "First up, a Japanese voice AI. The National Institute of Informatics released LLM-jp-Live."
+    },
+    {
+     "say": "It can talk while it listens, and it even handles backchannels and interruptions.",
+     "show": "It can talk while it listens, and it even handles backchannels and interruptions."
+    }
+   ],
+   "url": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+   "link": {
+    "url": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+    "title": "同時双方向音声対話モデル「LLM-jp-Live」の公開 ～日本語大規模言語モデルを起点とした学習により 質問応答能力を大幅に向上～ - 国立情報学研究所 / National Institute of Informatics",
+    "site": "国立情報学研究所 / National Institute of Informatics",
+    "description": "国立情報学研究所は、情報学という新しい研究分野での「未来価値創成」を目指すわが国唯一の学術総合研究所として、ネットワーク、ソフトウェア、コンテンツなどの情報関連分野の新しい理論・方法論から応用展開までの研究開発を総合的に推進しています。",
+    "image": "https://www.nii.ac.jp/_img/ogp.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Nano Code2Video released",
+   "points": [
+    "Makes Blender videos with code",
+    "51.4% less code, 53.2% lower cost",
+    "About $4,500 for 40 seconds of video"
+   ],
+   "details": [
+    "It ships a skill for a single coding agent and a multi-agent production framework.",
+    "These are averages over 23 comparisons. Session tokens were reportedly down 68.7%.",
+    "It used 515 agent sessions, with model costs of $4,518.60. GPU costs are separate."
+   ],
+   "lines": [
+    {
+     "say": "Next, a three D story. A research team at Nvidia has released Nano Code Two Video.",
+     "show": "Next, a 3D story. A research team at NVIDIA released Nano Code2Video."
+    },
+    {
+     "say": "It builds Blender scenes with code, so the big plus is that you can edit them afterward.",
+     "show": "It builds Blender scenes with code, so you can edit them afterward."
+    }
+   ],
+   "url": "https://nanolize.github.io/nanolize-code2video-page/",
+   "link": {
+    "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+    "site": "The Decoder",
+    "description": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 ho",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+    "icon": "https://the-decoder.com/resources/favicons/android-chrome-256x256.png?v=3",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://nanolize.github.io/nanolize-code2video-page/",
+    "title": "Code to Video, but Nano",
+    "site": "nanolize.github.io",
+    "description": null,
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Video playback on the ESP32-S3",
+   "points": [
+    "Plays 800×448 video at 24fps",
+    "Released under the MIT license",
+    "About 195MB per hour of video"
+   ],
+   "details": [
+    "On real hardware with 8MB of PSRAM, it played a 60-second video with zero delayed display frames.",
+    "It provides a video codec, a PC conversion tool, and player software.",
+    "That figure includes audio. The design predicts decoding load on the PC and tunes compression to match."
+   ],
+   "lines": [
+    {
+     "say": "In the maker world, E L V one has arrived, playing video smoothly on just an E S P thirty-two S three.",
+     "show": "In the maker world, ELV1 plays video smoothly on just an ESP32-S3."
+    },
+    {
+     "say": "It runs eight hundred by four forty-eight video at twenty-four frames per second.",
+     "show": "It runs 800×448 video at 24 frames per second."
+    }
+   ],
+   "url": "https://github.com/emresurucu/ELV1/blob/main/docs/DESIGN.md",
+   "link": {
+    "url": "https://github.com/emresurucu/ELV1/blob/main/docs/DESIGN.md",
+    "title": "ELV1/docs/DESIGN.md at main · emresurucu/ELV1",
+    "site": "GitHub",
+    "description": "Real-time 24 FPS 800x448 video on an ESP32-S3. No video hardware, better compression than H.264. - emresurucu/ELV1",
+    "image": "https://opengraph.githubassets.com/fcb800c6db8b2e5a51dcb6d89d945736ce5ff381c7f90b74681850236d576414/emresurucu/ELV1",
+    "icon": null
+   }
+  },
+  {
+   "label": "VENTUNO Q on sale in Japan",
+   "points": [
+    "40 TOPS of AI performance",
+    "On sale for 72,800 yen with tax",
+    "Has Japan radio certification, 60W supply advised"
+   ],
+   "details": [
+    "That is the rated figure. The board has 16GB of LPDDR5 RAM and 64GB of eMMC.",
+    "It is an AI and robotics board with a Qualcomm Dragonwing IQ8 and an STM32H5F5.",
+    "Units sold in Japan carry a radio certification number, and a power supply of 60 watts or more is advised under heavy load."
+   ],
+   "lines": [
+    {
+     "say": "Now for a launch in Japan. Akizuki Denshi has started selling the Arduino Ventuno Q.",
+     "show": "Now for a launch in Japan. Akizuki Denshi is selling the Arduino VENTUNO Q."
+    },
+    {
+     "say": "It's a forty tops edge A I board that handles both image recognition and motor control on one board.",
+     "show": "It's a 40 TOPS edge AI board handling image recognition and motor control."
+    }
+   ],
+   "url": "https://fabscene.com/new/news/akizuki-arduino-ventuno-q/",
+   "link": {
+    "url": "https://fabscene.com/new/news/akizuki-arduino-ventuno-q/",
+    "title": "秋月電子通商、ArduinoのAI向けボード「VENTUNO Q」を発売 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "秋月電子通商が、ArduinoのエッジAI向けボード「VENTUNO Q」を7万2800円（税込）で発売した。商品ページには工事設計認証（技適）の番号も記載されている。番号はQualcommの無線モジュールの認証として登録されている。AI処理などで負荷が高い場合は、60W以上の電源を推奨している。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-248.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "TinyGo port for Raspberry Pi",
+   "points": [
+    "Runs directly on the Pi, no OS",
+    "Reset control with a Pi Pico",
+    "Currently a 0.46 development version"
+   ],
+   "details": [
+    "It uses U-Boot to send programs to RAM over serial and run them.",
+    "A Pi Pico acts as both serial converter and reset controller, so you no longer need to swap the SD card.",
+    "It targets the Raspberry Pi BCM283x series, and the Pi 4 and 5 are not in the support table."
+   ],
+   "lines": [
+    {
+     "say": "Last up is Raspberry Pi. A new Tiny Go port has been published.",
+     "show": "Last up is Raspberry Pi. A new TinyGo port has been published."
+    },
+    {
+     "say": "It runs your programs directly, with no Linux needed.",
+     "show": "It runs your programs directly, with no Linux needed."
+    }
+   ],
+   "url": "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
+   "link": {
+    "url": "https://devfeed.tech/articles/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x-195978",
+    "title": "Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x · DevFeed",
+    "site": "DevFeed",
+    "description": "For December I ported TinyGo to run on the Raspberry Pi BCM283x series of single board computers. This will ship in TinyGo 0.46 early next year, but thanks to our recently",
+    "image": "https://devfeed.tech/opengraph.png",
+    "icon": "https://devfeed.tech/_next/static/media/devfeed-icon-180.378a064_cleed.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://dave.cheney.net/2026/12/24/advent-of-tinygo-porting-tinygo-to-the-raspberry-pi-bcm283x",
+    "title": "Advent of TinyGo: porting TinyGo to the Raspberry Pi BCM283x · The acme of foolishness",
+    "site": "The acme of foolishness",
+    "description": "Not so tiny now",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-26",
+ "lang": "en",
+ "seconds": 81.65,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.272,
+   "show": "Good morning, and welcome to Mono Radio on this Saturday, December 26.",
+   "part": 0
+  },
+  {
+   "start": 5.522,
+   "end": 8.679,
+   "show": "We have five stories for you today, all rolled into one.",
+   "part": 0
+  },
+  {
+   "start": 9.729,
+   "end": 17.281,
+   "show": "First up, a Japanese voice AI. The National Institute of Informatics released LLM-jp-Live.",
+   "part": 1
+  },
+  {
+   "start": 17.531,
+   "end": 21.969,
+   "show": "It can talk while it listens, and it even handles backchannels and interruptions.",
+   "part": 1
+  },
+  {
+   "start": 23.019,
+   "end": 28.736,
+   "show": "Next, a 3D story. A research team at NVIDIA released Nano Code2Video.",
+   "part": 2
+  },
+  {
+   "start": 28.986,
+   "end": 33.893,
+   "show": "It builds Blender scenes with code, so you can edit them afterward.",
+   "part": 2
+  },
+  {
+   "start": 34.943,
+   "end": 42.025,
+   "show": "In the maker world, ELV1 plays video smoothly on just an ESP32-S3.",
+   "part": 3
+  },
+  {
+   "start": 42.275,
+   "end": 46.755,
+   "show": "It runs 800×448 video at 24 frames per second.",
+   "part": 3
+  },
+  {
+   "start": 47.805,
+   "end": 53.629,
+   "show": "Now for a launch in Japan. Akizuki Denshi is selling the Arduino VENTUNO Q.",
+   "part": 4
+  },
+  {
+   "start": 53.879,
+   "end": 60.109,
+   "show": "It's a 40 TOPS edge AI board handling image recognition and motor control.",
+   "part": 4
+  },
+  {
+   "start": 61.159,
+   "end": 65.105,
+   "show": "Last up is Raspberry Pi. A new TinyGo port has been published.",
+   "part": 5
+  },
+  {
+   "start": 65.355,
+   "end": 68.534,
+   "show": "It runs your programs directly, with no Linux needed.",
+   "part": 5
+  },
+  {
+   "start": 69.584,
+   "end": 74.875,
+   "show": "Today's highlights were a Japanese voice AI and ELV1 for video playback.",
+   "part": 6
+  },
+  {
+   "start": 75.125,
+   "end": 79.605,
+   "show": "Imagine putting them together. That would be fun. Have a great weekend, everyone.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.729
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.729,
+   "end": 23.019
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.019,
+   "end": 34.943
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 34.943,
+   "end": 47.805
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 47.805,
+   "end": 61.159
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.159,
+   "end": 69.584
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 69.584,
+   "end": 81.655
+  }
+ ],
+ "made_at": "2026-12-26T06:13:09"
+}

@@ -1,0 +1,370 @@
+{
+ "title": "Hy World 3で3D空間を物体ごとに編集",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十五日金曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月25日金曜日の朝のニュースです。"
+  },
+  {
+   "say": "今日は注目の話題を五本、さくっとお届けします。",
+   "show": "今日は注目の話題を5本、さくっとお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAIが効果音・BGM生成",
+   "points": [
+    "効果音・BGM・台詞をステレオ生成",
+    "有料プランで順次提供",
+    "API・声の複製は未対応"
+   ],
+   "url": "https://help.openai.com/ja-jp/articles/20001764-generating-sound-in-chatgpt-and-codex",
+   "lines": [
+    {
+     "say": "まずはオープンエーアイ。",
+     "show": "まずはOpenAI。"
+    },
+    {
+     "say": "チャットジーピーティーとコーデックスに、効果音やビージーエムを作る専用モデルが加わりました。",
+     "show": "ChatGPTとCodexに、効果音やBGMを作る専用モデルが加わりました。"
+    },
+    {
+     "say": "映像やゲームに合わせて音を重ねられるのが面白いですね。",
+     "show": "映像やゲームに合わせて音を重ねられるのが面白いですね。"
+    }
+   ],
+   "details": [
+    "テキスト指示から効果音、環境音、インストゥルメンタル音楽、台詞をステレオで生成し、映像やゲームのタイミングに合わせて重ねられます。",
+    "有料プランのWeb・デスクトップ版で順次提供され、ChatGPTでは高推論のWorkを使用します。",
+    "API提供、既存録音の編集、声の複製には現時点で対応していません。"
+   ],
+   "link": {
+    "url": "https://help.openai.com/ja-jp/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center",
+    "site": "OpenAI Help Center",
+    "description": "Learn how to add sound effects, ambient sounds, instrumental music, and speech to a project.",
+    "image": "https://help.openai.com/og-image.png",
+    "icon": "https://help.openai.com/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Tencent Hy World 3",
+   "points": [
+    "画像から3D空間を生成",
+    "物体を分離しメッシュ化",
+    "重み公開・料金は未確認"
+   ],
+   "url": "https://tech.ifeng.com/c/8z4CYkWDf6T",
+   "lines": [
+    {
+     "say": "続いては中国、テンセントのハイワールドスリー。",
+     "show": "続いては中国、TencentのHy World 3。"
+    },
+    {
+     "say": "画像から作った三次元空間の物体を、ブレンダーで一つずつ編集できます。",
+     "show": "画像から作った3D空間の物体を、Blenderで一つずつ編集できます。"
+    },
+    {
+     "say": "背景を丸ごと作り直さなくていいのが便利です。",
+     "show": "背景を丸ごと作り直さなくていいのが便利です。"
+    }
+   ],
+   "details": [
+    "文章や画像から8Kパノラマを生成し、異なる視点を合成して探索可能な3D Gaussian Splattingの空間を構築します。",
+    "前景の物体は背景から分離してテクスチャ付きメッシュに変換するため、Blenderで椅子などの配置を個別に変更できます。",
+    "オンライン体験が案内されていますが、重みの公開や料金は未確認です。"
+   ],
+   "link": {
+    "url": "https://tech.ifeng.com/c/8z4CYkWDf6T",
+    "title": "腾讯混元推出Hy World 3：一张图生成可自由探索、能单独挪动物体的3D世界",
+    "site": "凤凰网",
+    "description": "腾讯混元12月22日宣布推出世界模型Hy World 3，输入文字或一张图片即可生成可自由探索、编辑的3D世界。场景中的物体可以单独调整，例如在Blender中移动一把椅子，无需重新构建整个房间，用户还可切换视角漫游或借助专业3D软件重新布置场景。",
+    "image": "https://x0.ifengimg.com/ucms/2026_52/A8B9201067187C8CA951808722A633B12B7C64AB_size286_w496_h278.png",
+    "icon": "https://x0.ifengimg.com/fe/custom/ifeng.f52bd6.png"
+   }
+  },
+  {
+   "label": "造形途中で反転するFDM",
+   "points": [
+    "片側造形後に治具で反転",
+    "Blenderで治具を生成",
+    "サポート痕を避けたい"
+   ],
+   "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+   "lines": [
+    {
+     "say": "三つ目はさんディープリンターの話です。",
+     "show": "三つ目は3Dプリンターの話です。"
+    },
+    {
+     "say": "造形の途中で部品を反転させて、サポート材を減らす方法が紹介されました。",
+     "show": "造形の途中で部品を反転させて、サポート材を減らす方法が紹介されました。"
+    },
+    {
+     "say": "治具を使うのがちょっとした工夫です。",
+     "show": "治具を使うのがちょっとした工夫です。"
+    }
+   ],
+   "details": [
+    "部品の片側を造形した後、再利用可能な治具で反転固定し、残りをその上に造形します。",
+    "プレート上に位置合わせ用ガイドを造形し、Blenderアドオンで治具を生成する仕組みも紹介されています。",
+    "サポート痕を避けたい外装部品や曲面の造形に役立つ発想です。位置決め精度や接合部の強度は個別に検証が必要です。"
+   ],
+   "link": {
+    "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+    "title": "Fixture Based 3D Printing For No Supports",
+    "site": "Hackaday",
+    "description": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and not have any overhangs that need support. Neve…",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png",
+    "icon": "https://hackaday.com/wp-content/themes/hackaday-2/img/hackaday-logo_1024x1024.png?v=3"
+   }
+  },
+  {
+   "label": "皮膚に貼れる伸縮ディスプレイ",
+   "points": [
+    "厚さ6µm以下・2V駆動",
+    "50%伸ばしても表示",
+    "腕で16画素を個別駆動"
+   ],
+   "url": "https://www.rcast.u-tokyo.ac.jp/ja/news/release/20261223_2.html",
+   "lines": [
+    {
+     "say": "次は日本から、皮膚に貼れる伸び縮みするディスプレイです。",
+     "show": "次は日本から、皮膚に貼れる伸び縮みするディスプレイです。"
+    },
+    {
+     "say": "厚さ六マイクロメートル以下で、電気で色が変わる仕組みです。",
+     "show": "厚さ6µm以下で、電気で色が変わる仕組みです。"
+    },
+    {
+     "say": "腕の上で十六画素を動かせたのがすごいですね。",
+     "show": "腕の上で16画素を動かせたのがすごいですね。"
+    }
+   ],
+   "details": [
+    "伸縮性導電性高分子と電解質を用いた極薄のエレクトロクロミック表示素子で、2Vで半透明から濃い青へ変化します。",
+    "50%伸ばした状態や、20%の伸縮を1000回繰り返した後でも表示を確認しました。",
+    "腕の上で4×4の16画素を個別駆動することに成功しました。"
+   ],
+   "link": {
+    "url": "https://www.rcast.u-tokyo.ac.jp/ja/news/release/20261223_2.html",
+    "title": "皮膚そのものがディスプレイに―肌に密着し、伸び縮みして蒸れない極薄ディスプレイを開発― | 東京大学 先端科学技術研究センター",
+    "site": "東京大学 先端科学技術研究センター",
+    "description": null,
+    "image": "https://www.rcast.u-tokyo.ac.jp/content/000028205.jpg",
+    "icon": "https://www.rcast.u-tokyo.ac.jp/content/000017986.png"
+   }
+  },
+  {
+   "label": "国産MoE edama-petit",
+   "points": [
+    "総31.2B・活性3.2B",
+    "3人・約2.8カ月で開発",
+    "Apache 2.0で重み公開"
+   ],
+   "url": "https://prtimes.com/main/html/rd/p/000000011.000163535.html",
+   "lines": [
+    {
+     "say": "最後は国産モデル、エダマプチゼロ点一です。",
+     "show": "最後は国産モデル、edama-petit-0.1です。"
+    },
+    {
+     "say": "三人で約二カ月ほどで作った、日本語と英語向けのモデルです。",
+     "show": "3人で約2.8カ月ほどで作った、日本語と英語向けのモデルです。"
+    },
+    {
+     "say": "重みが使える研究プレビューで、選択肢が増えました。",
+     "show": "重みが使える研究プレビューで、選択肢が増えました。"
+    }
+   ],
+   "details": [
+    "既存モデルの重みを引き継がずに学習した、日本語・英語向けのMoEモデルです。",
+    "開発元の評価では同規模のNVIDIAモデルに対し約3分の1の事前学習コストで、比較対象の総合性能を上回りました。",
+    "研究プレビューとして重みを利用できます。4bit量子化でも重みだけで理論上約15.6GB必要です。"
+   ],
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000000011.000163535.html",
+    "title": "Third Intelligenceが小規模言語モデル「edama-petit-0.1」を公開、日本国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社Third Intelligenceのプレスリリース（2026年12月21日 17時00分）Third Intelligenceが小規模言語モデル「edama-petit-0.1」を公開、日本国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能",
+    "image": "https://prcdn.freetls.fastly.net/release_image/163535/11/163535-11-5bb2bf5b470bfe40f8db6b9d2563ea18-2000x766.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ハイワールドスリーと治具を使った造形です。",
+   "show": "今日の注目は、Hy World 3と治具を使った造形です。"
+  },
+  {
+   "say": "エーアイで作った素材も造形の工夫も、手を入れて仕上げる面白さがあります。ものラジオでした、いってらっしゃい。",
+   "show": "AIで作った素材も造形の工夫も、手を入れて仕上げる面白さがあります。ものラジオでした、いってらっしゃい。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-25",
+ "lang": "ja",
+ "seconds": 87.91,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.273,
+   "show": "おはようございます、ものラジオです。12月25日金曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 6.523,
+   "end": 9.909,
+   "show": "今日は注目の話題を5本、さくっとお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.959,
+   "end": 12.488,
+   "show": "まずはOpenAI。",
+   "part": 1
+  },
+  {
+   "start": 12.738,
+   "end": 18.562,
+   "show": "ChatGPTとCodexに、効果音やBGMを作る専用モデルが加わりました。",
+   "part": 1
+  },
+  {
+   "start": 18.812,
+   "end": 22.697,
+   "show": "映像やゲームに合わせて音を重ねられるのが面白いですね。",
+   "part": 1
+  },
+  {
+   "start": 23.747,
+   "end": 27.133,
+   "show": "続いては中国、TencentのHy World 3。",
+   "part": 2
+  },
+  {
+   "start": 27.383,
+   "end": 32.58,
+   "show": "画像から作った3D空間の物体を、Blenderで一つずつ編集できます。",
+   "part": 2
+  },
+  {
+   "start": 32.83,
+   "end": 35.972,
+   "show": "背景を丸ごと作り直さなくていいのが便利です。",
+   "part": 2
+  },
+  {
+   "start": 37.022,
+   "end": 39.421,
+   "show": "三つ目は3Dプリンターの話です。",
+   "part": 3
+  },
+  {
+   "start": 39.671,
+   "end": 45.17,
+   "show": "造形の途中で部品を反転させて、サポート材を減らす方法が紹介されました。",
+   "part": 3
+  },
+  {
+   "start": 45.42,
+   "end": 47.517,
+   "show": "治具を使うのがちょっとした工夫です。",
+   "part": 3
+  },
+  {
+   "start": 48.567,
+   "end": 52.452,
+   "show": "次は日本から、皮膚に貼れる伸び縮みするディスプレイです。",
+   "part": 4
+  },
+  {
+   "start": 52.702,
+   "end": 56.715,
+   "show": "厚さ6µm以下で、電気で色が変わる仕組みです。",
+   "part": 4
+  },
+  {
+   "start": 56.965,
+   "end": 60.27,
+   "show": "腕の上で16画素を動かせたのがすごいですね。",
+   "part": 4
+  },
+  {
+   "start": 61.32,
+   "end": 64.613,
+   "show": "最後は国産モデル、edama-petit-0.1です。",
+   "part": 5
+  },
+  {
+   "start": 64.863,
+   "end": 69.387,
+   "show": "3人で約2.8カ月ほどで作った、日本語と英語向けのモデルです。",
+   "part": 5
+  },
+  {
+   "start": 69.637,
+   "end": 73.302,
+   "show": "重みが使える研究プレビューで、選択肢が増えました。",
+   "part": 5
+  },
+  {
+   "start": 74.352,
+   "end": 78.272,
+   "show": "今日の注目は、Hy World 3と治具を使った造形です。",
+   "part": 6
+  },
+  {
+   "start": 78.522,
+   "end": 85.856,
+   "show": "AIで作った素材も造形の工夫も、手を入れて仕上げる面白さがあります。ものラジオでした、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.959
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.959,
+   "end": 23.747
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.747,
+   "end": 37.022
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.022,
+   "end": 48.567
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 48.567,
+   "end": 61.32
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.32,
+   "end": 74.352
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 74.352,
+   "end": 87.906
+  }
+ ],
+ "made_at": "2026-12-25T06:11:53"
+}

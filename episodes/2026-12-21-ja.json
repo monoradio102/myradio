@@ -1,0 +1,370 @@
+{
+ "title": "駆動を共有する機械式ディスプレイ FlipTrack",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十一日、月曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月21日、月曜日の朝のニュースです。"
+  },
+  {
+   "say": "今日は、AIと3Dと電子工作から、五本をお届けします。",
+   "show": "今日は、AIと3Dと電子工作から、5本をお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Meta Muse Glimmer 1.5",
+   "points": [
+    "30Bの画像・動画対応モデル",
+    "32GB RAMで100万トークン",
+    "llama.cppやvLLMに対応"
+   ],
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "lines": [
+    {
+     "say": "まずはメタから、ローカルで動かせるAIの話です。",
+     "show": "まずはMetaから、ローカルで動かせるAIの話です。"
+    },
+    {
+     "say": "さんじゅうビーの、画像と動画も読めるモデルが、アパッチツーポイントゼロで公開されました。",
+     "show": "30Bの、画像と動画も読めるモデルが、Apache 2.0で公開されました。"
+    },
+    {
+     "say": "量子化版もあって、三十二ギガバイトのメモリで百万トークンを扱えるそうですよ。",
+     "show": "量子化版もあって、32GBのメモリで100万トークンを扱えるそうですよ。"
+    }
+   ],
+   "details": [
+    "Metaが画像・動画入力に対応した30BのDenseモデルを、Apache 2.0で公開しました。",
+    "INT4とNVFP4の量子化版と4bit KVキャッシュを使うと、32GB RAMで100万トークンを扱えると説明しています。",
+    "SGLangなどにも対応します。ローカルの開発エージェントや画像認識アプリの選択肢が増えます。"
+   ],
+   "link": {
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+    "site": "Meta AI Research",
+    "description": "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.",
+    "image": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp",
+    "icon": null
+   }
+  },
+  {
+   "label": "AIで設計、空気質モニター",
+   "points": [
+    "AIで基板と筐体を設計",
+    "15日で試作、費用は約718ユーロ",
+    "コネクターの向きを誤り修正"
+   ],
+   "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+   "lines": [
+    {
+     "say": "続いては、AIと作った電子工作です。",
+     "show": "続いては、AIと作った電子工作です。"
+    },
+    {
+     "say": "基板もキャドも未経験の人が、AIを使って空気質モニターのピアフを、十五日で試作しました。",
+     "show": "基板もCADも未経験の人が、AIを使って空気質モニターのPiafを、15日で試作しました。"
+    },
+    {
+     "say": "コネクターの向きを間違えたけど、基板を直して完成させたそうです。",
+     "show": "コネクターの向きを間違えたけど、基板を直して完成させたそうです。"
+    }
+   ],
+   "details": [
+    "基板設計とCADが未経験の作者が、GeminiとAntigravityを使って製作しました。",
+    "基板5枚と筐体2個などの費用が約718ユーロです。ESP32と4.26インチ電子ペーパーを使っています。",
+    "電子ペーパーのコネクターの接点方向を誤りましたが、実物の基板を修正して完成させました。"
+   ],
+   "link": {
+    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "title": "My first hardware project in Shenzhen",
+    "site": "livingmechanisms.com",
+    "description": "I gave myself 15 days to build an air quality monitor before flying back to France. I’d never designed a PCB or used CAD, so my plan was to “vibe code” the whole thing.",
+    "image": "https://livingmechanisms.com/share.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "FlipTrack 機械式表示",
+   "points": [
+    "9個のソレノイドで441画素",
+    "ESP32-S3とモーター1個",
+    "CADや基板、ファーム公開"
+   ],
+   "url": "https://github.com/griffotron/FlipTrack#introduction",
+   "lines": [
+    {
+     "say": "お次は3Dプリントの作品、フリップトラックです。",
+     "show": "お次は3Dプリントの作品、FlipTrackです。"
+    },
+    {
+     "say": "九個のソレノイドで、四百四十一画素を反転させる機械式ディスプレイなんです。",
+     "show": "9個のソレノイドで、441画素を反転させる機械式ディスプレイなんです。"
+    },
+    {
+     "say": "画素ごとに部品を付けず、駆動を共有する発想が面白いですね。",
+     "show": "画素ごとに部品を付けず、駆動を共有する発想が面白いですね。"
+    }
+   ],
+   "details": [
+    "3Dプリント製の画素を、ベルトで動く台車の9個のソレノイドで列ごとに反転させます。",
+    "ブラウザから文字や絵、時計を表示できます。",
+    "CAD、KiCad基板、ファームウェアが公開されています。動作音と大型化には課題があります。"
+   ],
+   "link": {
+    "url": "https://github.com/griffotron/FlipTrack#introduction",
+    "title": "GitHub - griffotron/FlipTrack",
+    "site": "GitHub",
+    "description": "Contribute to griffotron/FlipTrack development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/0673e97ea68442a6f01e4c46711fcf2efca7d66127c4897ce0e768cb9c8d1565/griffotron/FlipTrack",
+    "icon": null
+   }
+  },
+  {
+   "label": "レーザー給電で12時間飛行",
+   "points": [
+    "100m超離れたドローンに給電",
+    "12時間の飛行を維持",
+    "移動する機体にも給電"
+   ],
+   "url": "https://prtimes.com/main/html/rd/p/000000009.000170243.html",
+   "lines": [
+    {
+     "say": "次は、スケールの大きい話です。",
+     "show": "次は、スケールの大きい話です。"
+    },
+    {
+     "say": "国産のソラニカが、レーザーで百メートル以上離れたドローンに給電して、十二時間の飛行を実証しました。",
+     "show": "国産のSolaNikaが、レーザーで100m以上離れたドローンに給電して、12時間の飛行を実証しました。"
+    },
+    {
+     "say": "最大の受電電力は二百二十五ワットです。",
+     "show": "最大の受電電力は225Wです。"
+    }
+   ],
+   "details": [
+    "埼玉県内のトンネルで、レーザーによる無線給電を行いました。",
+    "国産のSolaNikaが発表しました。最大受電電力は225Wです。",
+    "別の試験で、約100〜150mの範囲を移動する機体への給電も確認しています。"
+   ],
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000000009.000170243.html",
+    "title": "レーザー無線給電のSolaNika飛行中のドローンへ12時間連続給電に成功（世界初※）",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社SolaNikaのプレスリリース（2026年12月18日 08時00分）レーザー無線給電のSolaNika飛行中のドローンへ12時間連続給電に成功（世界初※）",
+    "image": "https://prcdn.freetls.fastly.net/release_image/170243/9/170243-9-4c65dd046a5174a4e94f1633c63ba9cd-1531x852.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Blenderのプロジェクト管理",
+   "points": [
+    "Blender 5.3の新機能を解説",
+    "複数ファイルで設定を共有",
+    "設定は.blender_projectに保持"
+   ],
+   "url": "https://code.blender.org/2026/11/project-setup-whats-in-and-whats-next/",
+   "lines": [
+    {
+     "say": "最後はブレンダーです。",
+     "show": "最後はBlenderです。"
+    },
+    {
+     "say": "ブレンダー五・三のプロジェクト管理機能に、日本語の詳しい解説が公開されました。",
+     "show": "Blender 5.3のプロジェクト管理機能に、日本語の詳しい解説が公開されました。"
+    },
+    {
+     "say": "複数のファイルでパス変数やアセットライブラリを共有できるのがポイントです。",
+     "show": "複数のファイルでパス変数やアセットライブラリを共有できるのがポイントです。"
+    }
+   ],
+   "details": [
+    "窓の杜が、11月10日公開のBlender 5.3で導入されたプロジェクト管理の日本語解説を公開しました。",
+    "プロジェクトルートを設定すると、パス変数やアセットライブラリ、色管理設定を共有できます。",
+    null
+   ],
+   "link": {
+    "url": "https://code.blender.org/2026/11/project-setup-whats-in-and-whats-next/",
+    "title": "Project Setup: What’s In and What’s Next — Blender Developers Blog",
+    "site": "Blender Developers Blog",
+    "description": "Blender 5.3 introduces Project Setup, a shared environment for .blend files that belong to the same project.",
+    "image": "https://code.blender.org/wp-content/uploads/2026/11/project_setup-480x270.jpg",
+    "icon": "https://code.blender.org/wp-content/uploads/2024/07/blender_developers_logo_512-200x200.png?x95207"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、駆動を共有するフリップトラックと、AIで設計から製造までつないだピアフでした。",
+   "show": "今日の注目は、駆動を共有するFlipTrackと、AIで設計から製造までつないだPiafでした。"
+  },
+  {
+   "say": "それでは、今日も素敵な一日を。ものラジオでした。",
+   "show": "それでは、今日も素敵な一日を。ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-21",
+ "lang": "ja",
+ "seconds": 100.38,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.668,
+   "show": "おはようございます、ものラジオです。12月21日、月曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 6.918,
+   "end": 11.546,
+   "show": "今日は、AIと3Dと電子工作から、5本をお届けします。",
+   "part": 0
+  },
+  {
+   "start": 12.596,
+   "end": 16.307,
+   "show": "まずはMetaから、ローカルで動かせるAIの話です。",
+   "part": 1
+  },
+  {
+   "start": 16.557,
+   "end": 22.312,
+   "show": "30Bの、画像と動画も読めるモデルが、Apache 2.0で公開されました。",
+   "part": 1
+  },
+  {
+   "start": 22.562,
+   "end": 28.05,
+   "show": "量子化版もあって、32GBのメモリで100万トークンを扱えるそうですよ。",
+   "part": 1
+  },
+  {
+   "start": 29.1,
+   "end": 32.033,
+   "show": "続いては、AIと作った電子工作です。",
+   "part": 2
+  },
+  {
+   "start": 32.283,
+   "end": 39.187,
+   "show": "基板もCADも未経験の人が、AIを使って空気質モニターのPiafを、15日で試作しました。",
+   "part": 2
+  },
+  {
+   "start": 39.437,
+   "end": 43.938,
+   "show": "コネクターの向きを間違えたけど、基板を直して完成させたそうです。",
+   "part": 2
+  },
+  {
+   "start": 44.988,
+   "end": 48.467,
+   "show": "お次は3Dプリントの作品、FlipTrackです。",
+   "part": 3
+  },
+  {
+   "start": 48.717,
+   "end": 54.1,
+   "show": "9個のソレノイドで、441画素を反転させる機械式ディスプレイなんです。",
+   "part": 3
+  },
+  {
+   "start": 54.35,
+   "end": 58.827,
+   "show": "画素ごとに部品を付けず、駆動を共有する発想が面白いですね。",
+   "part": 3
+  },
+  {
+   "start": 59.877,
+   "end": 62.253,
+   "show": "次は、スケールの大きい話です。",
+   "part": 4
+  },
+  {
+   "start": 62.503,
+   "end": 70.069,
+   "show": "国産のSolaNikaが、レーザーで100m以上離れたドローンに給電して、12時間の飛行を実証しました。",
+   "part": 4
+  },
+  {
+   "start": 70.319,
+   "end": 73.218,
+   "show": "最大の受電電力は225Wです。",
+   "part": 4
+  },
+  {
+   "start": 74.268,
+   "end": 75.506,
+   "show": "最後はBlenderです。",
+   "part": 5
+  },
+  {
+   "start": 75.756,
+   "end": 81.731,
+   "show": "Blender 5.3のプロジェクト管理機能に、日本語の詳しい解説が公開されました。",
+   "part": 5
+  },
+  {
+   "start": 81.981,
+   "end": 86.842,
+   "show": "複数のファイルでパス変数やアセットライブラリを共有できるのがポイントです。",
+   "part": 5
+  },
+  {
+   "start": 87.892,
+   "end": 94.68,
+   "show": "今日の注目は、駆動を共有するFlipTrackと、AIで設計から製造までつないだPiafでした。",
+   "part": 6
+  },
+  {
+   "start": 94.93,
+   "end": 98.328,
+   "show": "それでは、今日も素敵な一日を。ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.596
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.596,
+   "end": 29.1
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 29.1,
+   "end": 44.988
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 44.988,
+   "end": 59.877
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 59.877,
+   "end": 74.268
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 74.268,
+   "end": 87.892
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 87.892,
+   "end": 100.378
+  }
+ ],
+ "made_at": "2026-12-21T06:11:54"
+}

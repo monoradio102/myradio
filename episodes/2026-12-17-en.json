@@ -1,0 +1,370 @@
+{
+ "title": "Image Generation in Your Browser, and an AI-Designed Circuit Board",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Thursday morning, December seventeenth.",
+   "show": "Good morning, and welcome to Mono Radio. It's Thursday morning, December 17."
+  },
+  {
+   "say": "Today we have five stories about A I and three D.",
+   "show": "Today we have five stories about AI and 3D."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were Diffusers dot J S, running right in your browser, and an audio board designed by A I.",
+   "show": "Today's highlights: Diffusers.js in your browser, and an AI-designed audio board."
+  },
+  {
+   "say": "That's all for today. See you tomorrow on Mono Radio!",
+   "show": "That's all for today. See you tomorrow on Mono Radio!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Diffusers.js Launches",
+   "points": [
+    "Generate images, video and music in-browser",
+    "Supports eight model families",
+    "No server or API key needed"
+   ],
+   "details": [
+    "Using WebGPU, it can generate and edit images, upscale them, and create short videos and music right in the browser.",
+    "It supports Qwen-Image 2.1, FLUX.3 Klein, Wan 2.1 and more, loading weights without conversion.",
+    "The first run requires downloading a few gigabytes of model data."
+   ],
+   "lines": [
+    {
+     "say": "First up, Hugging Face has released Diffusers dot J S.",
+     "show": "First up, Hugging Face has released Diffusers.js."
+    },
+    {
+     "say": "Image, video and music generation can all run entirely inside your browser.",
+     "show": "Image, video and music generation can all run entirely inside your browser."
+    },
+    {
+     "say": "The best part is that you don't need a server or an A P I key.",
+     "show": "The best part is that you don't need a server or an API key."
+    }
+   ],
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "link": {
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "site": "huggingface.co",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "AI-Designed USB Audio Device",
+   "points": [
+    "Claude designed the board and firmware",
+    "Measured features worked without fixes",
+    "Actual cost: $143.06"
+   ],
+   "details": [
+    "Claude designed a 100 by 100 mm four-layer board and 2,316 lines of firmware.",
+    "The design passed 158 simulation criteria and a review by another AI.",
+    "The cost covers the board, parts and shipping, excluding import tax. The AI's total working time was 19.6 hours."
+   ],
+   "lines": [
+    {
+     "say": "Next, some electronics.",
+     "show": "Next, some electronics."
+    },
+    {
+     "say": "A U S B audio device designed by Claude was actually built and put through measurements.",
+     "show": "A USB audio device designed by Claude was actually built and measured."
+    },
+    {
+     "say": "The features that were measured worked without any circuit fixes.",
+     "show": "The features that were measured worked without any circuit fixes."
+    }
+   ],
+   "url": "https://people.ee.ethz.ch/~atuzlak/ai-hardware/",
+   "link": {
+    "url": "https://people.ee.ethz.ch/~atuzlak/ai-hardware/",
+    "title": "Can an AI design real hardware?",
+    "site": "people.ee.ethz.ch",
+    "description": "I gave an AI model the specification of a USB audio interface for electric bass. It designed the circuit, the four-layer board and the firmware. I had it made and measured it next to a commercial inte",
+    "image": "https://people.ee.ethz.ch/~atuzlak/ai-hardware/img/photo_angled.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Rust-Built CAD Tool CADIO",
+   "points": [
+    "Edit in the GUI or in Rust code, both ways",
+    "AI changes designs via CLI and MCP",
+    "Supports STEP, STL and 3MF"
+   ],
+   "details": [
+    "It's released under Apache 2.0, and people can review changes as diffs in Git.",
+    "The AI can regenerate shapes and run tests too.",
+    "Beta versions are available for macOS on Apple Silicon and Linux on x86_64."
+   ],
+   "lines": [
+    {
+     "say": "Now, a story about C A D.",
+     "show": "Now, a story about CAD."
+    },
+    {
+     "say": "Cadio, an open source C A D tool built in Rust, is now in beta.",
+     "show": "CADIO, an open source CAD tool built in Rust, is now in beta."
+    },
+    {
+     "say": "The key point is that the A I can change a design and even verify it automatically.",
+     "show": "The key point is that the AI can change a design and even verify it automatically."
+    }
+   ],
+   "url": "https://github.com/thinksmart-systems/cadio#one-part-three-ways-in",
+   "link": {
+    "url": "https://github.com/thinksmart-systems/cadio#one-part-three-ways-in",
+    "title": "GitHub - thinksmart-systems/cadio: 3D CAD for people and agents. Model visually or in Rust, verify geometry with the CADIO CLI and review changes in Git. Open-s",
+    "site": "GitHub",
+    "description": "3D CAD for people and agents. Model visually or in Rust, verify geometry with the CADIO CLI and review changes in Git. Open-source, pure Rust B-Rep and NURBS kernel. - thinksmart-systems/cadio",
+    "image": "https://repository-images.githubusercontent.com/1489599474/124e50a6-04eb-4ce0-960e-dbfc0cd8081e",
+    "icon": null
+   }
+  },
+  {
+   "label": "Google Unveils Lyria 4",
+   "points": [
+    "Turn a hummed tune into a song",
+    "Songs from 45 seconds up to 5 minutes",
+    "Edit instruments and sections separately"
+   ],
+   "details": [
+    "You can use your own playing as source material, and it's now rolling out in Google Flow Music, the Gemini API and more.",
+    null,
+    "Because tempo, instruments and lyrics are planned ahead as a timed structure, you can change specific sections or parts."
+   ],
+   "lines": [
+    {
+     "say": "Let's talk music too. Google has announced Lyria four.",
+     "show": "Let's talk music too. Google has announced Lyria 4."
+    },
+    {
+     "say": "You can create a song from a hummed tune, then edit individual instruments or sections.",
+     "show": "You can create a song from a hummed tune, then edit instruments or sections."
+    },
+    {
+     "say": "It supports songs up to five minutes long.",
+     "show": "It supports songs up to five minutes long."
+    }
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "site": "Google",
+    "description": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+   }
+  },
+  {
+   "label": "Magnetic Space Dominoes",
+   "points": [
+    "3D-printed pieces with built-in magnets",
+    "Chain reactions work even upside down",
+    "20 tabletop pieces for 3,850 yen"
+   ],
+   "details": [
+    "Pieces once made of acrylic and similar materials are now 3D-printed with built-in magnets.",
+    "Magnetic pieces and a metal track let them topple in a chain, even on a vertical surface.",
+    "A set of 100 pieces and about 1.8 meters of track costs 24,000 yen, tax included, with shipping separate."
+   ],
+   "lines": [
+    {
+     "say": "Finally, a story about three D printing.",
+     "show": "Finally, a story about 3D printing."
+    },
+    {
+     "say": "Space Dominoes with built-in magnets are going on sale in Japan in small batches.",
+     "show": "Space Dominoes with built-in magnets are going on sale in Japan in small batches."
+    },
+    {
+     "say": "It's fun that the chain reaction keeps going even when they're upside down.",
+     "show": "It's fun that the chain reaction keeps going even when they're upside down."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000006.000114176.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000006.000114176.html",
+    "title": "発想力で、どこでもドミノコースに。机から壁へコースがつながる磁石入り玩具「宇宙ドミノ」、ECで先行発売",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "アトリエヤマダ株式会社のプレスリリース（2026年12月12日 18時00分）発想力で、どこでもドミノコースに。机から壁へコースがつながる磁石入り玩具「宇宙ドミノ」、ECで先行発売",
+    "image": "https://prcdn.freetls.fastly.net/release_image/114176/6/114176-6-43fbff2fea6a4cfb046e19d5d591f592-3900x2595.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-17",
+ "lang": "en",
+ "seconds": 85.51,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.933,
+   "show": "Good morning, and welcome to Mono Radio. It's Thursday morning, December 17.",
+   "part": 0
+  },
+  {
+   "start": 6.183,
+   "end": 9.106,
+   "show": "Today we have five stories about AI and 3D.",
+   "part": 0
+  },
+  {
+   "start": 10.156,
+   "end": 13.676,
+   "show": "First up, Hugging Face has released Diffusers.js.",
+   "part": 1
+  },
+  {
+   "start": 13.926,
+   "end": 18.918,
+   "show": "Image, video and music generation can all run entirely inside your browser.",
+   "part": 1
+  },
+  {
+   "start": 19.168,
+   "end": 22.603,
+   "show": "The best part is that you don't need a server or an API key.",
+   "part": 1
+  },
+  {
+   "start": 23.653,
+   "end": 25.061,
+   "show": "Next, some electronics.",
+   "part": 2
+  },
+  {
+   "start": 25.311,
+   "end": 30.729,
+   "show": "A USB audio device designed by Claude was actually built and measured.",
+   "part": 2
+  },
+  {
+   "start": 30.979,
+   "end": 34.243,
+   "show": "The features that were measured worked without any circuit fixes.",
+   "part": 2
+  },
+  {
+   "start": 35.293,
+   "end": 37.064,
+   "show": "Now, a story about CAD.",
+   "part": 3
+  },
+  {
+   "start": 37.314,
+   "end": 41.666,
+   "show": "CADIO, an open source CAD tool built in Rust, is now in beta.",
+   "part": 3
+  },
+  {
+   "start": 41.916,
+   "end": 46.993,
+   "show": "The key point is that the AI can change a design and even verify it automatically.",
+   "part": 3
+  },
+  {
+   "start": 48.043,
+   "end": 51.222,
+   "show": "Let's talk music too. Google has announced Lyria 4.",
+   "part": 4
+  },
+  {
+   "start": 51.472,
+   "end": 56.208,
+   "show": "You can create a song from a hummed tune, then edit instruments or sections.",
+   "part": 4
+  },
+  {
+   "start": 56.458,
+   "end": 58.783,
+   "show": "It supports songs up to five minutes long.",
+   "part": 4
+  },
+  {
+   "start": 59.833,
+   "end": 62.308,
+   "show": "Finally, a story about 3D printing.",
+   "part": 5
+  },
+  {
+   "start": 62.558,
+   "end": 67.571,
+   "show": "Space Dominoes with built-in magnets are going on sale in Japan in small batches.",
+   "part": 5
+  },
+  {
+   "start": 67.821,
+   "end": 71.896,
+   "show": "It's fun that the chain reaction keeps going even when they're upside down.",
+   "part": 5
+  },
+  {
+   "start": 72.946,
+   "end": 79.965,
+   "show": "Today's highlights: Diffusers.js in your browser, and an AI-designed audio board.",
+   "part": 6
+  },
+  {
+   "start": 80.215,
+   "end": 83.457,
+   "show": "That's all for today. See you tomorrow on Mono Radio!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.156
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.156,
+   "end": 23.653
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.653,
+   "end": 35.293
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.293,
+   "end": 48.043
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 48.043,
+   "end": 59.833
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.833,
+   "end": 72.946
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 72.946,
+   "end": 85.507
+  }
+ ],
+ "made_at": "2026-12-17T06:12:46"
+}

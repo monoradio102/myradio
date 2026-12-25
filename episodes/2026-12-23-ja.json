@@ -1,0 +1,330 @@
+{
+ "title": "会話で3D設計、Claude 3D Builds登場",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十三日水曜日の朝ですね。",
+   "show": "おはようございます、ものラジオです。12月23日水曜日の朝ですね。"
+  },
+  {
+   "say": "今日はエーアイと三Dまわりのニュースを、五本お届けします。",
+   "show": "今日はAIと3Dまわりのニュースを、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Claudeが3D部品を設計",
+   "points": [
+    "Opus 5.6とSonnet 5.6公開",
+    "対話型CAD 3D Builds",
+    "STL・3MF・STEPで出力"
+   ],
+   "url": "https://claude.com/ja/changelog/design-3d-parts-in-claude",
+   "lines": [
+    {
+     "say": "まずはアンスロピックから、クロード オーパス五・六とソネット五・六が登場です。",
+     "show": "まずはAnthropicから、Claude Opus 5.6とSonnet 5.6が登場です。"
+    },
+    {
+     "say": "会話だけで、三Dプリント用の部品を設計できるベータ機能も出ました。",
+     "show": "会話だけで、3Dプリント用の部品を設計できるベータ機能も出ました。"
+    },
+    {
+     "say": "写真やスケッチから形にしてくれるのが面白いですね。",
+     "show": "写真やスケッチから形にしてくれるのが面白いですね。"
+    }
+   ],
+   "details": [
+    "視覚・空間認識を強化した新モデル2種です。API料金は従来と同じです。",
+    "写真・スケッチ・CADファイルから設計し、簡易応力試験もできます。Pro・Max・Ultra向けのベータ版です。",
+    null
+   ],
+   "link": {
+    "url": "https://claude.com/ja/changelog/design-3d-parts-in-claude",
+    "title": "Claude 3D Builds を発表、ベータ版で提供開始",
+    "site": "Claude",
+    "description": "作りたい物を説明すると、Claude が 3D モデルを設計します。そのモデルを改良、テストして、実際に製作できます。",
+    "image": "https://assets.claude.com/084273f14fd5e8f31a4df1a442b6220d65bcbff8.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+    "icon": "https://claude.com/icon.png"
+   }
+  },
+  {
+   "label": "GPT-Adaが設計能力公開",
+   "points": [
+    "限定プログラムVoyager",
+    "RISC-V CPU設計の90%が合格",
+    "ノートPCの3D設計も公開"
+   ],
+   "url": "https://openai.com/index/voyager/",
+   "lines": [
+    {
+     "say": "続いてはオープンエーアイ。ジーピーティー エイダが、シーピーユーや基板の設計能力を公開しました。",
+     "show": "続いてはOpenAI。GPT-Adaが、CPUや基板の設計能力を公開しました。"
+    },
+    {
+     "say": "ノートパソコンの三D設計まで見せていて、エーアイが設計と検証を繰り返す時代が近づいています。",
+     "show": "ノートパソコンの3D設計まで見せていて、AIが設計と検証を繰り返す時代が近づいています。"
+    }
+   ],
+   "details": [
+    "企業・研究機関向けの限定プログラムで、GPT-Adaを提供します。",
+    "最大推論設定での評価で、面積・機能・性能の基準を満たしました。数値はシミュレーションによる推定です。",
+    "マザーボード・電池・冷却機構を統合した設計が公開されました。"
+   ],
+   "link": {
+    "url": "https://openai.com/index/voyager/",
+    "title": "Introducing OpenAI Voyager",
+    "site": "OpenAI",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "3Dプリント蓄音機",
+   "points": [
+    "音声波形で溝を造形",
+    "針で読み取り電気信号に",
+    "記録は最大70秒"
+   ],
+   "url": "https://fabscene.com/new/make/3d-printed-sound-phonograph-cylinder-diy-player/",
+   "lines": [
+    {
+     "say": "ここからは個人開発のお話。三Dプリンターで音を記録する蓄音機です。",
+     "show": "ここからは個人開発のお話。3Dプリンターで音を記録する蓄音機です。"
+    },
+    {
+     "say": "音の波形に合わせて溝を造形して、針で読み取ります。最大七十秒も録音できるんですよ。",
+     "show": "音の波形に合わせて溝を造形して、針で読み取ります。最大70秒も録音できるんですよ。"
+    }
+   ],
+   "details": [
+    "ノズルの位置を波形に合わせて微調整し、らせん状の溝を持つ円筒を造形します。",
+    "針で凹凸を読み取り、磁石とコイルで電気信号に変換します。",
+    "回転速度を300rpmに下げるなどして、約25秒から延びました。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/make/3d-printed-sound-phonograph-cylinder-diy-player/",
+    "title": "3Dプリントした筒で声を鳴らす蓄音機を自作 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "3Dプリンターで筒の表面に声の凹凸を刻み、自作の再生機で鳴らす工作を、YouTubeチャンネル「Unnecessary Automation」が2026年12月20日に公開した。エジソンの蓄音機と同じ方式で、1本の筒に最長約70秒の音が収まる。音質を上げた工夫と、設計ファイルの入手方法も紹介する。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-208.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "国内GPUでBlender描画",
+   "points": [
+    "Smart Render先行版",
+    "フレームを国内GPUに分配",
+    "GPU時間1分10円"
+   ],
+   "url": "https://jasmylab.com/news/smart-render-early-access-2026-12-17",
+   "lines": [
+    {
+     "say": "つづいて、ブレンダーの話題です。国内のジーピーユーで、レンダリングを分散処理するサービスが始まりました。",
+     "show": "つづいて、Blenderの話題です。国内のGPUで、レンダリングを分散処理するサービスが始まりました。"
+    },
+    {
+     "say": "料金は一分十円で、大きなジーピーユーを買わなくても速くできるのが魅力です。",
+     "show": "料金は1分10円で、大きなGPUを買わなくても速くできるのが魅力です。"
+    }
+   ],
+   "details": [
+    "ジャスミーラボが12月17日に提供を開始しました。",
+    ".blendファイルをアップロードすると、各フレームが複数のGPUに振り分けられます。",
+    "初回30分相当のクレジット付きです。失敗したレンダリングは課金対象外です。"
+   ],
+   "link": {
+    "url": "https://jasmylab.com/news/smart-render-early-access-2026-12-17",
+    "title": "Smart Render：先行版の提供を開始しました",
+    "site": "ジャスミーラボ",
+    "description": "ジャスミーラボは、Blenderのレンダリングを国内のGPU（NVIDIA RTX PRO 6000 Blackwell、VRAM 96GB）で分けて描く分散GPUレンダリングサービス「Smart Render」の先行版を、2026年12月17日に公開しました。1分10円で、使ったGPU時間の分だけのお支払い。失敗したレンダリングには課金しません。",
+    "image": "https://jasmylab.com/assets/img/news-smart-render-1217.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "ゴム印で有機トランジスタ",
+   "points": [
+    "ゴム製スタンプで電極転写",
+    "金電極・真空蒸着が不要",
+    "実効移動度が約3倍"
+   ],
+   "url": "https://www.keio.ac.jp/ja/press-release/20261215-press-01/",
+   "lines": [
+    {
+     "say": "最後は慶應義塾大学の研究です。ゴムのスタンプで電極を転写する、有機トランジスタを作りました。",
+     "show": "最後は慶應義塾大学の研究です。ゴムのスタンプで電極を転写する、有機トランジスタを作りました。"
+    },
+    {
+     "say": "金の電極も真空蒸着もいらないのが、ポイントです。",
+     "show": "金の電極も真空蒸着もいらないのが、ポイントです。"
+    }
+   ],
+   "details": [
+    "スタンプ上で有機半導体膜をドーピングし、基板へ転写します。",
+    null,
+    "チャネルの熱処理によって向上しました。別の電極構造の比較では、接触抵抗が金電極より約2桁低くなりました。"
+   ],
+   "link": {
+    "url": "https://www.keio.ac.jp/ja/press-release/20261215-press-01/",
+    "title": "金電極も真空蒸着も不要、ゴム製スタンプ上でドーピングして貼る有機トランジスタの新手法を開発 | プレスリリース | 慶應義塾",
+    "site": "www.keio.ac.jp",
+    "description": "慶應義塾公式サイトです。慶應義塾大学 慶應義塾大学理工学部電気情報工学科の野田啓教授、中島佑一（2026年3月修士課程修了、筆頭著者）、芥川日優志（修士課程1年）、高山和輝（2026年",
+    "image": "https://www.keio.ac.jp/ogp-keio.webp",
+    "icon": "https://www.keio.ac.jp/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、クロード三Dビルズと三Dプリント蓄音機。形を設計する話と、音を形にする話、どちらも物づくりの発想が広がりそうです。",
+   "show": "今日の注目は、Claude 3D Buildsと3Dプリント蓄音機。形を設計する話と、音を形にする話、どちらも物づくりの発想が広がりそうです。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-23",
+ "lang": "ja",
+ "seconds": 96.19,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.134,
+   "show": "おはようございます、ものラジオです。12月23日水曜日の朝ですね。",
+   "part": 0
+  },
+  {
+   "start": 6.384,
+   "end": 10.13,
+   "show": "今日はAIと3Dまわりのニュースを、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.18,
+   "end": 16.935,
+   "show": "まずはAnthropicから、Claude Opus 5.6とSonnet 5.6が登場です。",
+   "part": 1
+  },
+  {
+   "start": 17.185,
+   "end": 22.069,
+   "show": "会話だけで、3Dプリント用の部品を設計できるベータ機能も出ました。",
+   "part": 1
+  },
+  {
+   "start": 22.319,
+   "end": 25.844,
+   "show": "写真やスケッチから形にしてくれるのが面白いですね。",
+   "part": 1
+  },
+  {
+   "start": 26.894,
+   "end": 33.589,
+   "show": "続いてはOpenAI。GPT-Adaが、CPUや基板の設計能力を公開しました。",
+   "part": 2
+  },
+  {
+   "start": 33.839,
+   "end": 40.325,
+   "show": "ノートパソコンの3D設計まで見せていて、AIが設計と検証を繰り返す時代が近づいています。",
+   "part": 2
+  },
+  {
+   "start": 41.375,
+   "end": 46.654,
+   "show": "ここからは個人開発のお話。3Dプリンターで音を記録する蓄音機です。",
+   "part": 3
+  },
+  {
+   "start": 46.904,
+   "end": 53.669,
+   "show": "音の波形に合わせて溝を造形して、針で読み取ります。最大70秒も録音できるんですよ。",
+   "part": 3
+  },
+  {
+   "start": 54.719,
+   "end": 61.936,
+   "show": "つづいて、Blenderの話題です。国内のGPUで、レンダリングを分散処理するサービスが始まりました。",
+   "part": 4
+  },
+  {
+   "start": 62.186,
+   "end": 67.697,
+   "show": "料金は1分10円で、大きなGPUを買わなくても速くできるのが魅力です。",
+   "part": 4
+  },
+  {
+   "start": 68.747,
+   "end": 75.802,
+   "show": "最後は慶應義塾大学の研究です。ゴムのスタンプで電極を転写する、有機トランジスタを作りました。",
+   "part": 5
+  },
+  {
+   "start": 76.052,
+   "end": 79.844,
+   "show": "金の電極も真空蒸着もいらないのが、ポイントです。",
+   "part": 5
+  },
+  {
+   "start": 80.894,
+   "end": 91.885,
+   "show": "今日の注目は、Claude 3D Buildsと3Dプリント蓄音機。形を設計する話と、音を形にする話、どちらも物づくりの発想が広がりそうです。",
+   "part": 6
+  },
+  {
+   "start": 92.135,
+   "end": 94.14,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.18
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.18,
+   "end": 26.894
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.894,
+   "end": 41.375
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 41.375,
+   "end": 54.719
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 54.719,
+   "end": 68.747
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 68.747,
+   "end": 80.894
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 80.894,
+   "end": 96.19
+  }
+ ],
+ "made_at": "2026-12-23T06:11:47"
+}

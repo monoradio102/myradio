@@ -1,0 +1,330 @@
+{
+ "title": "Design 3D Parts by Chatting: Claude 3D Builds Arrives",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Wednesday morning, December twenty third.",
+   "show": "Good morning, and welcome to Mono Radio. It's Wednesday morning, December 23."
+  },
+  {
+   "say": "We have five stories on AI and three D for you today.",
+   "show": "We have five stories on AI and 3D for you today."
+  }
+ ],
+ "news": [
+  {
+   "label": "Claude Designs 3D Parts",
+   "points": [
+    "Opus 5.6 and Sonnet 5.6 released",
+    "Conversational CAD: 3D Builds",
+    "Export as STL, 3MF and STEP"
+   ],
+   "details": [
+    "Two new models with stronger vision and spatial reasoning. API pricing stays the same as before.",
+    "It designs from photos, sketches and CAD files, and can run simple stress tests. It's a beta for Pro, Max and Ultra plans.",
+    null
+   ],
+   "lines": [
+    {
+     "say": "First up, Anthropic has released Claude Opus five point six and Sonnet five point six.",
+     "show": "First up, Anthropic has released Claude Opus 5.6 and Sonnet 5.6."
+    },
+    {
+     "say": "There's also a new beta feature that lets you design parts for three D printing just by chatting.",
+     "show": "There's also a new beta feature that lets you design parts for 3D printing just by chatting."
+    },
+    {
+     "say": "I love that it can turn photos and sketches into real shapes.",
+     "show": "I love that it can turn photos and sketches into real shapes."
+    }
+   ],
+   "url": "https://claude.com/ja/changelog/design-3d-parts-in-claude",
+   "link": {
+    "url": "https://claude.com/ja/changelog/design-3d-parts-in-claude",
+    "title": "Claude 3D Builds を発表、ベータ版で提供開始",
+    "site": "Claude",
+    "description": "作りたい物を説明すると、Claude が 3D モデルを設計します。そのモデルを改良、テストして、実際に製作できます。",
+    "image": "https://assets.claude.com/084273f14fd5e8f31a4df1a442b6220d65bcbff8.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+    "icon": "https://claude.com/icon.png"
+   }
+  },
+  {
+   "label": "GPT-Ada Shows Off Design Skills",
+   "points": [
+    "Limited program called Voyager",
+    "90% of RISC-V CPU designs passed",
+    "3D laptop design also shown"
+   ],
+   "details": [
+    "GPT-Ada is offered through a limited program for companies and research institutions.",
+    "Tested at maximum reasoning settings, the designs met area, function and performance targets. The figures are simulation-based estimates.",
+    "A design integrating the motherboard, battery and cooling system was shown."
+   ],
+   "lines": [
+    {
+     "say": "Next, OpenAI. G P T Ada has revealed its skills in designing C P Us and circuit boards.",
+     "show": "Next, OpenAI. GPT-Ada has revealed its skills in designing CPUs and circuit boards."
+    },
+    {
+     "say": "It even showed off a three D laptop design, so an era where AI loops through design and verification is getting closer.",
+     "show": "It even showed off a 3D laptop design, so an era where AI loops through design and verification is getting closer."
+    }
+   ],
+   "url": "https://openai.com/index/voyager/",
+   "link": {
+    "url": "https://openai.com/index/voyager/",
+    "title": "Introducing OpenAI Voyager",
+    "site": "OpenAI",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "A 3D-Printed Phonograph",
+   "points": [
+    "Grooves printed from audio waveforms",
+    "A stylus reads them as electric signals",
+    "Records up to 70 seconds"
+   ],
+   "details": [
+    "The nozzle position is fine-tuned to match the waveform, printing a cylinder with a spiral groove.",
+    "A stylus reads the bumps, and a magnet and coil turn them into electric signals.",
+    "Slowing the rotation to three hundred R P M, among other changes, stretched it from about twenty five seconds."
+   ],
+   "lines": [
+    {
+     "say": "Now for a fun hardware project: a phonograph that records sound using a three D printer.",
+     "show": "Now for a fun hardware project: a phonograph that records sound using a 3D printer."
+    },
+    {
+     "say": "Grooves are printed to match the sound waveform, then read back with a stylus. It can record up to seventy seconds!",
+     "show": "Grooves are printed to match the sound waveform, then read back with a stylus. It can record up to 70 seconds!"
+    }
+   ],
+   "url": "https://fabscene.com/new/make/3d-printed-sound-phonograph-cylinder-diy-player/",
+   "link": {
+    "url": "https://fabscene.com/new/make/3d-printed-sound-phonograph-cylinder-diy-player/",
+    "title": "3Dプリントした筒で声を鳴らす蓄音機を自作 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "3Dプリンターで筒の表面に声の凹凸を刻み、自作の再生機で鳴らす工作を、YouTubeチャンネル「Unnecessary Automation」が2026年12月20日に公開した。エジソンの蓄音機と同じ方式で、1本の筒に最長約70秒の音が収まる。音質を上げた工夫と、設計ファイルの入手方法も紹介する。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-208.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "Blender Rendering on Japanese GPUs",
+   "points": [
+    "Smart Render early access",
+    "Frames spread across Japan-based GPUs",
+    "About 10 yen per GPU minute"
+   ],
+   "details": [
+    "Jasmy Lab launched the service on December seventeenth.",
+    "Upload a dot blend file, and each frame is distributed across multiple GPUs.",
+    "It comes with credits worth thirty minutes at first. Failed renders aren't charged."
+   ],
+   "lines": [
+    {
+     "say": "Moving on to Blender. A new service has launched that spreads rendering across G P Us based in Japan.",
+     "show": "Moving on to Blender. A new service has launched that spreads rendering across GPUs based in Japan."
+    },
+    {
+     "say": "It costs ten yen per minute, so you can render fast without buying a big G P U.",
+     "show": "It costs 10 yen per minute, so you can render fast without buying a big GPU."
+    }
+   ],
+   "url": "https://jasmylab.com/news/smart-render-early-access-2026-12-17",
+   "link": {
+    "url": "https://jasmylab.com/news/smart-render-early-access-2026-12-17",
+    "title": "Smart Render：先行版の提供を開始しました",
+    "site": "ジャスミーラボ",
+    "description": "ジャスミーラボは、Blenderのレンダリングを国内のGPU（NVIDIA RTX PRO 6000 Blackwell、VRAM 96GB）で分けて描く分散GPUレンダリングサービス「Smart Render」の先行版を、2026年12月17日に公開しました。1分10円で、使ったGPU時間の分だけのお支払い。失敗したレンダリングには課金しません。",
+    "image": "https://jasmylab.com/assets/img/news-smart-render-1217.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Organic Transistors Made with a Rubber Stamp",
+   "points": [
+    "Electrodes transferred by rubber stamp",
+    "No gold electrodes or vacuum deposition",
+    "Effective mobility up about 3x"
+   ],
+   "details": [
+    "The organic semiconductor film is doped on the stamp, then transferred to the substrate.",
+    null,
+    "Heat treatment of the channel improved it. In a comparison of another electrode structure, contact resistance was about two orders of magnitude lower than with gold electrodes."
+   ],
+   "lines": [
+    {
+     "say": "Last up, research from Keio University. They made organic transistors by transferring electrodes with a rubber stamp.",
+     "show": "Last up, research from Keio University. They made organic transistors by transferring electrodes with a rubber stamp."
+    },
+    {
+     "say": "The key point is that it needs no gold electrodes and no vacuum deposition.",
+     "show": "The key point is that it needs no gold electrodes and no vacuum deposition."
+    }
+   ],
+   "url": "https://www.keio.ac.jp/ja/press-release/20261215-press-01/",
+   "link": {
+    "url": "https://www.keio.ac.jp/ja/press-release/20261215-press-01/",
+    "title": "金電極も真空蒸着も不要、ゴム製スタンプ上でドーピングして貼る有機トランジスタの新手法を開発 | プレスリリース | 慶應義塾",
+    "site": "www.keio.ac.jp",
+    "description": "慶應義塾公式サイトです。慶應義塾大学 慶應義塾大学理工学部電気情報工学科の野田啓教授、中島佑一（2026年3月修士課程修了、筆頭著者）、芥川日優志（修士課程1年）、高山和輝（2026年",
+    "image": "https://www.keio.ac.jp/ogp-keio.webp",
+    "icon": "https://www.keio.ac.jp/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights are Claude three D Builds and the three D printed phonograph. One designs shapes, the other turns sound into shape, and both could spark new ideas for making things.",
+   "show": "Today's highlights are Claude 3D Builds and the 3D-printed phonograph. One designs shapes, the other turns sound into shape."
+  },
+  {
+   "say": "That's all for today. Have a great day out there!",
+   "show": "That's all for today. Have a great day out there!"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-23",
+ "lang": "en",
+ "seconds": 98.44,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.933,
+   "show": "Good morning, and welcome to Mono Radio. It's Wednesday morning, December 23.",
+   "part": 0
+  },
+  {
+   "start": 6.183,
+   "end": 9.469,
+   "show": "We have five stories on AI and 3D for you today.",
+   "part": 0
+  },
+  {
+   "start": 10.519,
+   "end": 15.937,
+   "show": "First up, Anthropic has released Claude Opus 5.6 and Sonnet 5.6.",
+   "part": 1
+  },
+  {
+   "start": 16.187,
+   "end": 22.097,
+   "show": "There's also a new beta feature that lets you design parts for 3D printing just by chatting.",
+   "part": 1
+  },
+  {
+   "start": 22.347,
+   "end": 25.909,
+   "show": "I love that it can turn photos and sketches into real shapes.",
+   "part": 1
+  },
+  {
+   "start": 26.959,
+   "end": 33.786,
+   "show": "Next, OpenAI. GPT-Ada has revealed its skills in designing CPUs and circuit boards.",
+   "part": 2
+  },
+  {
+   "start": 34.036,
+   "end": 41.609,
+   "show": "It even showed off a 3D laptop design, so an era where AI loops through design and verification is getting closer.",
+   "part": 2
+  },
+  {
+   "start": 42.659,
+   "end": 48.419,
+   "show": "Now for a fun hardware project: a phonograph that records sound using a 3D printer.",
+   "part": 3
+  },
+  {
+   "start": 48.669,
+   "end": 55.496,
+   "show": "Grooves are printed to match the sound waveform, then read back with a stylus. It can record up to 70 seconds!",
+   "part": 3
+  },
+  {
+   "start": 56.546,
+   "end": 62.967,
+   "show": "Moving on to Blender. A new service has launched that spreads rendering across GPUs based in Japan.",
+   "part": 4
+  },
+  {
+   "start": 63.217,
+   "end": 67.932,
+   "show": "It costs 10 yen per minute, so you can render fast without buying a big GPU.",
+   "part": 4
+  },
+  {
+   "start": 68.982,
+   "end": 76.534,
+   "show": "Last up, research from Keio University. They made organic transistors by transferring electrodes with a rubber stamp.",
+   "part": 5
+  },
+  {
+   "start": 76.784,
+   "end": 81.328,
+   "show": "The key point is that it needs no gold electrodes and no vacuum deposition.",
+   "part": 5
+  },
+  {
+   "start": 82.378,
+   "end": 93.535,
+   "show": "Today's highlights are Claude 3D Builds and the 3D-printed phonograph. One designs shapes, the other turns sound into shape.",
+   "part": 6
+  },
+  {
+   "start": 93.785,
+   "end": 96.388,
+   "show": "That's all for today. Have a great day out there!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.519
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.519,
+   "end": 26.959
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.959,
+   "end": 42.659
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 42.659,
+   "end": 56.546
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 56.546,
+   "end": 68.982
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 68.982,
+   "end": 82.378
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 82.378,
+   "end": 98.438
+  }
+ ],
+ "made_at": "2026-12-23T06:12:46"
+}

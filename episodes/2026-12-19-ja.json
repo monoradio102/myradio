@@ -1,0 +1,350 @@
+{
+ "title": "ジェミニ・ヘリウム登場とマイコンで日本語しゃべる",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十九日、土曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月19日、土曜日の朝です。"
+  },
+  {
+   "say": "今日は五本のニュースをお届けします。",
+   "show": "今日は5本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Gemini Helium公開",
+   "points": [
+    "出力トークン40%以上削減",
+    "ロボット向け4分野プラグイン",
+    "治具設計と把持を同時検証"
+   ],
+   "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+   "lines": [
+    {
+     "say": "まずはグーグル。ジェミニ・ヘリウムと、ロボット設計向けの新プラグインが登場です。",
+     "show": "まずはGoogle。Gemini Heliumと、ロボット設計向けの新プラグインが登場です。"
+    },
+    {
+     "say": "治具の設計と把持の検証を同時にやって、エスティーエルまで出す例も公開されました。",
+     "show": "治具の設計と把持の検証を同時にやって、STLまで出す例も公開されました。"
+    },
+    {
+     "say": "動くか確かめてから、さんディープリントする流れに近づきますね。",
+     "show": "動くか確かめてから、3Dプリントする流れに近づきますね。"
+    }
+   ],
+   "details": [
+    "従来のHydrogenより出力トークンを40%以上削減できるとされます。API料金は100万トークン当たり入力1.50ドル、出力7.50ドルです。",
+    "Antigravityにロボット制御、MuJoCoシミュレーション、ハードウェア設計、人間とロボットのインタラクションのプラグインが追加されました。",
+    "治具の設計と把持動作を同時に検証し、STL・3MFを出力する実例も公開されました。"
+   ],
+   "link": {
+    "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity- Google Developers Blog",
+    "site": "developers.googleblog.com",
+    "description": "Go agentic across robotics domains in Google Antigravity with plugins for interactive control, calibration, SysID, simulation, hardware design, and HRI gesture curations.",
+    "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+    "icon": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "GPT-Live-1.2発表",
+   "points": [
+    "音声と映像を同時に処理",
+    "カメラ映像と画面共有",
+    "話し始める間合いを調整"
+   ],
+   "url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
+   "lines": [
+    {
+     "say": "続いてオープンエーアイ。ジーピーティー・ライブ・イチテンニは、話しながら映像も理解できるモデルです。",
+     "show": "続いてOpenAI。GPT-Live-1.2は、話しながら映像も理解できるモデルです。"
+    },
+    {
+     "say": "スマホのカメラ映像を見ながら会話できるのが面白いです。",
+     "show": "スマホのカメラ映像を見ながら会話できるのが面白いです。"
+    },
+    {
+     "say": "話し始めるタイミングも調整できます。",
+     "show": "話し始めるタイミングも調整できます。"
+    }
+   ],
+   "details": [
+    "音声と映像を同時に処理しながら会話できる全二重ビデオ対応モデルです。",
+    "対象のChatGPT有料プランでスマートフォンのカメラ映像と画面共有を使え、APIでもライブ映像入力に対応します。",
+    "新しいspeech_eagernessパラメータで、AIが話し始めるタイミングを調整できます。"
+   ],
+   "link": {
+    "url": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
+    "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介",
+    "site": "OpenAI",
+    "description": "GPT-Live-1.2 により、ChatGPT と OpenAI API が全二重ビデオに対応しました。共有された映像を見ながら、リアルタイムで話を聞き、応答できます。",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "Koyori-TTS Nano",
+   "points": [
+    "ESP32-S3単体で日本語合成",
+    "1秒分を約0.44秒で合成",
+    "入力はかな表記・64音素"
+   ],
+   "url": "https://github.com/yossy79/Koyori-TTS-Nano#合成速度",
+   "lines": [
+    {
+     "say": "三つ目は国産。コヨリ・ティーティーエス・ナノは、イーエスピーサンジューニ・エススリー単体で日本語を合成します。",
+     "show": "三つ目は国産。Koyori-TTS Nanoは、ESP32-S3単体で日本語を合成します。"
+    },
+    {
+     "say": "通信なしで喋れるのが魅力です。",
+     "show": "通信なしで喋れるのが魅力です。"
+    },
+    {
+     "say": "マイコンでリアルタイムというのがすごいですよね。",
+     "show": "マイコンでリアルタイムというのがすごいですよね。"
+    }
+   ],
+   "details": [
+    "音響モデルとデジタル信号処理を組み合わせたオフライン日本語音声合成エンジンです。",
+    "PSRAMなしのAtomS3 Liteでの数値で、計測ファームウェア全体の静的RAMは89.1KiBでした。",
+    "マイコンの自由文入力はかな表記が必要で、1文64音素までです。"
+   ],
+   "link": {
+    "url": "https://github.com/yossy79/Koyori-TTS-Nano#合成速度",
+    "title": "GitHub - yossy79/Koyori-TTS-Nano: ESP32-S3などのマイコンで動く軽量な日本語音声合成エンジン。ネット接続なしで音声を合成でき、ブラウザでも試せます。",
+    "site": "GitHub",
+    "description": "ESP32-S3などのマイコンで動く軽量な日本語音声合成エンジン。ネット接続なしで音声を合成でき、ブラウザでも試せます。 - yossy79/Koyori-TTS-Nano",
+    "image": "https://opengraph.githubassets.com/e9c1a9bfa6013317fdf1bae7731b3eadd4916d6cd73f5f503e316b228e0f4c17/yossy79/Koyori-TTS-Nano",
+    "icon": null
+   }
+  },
+  {
+   "label": "Blender Lazy Path",
+   "points": [
+    "移動キーを3Dビューで編集",
+    "速度で軌跡を色分け",
+    "イージング30種類"
+   ],
+   "url": "https://superhivemarket.com/products/path?num=7&src=new_and_rising",
+   "lines": [
+    {
+     "say": "次はブレンダーのアドオン、レイジー・パス。動きの軌跡と速度をさんディービュー上で直接編集できます。",
+     "show": "次はBlenderのアドオン、Lazy Path。動きの軌跡と速度を3Dビュー上で直接編集できます。"
+    },
+    {
+     "say": "緩急が直感的に整えられそうです。",
+     "show": "緩急が直感的に整えられそうです。"
+    }
+   ],
+   "details": [
+    "オブジェクトやポーズボーンの移動キーフレームを3Dビュー上で編集できるアドオンです。",
+    "速度に応じて軌跡やゴースト表示を色分けし、変更は通常のFカーブへリアルタイムに反映されます。",
+    "Blender 4.2〜5.3に対応し、通常価格は39ドルです。"
+   ],
+   "link": {
+    "url": "https://superhivemarket.com/products/path?num=7&src=new_and_rising",
+    "title": "Lazy Path – Animate Speed in 3D. No Graph Editor.",
+    "site": "Superhive (formerly Blender Market)",
+    "description": "Animate speed right in the 3D View. See m/s on every key, drag to change timing, and get smooth motion without touching the Graph Editor.",
+    "image": "https://assets.superhivemarket.com/store/product/276931/image/xlarge-7c00bf2355df26f475d4a063d592cdf2.jpeg",
+    "icon": "https://assets.superhivemarket.com/site_assets/images/favicon/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Pixel Pump 2",
+   "points": [
+    "KiCad連携で実装位置表示",
+    "0402サイズまで対応",
+    "支援価格449ドル"
+   ],
+   "url": "https://fabscene.com/new/news/robins-tools-pixel-pump-2-crowd-supply-pcb-hand-assembly/",
+   "lines": [
+    {
+     "say": "最後は電子工作から。ピクセル・パンプ・ツーは、手作業の表面実装を助ける吸着ツールです。",
+     "show": "最後は電子工作から。Pixel Pump 2は、手作業の表面実装を助ける吸着ツールです。"
+    },
+    {
+     "say": "部品の位置が画面に出るのが面白いですね。",
+     "show": "部品の位置が画面に出るのが面白いですね。"
+    }
+   ],
+   "details": [
+    "KiCadやAltiumの基板データから部品の実装位置を画面に表示するBoardfactoryと連携します。",
+    "USB-C給電と足元のペダル操作に対応し、テープ部品用の収納マガジンも用意されます。",
+    "2027年8月末の発送予定です。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/news/robins-tools-pixel-pump-2-crowd-supply-pcb-hand-assembly/",
+    "title": "ドイツの開発者、部品の位置を示す約7万3000円の基板実装ツールをクラファン開始 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "ドイツのRobins Toolsが、基板に部品を手作業で載せる作業を助ける吸着ツール「Pixel Pump 2」のクラウドファンディングをCrowd Supplyで始めた。PCソフトが次に置く部品と位置を示し、ボタンかペダルで次の部品に進む。本体は449ドル（約7万3000円）で、発送は2027年8月の予定。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-167.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、コヨリ・ティーティーエス・ナノとジェミニ・ヘリウムです。",
+   "show": "今日の注目は、Koyori-TTS NanoとGemini Heliumです。"
+  },
+  {
+   "say": "ものラジオでした、よい週末を。",
+   "show": "ものラジオでした、よい週末を。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-19",
+ "lang": "ja",
+ "seconds": 86.64,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.89,
+   "show": "おはようございます、ものラジオです。12月19日、土曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.14,
+   "end": 8.319,
+   "show": "今日は5本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.369,
+   "end": 15.193,
+   "show": "まずはGoogle。Gemini Heliumと、ロボット設計向けの新プラグインが登場です。",
+   "part": 1
+  },
+  {
+   "start": 15.443,
+   "end": 21.058,
+   "show": "治具の設計と把持の検証を同時にやって、STLまで出す例も公開されました。",
+   "part": 1
+  },
+  {
+   "start": 21.308,
+   "end": 25.693,
+   "show": "動くか確かめてから、3Dプリントする流れに近づきますね。",
+   "part": 1
+  },
+  {
+   "start": 26.743,
+   "end": 32.869,
+   "show": "続いてOpenAI。GPT-Live-1.2は、話しながら映像も理解できるモデルです。",
+   "part": 2
+  },
+  {
+   "start": 33.119,
+   "end": 36.853,
+   "show": "スマホのカメラ映像を見ながら会話できるのが面白いです。",
+   "part": 2
+  },
+  {
+   "start": 37.103,
+   "end": 39.711,
+   "show": "話し始めるタイミングも調整できます。",
+   "part": 2
+  },
+  {
+   "start": 40.761,
+   "end": 48.257,
+   "show": "三つ目は国産。Koyori-TTS Nanoは、ESP32-S3単体で日本語を合成します。",
+   "part": 3
+  },
+  {
+   "start": 48.507,
+   "end": 50.755,
+   "show": "通信なしで喋れるのが魅力です。",
+   "part": 3
+  },
+  {
+   "start": 51.005,
+   "end": 53.904,
+   "show": "マイコンでリアルタイムというのがすごいですよね。",
+   "part": 3
+  },
+  {
+   "start": 54.954,
+   "end": 62.044,
+   "show": "次はBlenderのアドオン、Lazy Path。動きの軌跡と速度を3Dビュー上で直接編集できます。",
+   "part": 4
+  },
+  {
+   "start": 62.294,
+   "end": 64.867,
+   "show": "緩急が直感的に整えられそうです。",
+   "part": 4
+  },
+  {
+   "start": 65.917,
+   "end": 72.914,
+   "show": "最後は電子工作から。Pixel Pump 2は、手作業の表面実装を助ける吸着ツールです。",
+   "part": 5
+  },
+  {
+   "start": 73.164,
+   "end": 76.051,
+   "show": "部品の位置が画面に出るのが面白いですね。",
+   "part": 5
+  },
+  {
+   "start": 77.101,
+   "end": 81.996,
+   "show": "今日の注目は、Koyori-TTS NanoとGemini Heliumです。",
+   "part": 6
+  },
+  {
+   "start": 82.246,
+   "end": 84.587,
+   "show": "ものラジオでした、よい週末を。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.369
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.369,
+   "end": 26.743
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.743,
+   "end": 40.761
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 40.761,
+   "end": 54.954
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 54.954,
+   "end": 65.917
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 65.917,
+   "end": 77.101
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.101,
+   "end": 86.637
+  }
+ ],
+ "made_at": "2026-12-19T06:12:27"
+}

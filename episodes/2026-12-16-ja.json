@@ -1,0 +1,370 @@
+{
+ "title": "バイトダンスの新3D生成AIが登場",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。12月16日水曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月16日水曜日の朝のニュースです。"
+  },
+  {
+   "say": "今日は全部で5本、エーアイとスリーディーの話題をお届けします。",
+   "show": "今日は全部で5本、AIと3Dの話題をお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Seed3D 3.0 登場",
+   "points": [
+    "最大4K形状・8Kテクスチャ",
+    "部品ごとに再生成",
+    "3Dプリント実例を公開"
+   ],
+   "url": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control",
+   "lines": [
+    {
+     "say": "まずはバイトダンスの、シードスリーディー3.0です。",
+     "show": "まずはByteDanceの、Seed3D 3.0です。"
+    },
+    {
+     "say": "最大フォーケーの形状とはちケーのテクスチャに対応して、部品ごとの再生成もできます。",
+     "show": "最大4Kの形状と8Kのテクスチャに対応して、部品ごとの再生成もできます。"
+    },
+    {
+     "say": "文字や彫刻まで形で出せるのが面白いところです。",
+     "show": "文字や彫刻まで形で出せるのが面白いところです。"
+    }
+   ],
+   "details": [
+    "最大4K相当の形状解像度と8KのPBRテクスチャに対応し、精細度は5段階から選べます。",
+    "複雑なモデルを部品に分割して、選んだ部分だけを再生成する機能が強化されました。",
+    "公式発表にはUltra設定で生成したフィギュアの3Dプリント実例が載っています。文字や彫刻をメッシュとして再現できる点が重要です。"
+   ],
+   "link": {
+    "url": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control",
+    "title": "Seed News - ByteDance Seed Team",
+    "site": "seed.bytedance.com",
+    "description": "Introducing Seed3D 3.0: Finer Detail, More Control",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Sakana Code 公開",
+   "points": [
+    "コアとCLIをApache 2.0で公開",
+    "プラグインで拡張可能",
+    "Fugu Max v2も登場"
+   ],
+   "url": "https://sakana.ai/sakana-code-release/",
+   "lines": [
+    {
+     "say": "続いては日本から、サカナエーアイがサカナコードを公開しました。",
+     "show": "続いては日本から、Sakana AIがSakana Codeを公開しました。"
+    },
+    {
+     "say": "中身をプラグインで変えられるコーディングエージェントで、アパッチ2.0で公開です。",
+     "show": "中身をプラグインで変えられるコーディングエージェントで、Apache 2.0で公開です。"
+    },
+    {
+     "say": "あわせてフグマックスブイツーも登場しました。",
+     "show": "あわせてFugu Max v2も登場しました。"
+    }
+   ],
+   "details": [
+    "コーディングエージェントのコアとCLIをApache 2.0で公開し、macOSアプリとmacOS・Linux向けCLIの提供を始めました。",
+    "ツールや制御ループ、ミドルウェアをプラグインで変更でき、WebAssemblyによる拡張にも対応します。",
+    "複数モデルを使い分け、公式評価のTerminal-Bench 4.0で72.2%を記録しました。重み自体は公開されていません。"
+   ],
+   "link": {
+    "url": "https://sakana.ai/sakana-code-release/",
+    "title": "Sakana AI",
+    "site": "sakana.ai",
+    "description": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+    "image": "https://sakana.ai/assets/home/sakana_ogp.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "OpenAI「Skydive」",
+   "points": [
+    "音声でMacアプリを操作",
+    "操作速度は10倍超",
+    "ProとBusiness Premiumから"
+   ],
+   "url": "https://openai.com/index/meet-skydive/",
+   "lines": [
+    {
+     "say": "次はオープンエーアイのスカイダイブ。",
+     "show": "次はOpenAIのSkydive。"
+    },
+    {
+     "say": "マックのアプリを、音声でリアルタイムに操作できます。",
+     "show": "Macのアプリを、音声でリアルタイムに操作できます。"
+    },
+    {
+     "say": "クリックや入力まで任せられるのが新しいですね。",
+     "show": "クリックや入力まで任せられるのが新しいですね。"
+    }
+   ],
+   "details": [
+    "ChatGPTのmacOSアプリから画面を認識し、クリックや入力、アプリ間の移動を音声またはテキストで指示できます。",
+    "公式発表では従来のComputer Useより10倍超の操作速度とされています。",
+    "対象地域のProとBusiness Premiumから提供が始まり、全プランで使えるわけではありません。"
+   ],
+   "link": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "title": "Meet Skydive",
+    "site": "OpenAI",
+    "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+    "icon": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png"
+   }
+  },
+  {
+   "label": "Amazing Hand 国内発売",
+   "points": [
+    "4本指・8自由度のハンド",
+    "左右各20,302円（税込）",
+    "外装は3Dプリントで交換"
+   ],
+   "url": "https://fabscene.com/new/news/switch-science-amazing-hand-open-source-robot-hand-kit/",
+   "lines": [
+    {
+     "say": "ロボットの話題もどうぞ。",
+     "show": "ロボットの話題もどうぞ。"
+    },
+    {
+     "say": "4本指のロボットハンド、アメイジングハンドが国内で発売されました。",
+     "show": "4本指のロボットハンド、Amazing Handが国内で発売されました。"
+    },
+    {
+     "say": "外装は3Dプリントで交換できる組み立てキットです。",
+     "show": "外装は3Dプリントで交換できる組み立てキットです。"
+    }
+   ],
+   "details": [
+    "指1本を2基のサーボで駆動し、8基すべてを手のひらに収納する構造です。",
+    "スイッチサイエンスがPollen Robotics設計の組み立てキットを発売しました。XIAO本体と電源は別途必要です。",
+    "樹脂フレームとTPU外装は3Dプリントで交換できます。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/news/switch-science-amazing-hand-open-source-robot-hand-kit/",
+    "title": "スイッチサイエンス、4本指のロボットハンド「Amazing Hand」発売 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "スイッチサイエンスは2026年12月14日、Pollen Roboticsが設計を公開している4本指のロボットハンド「Amazing Hand」の組み立てキットを、右手用・左手用とも2万302円（税込）で発売した。サーボ8個を手のひらに収め、8自由度で動く。制御用のXIAOと電源は別に用意する。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-130.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "IntentNet 強度から逆算",
+   "points": [
+    "必要な強度から設定を逆算",
+    "PLA・PETG・ABSで学習",
+    "未知の条件での精度は未確立"
+   ],
+   "url": "https://www.fabbaloo.com/news/intentnet-tries-to-choose-fff-strength-settings",
+   "lines": [
+    {
+     "say": "最後は3Dプリントの研究です。",
+     "show": "最後は3Dプリントの研究です。"
+    },
+    {
+     "say": "インテントネットは、必要な強度からスライサー設定を逆算します。",
+     "show": "IntentNetは、必要な強度からスライサー設定を逆算します。"
+    },
+    {
+     "say": "材料のむだを減らす発想が面白いですね。",
+     "show": "材料のむだを減らす発想が面白いですね。"
+    }
+   ],
+   "details": [
+    "目標荷重を満たすと予測されるインフィル率・壁数・積層高さなどを探索し、材料使用量の少ない順に提示します。",
+    "3点曲げ試験をもとに、約15.7万パラメータのTransformerで造形条件と曲げ強度の関係を学習しています。",
+    "評価データ116件中110件は学習データと条件が重複しており、査読前の研究です。"
+   ],
+   "link": {
+    "url": "https://www.fabbaloo.com/news/intentnet-tries-to-choose-fff-strength-settings",
+    "title": "IntentNet Tries To Choose FFF Strength Settings « Fabbaloo",
+    "site": "Fabbaloo",
+    "description": "A new research project attempts to turn a failure load requirements into a list of slicer settings.",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/research-intent-driven_strength_optimization_of_fdm_printed_parts_using_experimental_data_and_machine_learning-headline.jpg",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、シードスリーディー3.0とインテントネットです。形も造形条件もエーアイで磨く流れが楽しみです。",
+   "show": "今日の注目は、Seed3D 3.0とIntentNetです。形も造形条件もAIで磨く流れが楽しみです。"
+  },
+  {
+   "say": "以上、ものラジオでした。今日もいってらっしゃい。",
+   "show": "以上、ものラジオでした。今日もいってらっしゃい。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-16",
+ "lang": "ja",
+ "seconds": 86.72,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.25,
+   "show": "おはようございます、ものラジオです。12月16日水曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 6.5,
+   "end": 10.536,
+   "show": "今日は全部で5本、AIと3Dの話題をお届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.586,
+   "end": 15.053,
+   "show": "まずはByteDanceの、Seed3D 3.0です。",
+   "part": 1
+  },
+  {
+   "start": 15.303,
+   "end": 21.208,
+   "show": "最大4Kの形状と8Kのテクスチャに対応して、部品ごとの再生成もできます。",
+   "part": 1
+  },
+  {
+   "start": 21.458,
+   "end": 24.937,
+   "show": "文字や彫刻まで形で出せるのが面白いところです。",
+   "part": 1
+  },
+  {
+   "start": 25.987,
+   "end": 30.232,
+   "show": "続いては日本から、Sakana AIがSakana Codeを公開しました。",
+   "part": 2
+  },
+  {
+   "start": 30.482,
+   "end": 35.668,
+   "show": "中身をプラグインで変えられるコーディングエージェントで、Apache 2.0で公開です。",
+   "part": 2
+  },
+  {
+   "start": 35.918,
+   "end": 38.747,
+   "show": "あわせてFugu Max v2も登場しました。",
+   "part": 2
+  },
+  {
+   "start": 39.797,
+   "end": 41.883,
+   "show": "次はOpenAIのSkydive。",
+   "part": 3
+  },
+  {
+   "start": 42.133,
+   "end": 45.542,
+   "show": "Macのアプリを、音声でリアルタイムに操作できます。",
+   "part": 3
+  },
+  {
+   "start": 45.792,
+   "end": 49.178,
+   "show": "クリックや入力まで任せられるのが新しいですね。",
+   "part": 3
+  },
+  {
+   "start": 50.228,
+   "end": 51.826,
+   "show": "ロボットの話題もどうぞ。",
+   "part": 4
+  },
+  {
+   "start": 52.076,
+   "end": 56.983,
+   "show": "4本指のロボットハンド、Amazing Handが国内で発売されました。",
+   "part": 4
+  },
+  {
+   "start": 57.233,
+   "end": 60.816,
+   "show": "外装は3Dプリントで交換できる組み立てキットです。",
+   "part": 4
+  },
+  {
+   "start": 61.866,
+   "end": 64.114,
+   "show": "最後は3Dプリントの研究です。",
+   "part": 5
+  },
+  {
+   "start": 64.364,
+   "end": 68.83,
+   "show": "IntentNetは、必要な強度からスライサー設定を逆算します。",
+   "part": 5
+  },
+  {
+   "start": 69.08,
+   "end": 72.013,
+   "show": "材料のむだを減らす発想が面白いですね。",
+   "part": 5
+  },
+  {
+   "start": 73.063,
+   "end": 81.29,
+   "show": "今日の注目は、Seed3D 3.0とIntentNetです。形も造形条件もAIで磨く流れが楽しみです。",
+   "part": 6
+  },
+  {
+   "start": 81.54,
+   "end": 84.671,
+   "show": "以上、ものラジオでした。今日もいってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.586
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.586,
+   "end": 25.987
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.987,
+   "end": 39.797
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 39.797,
+   "end": 50.228
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 50.228,
+   "end": 61.866
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.866,
+   "end": 73.063
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 73.063,
+   "end": 86.721
+  }
+ ],
+ "made_at": "2026-12-16T06:11:59"
+}
