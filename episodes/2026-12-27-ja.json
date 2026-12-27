@@ -1,0 +1,338 @@
+{
+ "title": "目に見えないものを数字に！スキャナーとマイクの工夫",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。今日は十二月二十七日、日曜日です。",
+   "show": "おはようございます、ものラジオです。今日は12月27日、日曜日です。"
+  },
+  {
+   "say": "今朝のニュースは全部で五本、さっそくいきましょう。",
+   "show": "今朝のニュースは全部で5本、さっそくいきましょう。"
+  }
+ ],
+ "news": [
+  {
+   "label": "国産LLM 8B公開",
+   "points": [
+    "約86億パラメータの推論モデル",
+    "総合評価が55.45から67.14へ",
+    "FP8・GGUF版と学習データ公開"
+   ],
+   "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+   "lines": [
+    {
+     "say": "まずは国産AIの話題から。国立情報学研究所が、エルエルエムジェーピーフォー点二の八ビーを公開しました。",
+     "show": "まずは国産AIの話題から。国立情報学研究所が、LLM-jp-4.2 8Bを公開しました。"
+    },
+    {
+     "say": "小さめのモデルなのに、開発元の評価では前の三十三ビーモデルを上回ったそうです。",
+     "show": "小さめのモデルなのに、開発元の評価では前の33Bモデルを上回ったそうです。"
+    }
+   ],
+   "details": [
+    "国立情報学研究所が公開した推論モデルで、数学・コーディング・エージェント操作を強化学習で改善しています。",
+    "開発元の5分野の総合評価で、旧33Bモデルの65.16も上回りました。",
+    "FP8・GGUF版に加えて、事後学習データも公開されています。"
+   ],
+   "link": {
+    "url": "https://claypier.com/llm-jp-4-2-8b-thinking/",
+    "title": "国立情報学研究所、「LLM-jp-4.2」の8Bモデルを公開　総合スコアは「Qwen3.5-9B」とほぼ同水準 | claypier",
+    "site": "claypier",
+    "description": "国立情報学研究所の大規模言語モデル研究開発センターが「llm-jp-4.2-8b-thinking」を公開した。ライセンスはApache 2.0で、GGUF版やFP8版も用意。前版から総合スコアが約…",
+    "image": "https://claypier.com/media/img/2026/12/6330f7769fe95653-ogp.jpg",
+    "icon": "https://claypier.com/assets/img/meta/apple-touch-icon.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+    "title": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター",
+    "site": "llmc.nii.ac.jp",
+    "description": "国立情報学研究所 大規模言語モデル研究開発センターのWebサイトです。",
+    "image": null,
+    "icon": "https://llmc.nii.ac.jp/wp-content/uploads/2024/08/fabicon-300x300.png"
+   }
+  },
+  {
+   "label": "NVIDIA Dory2.0 4B",
+   "points": [
+    "4B内部の24層を繰り返し実行",
+    "AIME25が74.8から94.6へ",
+    "256K対応、GGUFも公開"
+   ],
+   "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+   "lines": [
+    {
+     "say": "続いても小さなモデルの話で、エヌビディアのドリー二点零、四ビーです。",
+     "show": "続いても小さなモデルの話で、NVIDIAのDory2.0 4Bです。"
+    },
+    {
+     "say": "同じ重みを繰り返し使って、モデルを大きくせずに推論力を上げるのが面白いところです。",
+     "show": "同じ重みを繰り返し使って、モデルを大きくせずに推論力を上げるのが面白いところです。"
+    }
+   ],
+   "details": [
+    "40億パラメータのモデル内部の24層を、トークンごとに1〜4回繰り返し実行する仕組みです。",
+    "開発元の評価で、繰り返しを1回から4回に増やした場合の結果です。SWE-bench Verifiedも47.1から65.5へ向上しました。",
+    "256Kコンテキストに対応し、BF16・NVFP4・GGUFの重みが公開されています。公式対応言語は英語です。"
+   ],
+   "link": {
+    "url": "https://af.net/realtime/nvidia-releases-open-weight-4b-dory2-0-scoring-94-6-on-aime25/",
+    "title": "Nvidia Releases Open-Weight 4B Dory2.0 Scoring 94.6 on AIME25",
+    "site": "AI For Developing Countries Forum",
+    "description": "Nvidia has launched Nemotron-Labs Dory2.0-4B, an open-weight 4 billion-parameter language model utilizing an innovative recurrent execution technique.",
+    "image": "https://af.net/wp-content/uploads/aifod-ph/ph-8.jpg",
+    "icon": "https://af.net/wp-content/uploads/cropped-android-chrome-512x512-1-192x192.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+    "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+    "site": "NVIDIA Nemotron",
+    "description": "We introduce Nemotron-Labs Dory2.0 4B, a looped language model whose accuracy improves with inference compute as the loop count increases, allowing a single checkpoint to serve multiple compute budget",
+    "image": null,
+    "icon": "https://research.nvidia.com/labs/nemotron/images/android-chrome-192x192.png?v=M44lzPylqQ"
+   }
+  },
+  {
+   "label": "TrueToSize公開",
+   "points": [
+    "家庭用スキャナーで精度測定",
+    "送りギアのムラを±8%→±1%",
+    "MITライセンスのツール"
+   ],
+   "url": "https://rawmechatronics.com/projects/truetosize/",
+   "lines": [
+    {
+     "say": "ここからは3Dプリンターの話題です。トゥルートゥサイズは、家庭用スキャナーで造形の精度を数字にするツールです。",
+     "show": "ここからは3Dプリンターの話題です。TrueToSizeは、家庭用スキャナーで造形の精度を数字にするツールです。"
+    },
+    {
+     "say": "目で見ていた校正を、画像解析で測れるのがいいですね。",
+     "show": "目で見ていた校正を、画像解析で測れるのがいいですね。"
+    }
+   ],
+   "details": [
+    "試し刷りした線を1200dpiのフラットベッドスキャナーで読み取り、押し出し量やPressure Advanceなどを解析します。",
+    "開発者のEnder 3で送りギアの回転に伴うムラを発見し、清掃・整備後に改善しました。",
+    "Klipper向けで、Bambu Lab P1Sへの直接対応は未確認です。"
+   ],
+   "link": {
+    "url": "https://rawmechatronics.com/projects/truetosize/",
+    "title": "TrueToSize: Calibrate a 3D Printer with a Document Scanner",
+    "site": "rawmechatronics.com",
+    "description": "Print a small test, put it on an ordinary flatbed scanner, and a script reads your extruder faults, pressure advance and flow from it. Open scripts for Klipper.",
+    "image": "https://rawmechatronics.com/projects/truetosize/opengraph-image?b63312c88351cf87",
+    "icon": "https://rawmechatronics.com/icon?dc1f30ce63ba1e67"
+   }
+  },
+  {
+   "label": "音を可視化SonicCam-64",
+   "points": [
+    "64個のMEMSマイクで音源を表示",
+    "中核部品は1台約100ドル",
+    "USB-CでPCやAndroidへ"
+   ],
+   "url": "https://github.com/jlcjak/sonic_camera#specifications",
+   "lines": [
+    {
+     "say": "もう一つ、電子工作からソニックカムろくじゅうよんです。",
+     "show": "もう一つ、電子工作からSonicCam-64です。"
+    },
+    {
+     "say": "六十四個のマイクで音の来る方向を映像に重ねる自作装置で、中核部品は一台約百ドルだそうです。",
+     "show": "64個のマイクで音の来る方向を映像に重ねる自作装置で、中核部品は1台約100ドルだそうです。"
+    }
+   ],
+   "details": [
+    "超音波対応のMEMSマイクとFPGA、中央の光学カメラを組み合わせ、音源の方向を映像に重ねます。",
+    "5枚発注した場合の中核部品費です。KiCad、製造データ、筐体CAD、アプリも公開されています。",
+    "96kS/sの同期音声と720p映像をUSB-Cで転送し、PCやAndroidで表示できます。"
+   ],
+   "link": {
+    "url": "https://github.com/jlcjak/sonic_camera#specifications",
+    "title": "GitHub - jlcjak/sonic_camera: Open-hardware 64-channel ultrasonic acoustic camera (~$100 BOM): 148.6 mm Vogel-spiral MEMS array, Cyclone IV E FPGA, single USB-C",
+    "site": "GitHub",
+    "description": "Open-hardware 64-channel ultrasonic acoustic camera (~$100 BOM): 148.6 mm Vogel-spiral MEMS array, Cyclone IV E FPGA, single USB-C, coaxial M12 camera. KiCad, CAD, Gerbers, BOM, assembly guide. - j...",
+    "image": "https://opengraph.githubassets.com/2387fb8f3f40964af1f8b2c17eb44778cbbbc242e958c1b74f0ecc614fa8a473/jlcjak/sonic_camera",
+    "icon": null
+   }
+  },
+  {
+   "label": "Geminiで図面から3D",
+   "points": [
+    "図面1枚から編集可能な3D化",
+    "洋館モデルを約17分半で作成",
+    "月面車は5秒アニメまで"
+   ],
+   "url": "https://ascii.jp/elem/000/004/462/4462106/",
+   "lines": [
+    {
+     "say": "最後はAIと3Dをつなぐ実践例です。ジェミニとブレンダーで、図面一枚から編集できる3Dモデルを作っています。",
+     "show": "最後はAIと3Dをつなぐ実践例です。GeminiとBlenderで、図面1枚から編集できる3Dモデルを作っています。"
+    },
+    {
+     "say": "住宅カタログの図面から、十七分半ほどで洋館ができたのは驚きです。",
+     "show": "住宅カタログの図面から、17分半ほどで洋館ができたのは驚きです。"
+    }
+   ],
+   "details": [
+    "GeminiとGoogle Antigravityでコードを生成・実行し、Blenderのモデルを制作します。",
+    "1921年の住宅カタログから、モデルとレンダリングを作成しました。",
+    "三面図から3Dシーンを生成し、車輪を回転させる5秒間のアニメーションも制作しました。"
+   ],
+   "link": {
+    "url": "https://ascii.jp/elem/000/004/462/4462106/",
+    "title": "図面1枚から3Dモデルを作る　洋館、飛行機、月面車……Gemini 4 NeonとBlenderならイラストや動画にも応用できる",
+    "site": "ASCII.jp",
+    "description": "本連載は生成AIをこれから活用しようとしている方たちのために、生成AIの基本やコピペしてそのまま使えるプロンプトなどを紹介。兎にも角にも生成AIに触り始めることで、AIに対する理解を深め、AIスキルを身につけて欲しい。第84回は、GeminiとBlenderを組み合わせて3Dモデルを作成し、イラストは動画を作る方法について解説する。",
+    "image": "https://ascii.jp/img/2026/12/18/4567262/xl/2664886d453dbc91.jpg?20200122",
+    "icon": "https://ascii.jp/img/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、トゥルートゥサイズとソニックカムろくじゅうよん。見えない現象を数字にする発想が面白いですね。",
+   "show": "今日の注目は、TrueToSizeとSonicCam-64。見えない現象を数字にする発想が面白いですね。"
+  },
+  {
+   "say": "ものラジオでした、今日も良い一日を。",
+   "show": "ものラジオでした、今日も良い一日を。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-27",
+ "lang": "ja",
+ "seconds": 90.82,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.238,
+   "show": "おはようございます、ものラジオです。今日は12月27日、日曜日です。",
+   "part": 0
+  },
+  {
+   "start": 6.488,
+   "end": 9.677,
+   "show": "今朝のニュースは全部で5本、さっそくいきましょう。",
+   "part": 0
+  },
+  {
+   "start": 10.727,
+   "end": 18.699,
+   "show": "まずは国産AIの話題から。国立情報学研究所が、LLM-jp-4.2 8Bを公開しました。",
+   "part": 1
+  },
+  {
+   "start": 18.949,
+   "end": 24.913,
+   "show": "小さめのモデルなのに、開発元の評価では前の33Bモデルを上回ったそうです。",
+   "part": 1
+  },
+  {
+   "start": 25.963,
+   "end": 31.067,
+   "show": "続いても小さなモデルの話で、NVIDIAのDory2.0 4Bです。",
+   "part": 2
+  },
+  {
+   "start": 31.317,
+   "end": 37.571,
+   "show": "同じ重みを繰り返し使って、モデルを大きくせずに推論力を上げるのが面白いところです。",
+   "part": 2
+  },
+  {
+   "start": 38.621,
+   "end": 46.013,
+   "show": "ここからは3Dプリンターの話題です。TrueToSizeは、家庭用スキャナーで造形の精度を数字にするツールです。",
+   "part": 3
+  },
+  {
+   "start": 46.263,
+   "end": 50.148,
+   "show": "目で見ていた校正を、画像解析で測れるのがいいですね。",
+   "part": 3
+  },
+  {
+   "start": 51.198,
+   "end": 54.851,
+   "show": "もう一つ、電子工作からSonicCam-64です。",
+   "part": 4
+  },
+  {
+   "start": 55.101,
+   "end": 62.702,
+   "show": "64個のマイクで音の来る方向を映像に重ねる自作装置で、中核部品は1台約100ドルだそうです。",
+   "part": 4
+  },
+  {
+   "start": 63.752,
+   "end": 72.096,
+   "show": "最後はAIと3Dをつなぐ実践例です。GeminiとBlenderで、図面1枚から編集できる3Dモデルを作っています。",
+   "part": 5
+  },
+  {
+   "start": 72.346,
+   "end": 77.485,
+   "show": "住宅カタログの図面から、17分半ほどで洋館ができたのは驚きです。",
+   "part": 5
+  },
+  {
+   "start": 78.535,
+   "end": 85.915,
+   "show": "今日の注目は、TrueToSizeとSonicCam-64。見えない現象を数字にする発想が面白いですね。",
+   "part": 6
+  },
+  {
+   "start": 86.165,
+   "end": 88.773,
+   "show": "ものラジオでした、今日も良い一日を。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.727
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.727,
+   "end": 25.963
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.963,
+   "end": 38.621
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 38.621,
+   "end": 51.198
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 51.198,
+   "end": 63.752
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.752,
+   "end": 78.535
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.535,
+   "end": 90.823
+  }
+ ],
+ "made_at": "2026-12-27T06:12:21"
+}

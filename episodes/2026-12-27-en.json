@@ -1,0 +1,338 @@
+{
+ "title": "Turning the Invisible into Numbers: Clever Scanner and Microphone Projects",
+ "opening": [
+  {
+   "say": "Good morning, this is Mono Radio. Today is Sunday, December twenty-seventh.",
+   "show": "Good morning, this is Mono Radio. Today is Sunday, December 27."
+  },
+  {
+   "say": "We have five stories for you this morning, so let's dive right in.",
+   "show": "We have five stories for you this morning, so let's dive right in."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were TrueToSize and SonicCam sixty-four. Turning things you can't see into numbers is such a fun idea.",
+   "show": "Today's highlights were TrueToSize and SonicCam-64. Turning the unseen into numbers is a fun idea."
+  },
+  {
+   "say": "That was Mono Radio. Have a great day!",
+   "show": "That was Mono Radio. Have a great day!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Japan's Homegrown 8B LLM Released",
+   "points": [
+    "Reasoning model with about 8.6B parameters",
+    "Overall score up from 55.45 to 67.14",
+    "FP8 and GGUF versions, plus training data"
+   ],
+   "details": [
+    "Released by Japan's National Institute of Informatics, this reasoning model improves math, coding and agent tasks through reinforcement learning.",
+    "On the developer's five-area overall evaluation, it even beat the older 33B model's score of 65.16.",
+    "Alongside FP8 and GGUF versions, the post-training data has also been released."
+   ],
+   "lines": [
+    {
+     "say": "Let's start with some homegrown AI news. Japan's National Institute of Informatics has released L L M J P four point two, eight B.",
+     "show": "Let's start with homegrown AI news. Japan's NII has released LLM-jp-4.2 8B."
+    },
+    {
+     "say": "It's a fairly small model, but in the developer's own evaluation it outscored the earlier thirty-three B model.",
+     "show": "It's fairly small, but the developer's evaluation says it beat the earlier 33B model."
+    }
+   ],
+   "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+   "link": {
+    "url": "https://claypier.com/llm-jp-4-2-8b-thinking/",
+    "title": "国立情報学研究所、「LLM-jp-4.2」の8Bモデルを公開　総合スコアは「Qwen3.5-9B」とほぼ同水準 | claypier",
+    "site": "claypier",
+    "description": "国立情報学研究所の大規模言語モデル研究開発センターが「llm-jp-4.2-8b-thinking」を公開した。ライセンスはApache 2.0で、GGUF版やFP8版も用意。前版から総合スコアが約…",
+    "image": "https://claypier.com/media/img/2026/12/6330f7769fe95653-ogp.jpg",
+    "icon": "https://claypier.com/assets/img/meta/apple-touch-icon.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+    "title": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター",
+    "site": "llmc.nii.ac.jp",
+    "description": "国立情報学研究所 大規模言語モデル研究開発センターのWebサイトです。",
+    "image": null,
+    "icon": "https://llmc.nii.ac.jp/wp-content/uploads/2024/08/fabicon-300x300.png"
+   }
+  },
+  {
+   "label": "NVIDIA Dory 2.0 4B",
+   "points": [
+    "Loops 24 inner layers of a 4B model",
+    "AIME25 up from 74.8 to 94.6",
+    "256K context, GGUF available"
+   ],
+   "details": [
+    "The 24 inner layers of this four-billion-parameter model are run again one to four times for each token.",
+    "In the developer's evaluation, going from one loop to four raised AIME25 from 74.8 to 94.6. SWE-bench Verified also rose from 47.1 to 65.5.",
+    "It supports a 256K context, and BF16, NVFP4 and GGUF weights are available. English is the officially supported language."
+   ],
+   "lines": [
+    {
+     "say": "Next, another small model: NVIDIA's Dory two point zero, four B.",
+     "show": "Next, another small model: NVIDIA's Dory 2.0 4B."
+    },
+    {
+     "say": "What's neat is that it reuses the same weights over and over to boost reasoning without making the model bigger.",
+     "show": "It reuses the same weights to boost reasoning without making the model bigger."
+    }
+   ],
+   "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+   "link": {
+    "url": "https://af.net/realtime/nvidia-releases-open-weight-4b-dory2-0-scoring-94-6-on-aime25/",
+    "title": "Nvidia Releases Open-Weight 4B Dory2.0 Scoring 94.6 on AIME25",
+    "site": "AI For Developing Countries Forum",
+    "description": "Nvidia has launched Nemotron-Labs Dory2.0-4B, an open-weight 4 billion-parameter language model utilizing an innovative recurrent execution technique.",
+    "image": "https://af.net/wp-content/uploads/aifod-ph/ph-8.jpg",
+    "icon": "https://af.net/wp-content/uploads/cropped-android-chrome-512x512-1-192x192.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+    "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+    "site": "NVIDIA Nemotron",
+    "description": "We introduce Nemotron-Labs Dory2.0 4B, a looped language model whose accuracy improves with inference compute as the loop count increases, allowing a single checkpoint to serve multiple compute budget",
+    "image": null,
+    "icon": "https://research.nvidia.com/labs/nemotron/images/android-chrome-192x192.png?v=M44lzPylqQ"
+   }
+  },
+  {
+   "label": "TrueToSize Released",
+   "points": [
+    "Measure print accuracy with a home scanner",
+    "Feed gear variation cut from ±8% to ±1%",
+    "MIT-licensed tool"
+   ],
+   "details": [
+    "It reads test-print lines with a 1200 dpi flatbed scanner and analyzes things like extrusion amount and Pressure Advance.",
+    "It revealed variation tied to the rotation of the feed gear, which improved after cleaning and maintenance.",
+    "It is built for Klipper."
+   ],
+   "lines": [
+    {
+     "say": "Now for some three D printing news. TrueToSize is a tool that turns print accuracy into numbers using an ordinary home scanner.",
+     "show": "Now for 3D printing news. TrueToSize turns print accuracy into numbers with a home scanner."
+    },
+    {
+     "say": "Calibration used to be done by eye, and now image analysis can measure it. Pretty great.",
+     "show": "Calibration used to be done by eye. Now image analysis can measure it."
+    }
+   ],
+   "url": "https://rawmechatronics.com/projects/truetosize/",
+   "link": {
+    "url": "https://rawmechatronics.com/projects/truetosize/",
+    "title": "TrueToSize: Calibrate a 3D Printer with a Document Scanner",
+    "site": "rawmechatronics.com",
+    "description": "Print a small test, put it on an ordinary flatbed scanner, and a script reads your extruder faults, pressure advance and flow from it. Open scripts for Klipper.",
+    "image": "https://rawmechatronics.com/projects/truetosize/opengraph-image?b63312c88351cf87",
+    "icon": "https://rawmechatronics.com/icon?dc1f30ce63ba1e67"
+   }
+  },
+  {
+   "label": "SonicCam-64 Makes Sound Visible",
+   "points": [
+    "64 MEMS mics show where sound comes from",
+    "Core parts cost about $100 per unit",
+    "Connects to PC or Android via USB-C"
+   ],
+   "details": [
+    "It combines ultrasound-capable MEMS microphones, an FPGA and a central optical camera to overlay sound sources on video.",
+    "The cost covers core parts when ordering five units. KiCad files, manufacturing data, enclosure CAD and the app are all published.",
+    "It sends synchronized 96 kS/s audio and 720p video over USB-C, and can be viewed on a PC or Android."
+   ],
+   "lines": [
+    {
+     "say": "One more from the world of electronics: SonicCam sixty-four.",
+     "show": "One more from electronics: SonicCam-64."
+    },
+    {
+     "say": "This do-it-yourself device uses sixty-four microphones to overlay the direction of sound on video, and the core parts cost about one hundred dollars per unit.",
+     "show": "This DIY device overlays sound direction on video using 64 mics, with core parts around $100."
+    }
+   ],
+   "url": "https://github.com/jlcjak/sonic_camera#specifications",
+   "link": {
+    "url": "https://github.com/jlcjak/sonic_camera#specifications",
+    "title": "GitHub - jlcjak/sonic_camera: Open-hardware 64-channel ultrasonic acoustic camera (~$100 BOM): 148.6 mm Vogel-spiral MEMS array, Cyclone IV E FPGA, single USB-C",
+    "site": "GitHub",
+    "description": "Open-hardware 64-channel ultrasonic acoustic camera (~$100 BOM): 148.6 mm Vogel-spiral MEMS array, Cyclone IV E FPGA, single USB-C, coaxial M12 camera. KiCad, CAD, Gerbers, BOM, assembly guide. - j...",
+    "image": "https://opengraph.githubassets.com/2387fb8f3f40964af1f8b2c17eb44778cbbbc242e958c1b74f0ecc614fa8a473/jlcjak/sonic_camera",
+    "icon": null
+   }
+  },
+  {
+   "label": "From Blueprint to 3D with Gemini",
+   "points": [
+    "One drawing becomes an editable 3D model",
+    "Mansion model built in about 17.5 minutes",
+    "Lunar rover gets a 5-second animation"
+   ],
+   "details": [
+    "Gemini and Google Antigravity generate and run code to build models in Blender.",
+    "A model and rendering were created from a 1921 house catalog.",
+    "A 3D scene was generated from a three-view drawing, along with a five-second animation of the wheels turning."
+   ],
+   "lines": [
+    {
+     "say": "Last up is a hands-on example linking AI and three D. Using Gemini and Blender, someone built an editable three D model from a single drawing.",
+     "show": "Last up, AI meets 3D: an editable model built from a single drawing with Gemini and Blender."
+    },
+    {
+     "say": "It's amazing that a mansion came together in about seventeen and a half minutes from a house catalog drawing.",
+     "show": "A mansion from a catalog drawing in about 17.5 minutes is amazing."
+    }
+   ],
+   "url": "https://ascii.jp/elem/000/004/462/4462106/",
+   "link": {
+    "url": "https://ascii.jp/elem/000/004/462/4462106/",
+    "title": "図面1枚から3Dモデルを作る　洋館、飛行機、月面車……Gemini 4 NeonとBlenderならイラストや動画にも応用できる",
+    "site": "ASCII.jp",
+    "description": "本連載は生成AIをこれから活用しようとしている方たちのために、生成AIの基本やコピペしてそのまま使えるプロンプトなどを紹介。兎にも角にも生成AIに触り始めることで、AIに対する理解を深め、AIスキルを身につけて欲しい。第84回は、GeminiとBlenderを組み合わせて3Dモデルを作成し、イラストは動画を作る方法について解説する。",
+    "image": "https://ascii.jp/img/2026/12/18/4567262/xl/2664886d453dbc91.jpg?20200122",
+    "icon": "https://ascii.jp/img/apple-touch-icon.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-27",
+ "lang": "en",
+ "seconds": 97.59,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.336,
+   "show": "Good morning, this is Mono Radio. Today is Sunday, December 27.",
+   "part": 0
+  },
+  {
+   "start": 5.586,
+   "end": 9.127,
+   "show": "We have five stories for you this morning, so let's dive right in.",
+   "part": 0
+  },
+  {
+   "start": 10.177,
+   "end": 19.564,
+   "show": "Let's start with homegrown AI news. Japan's NII has released LLM-jp-4.2 8B.",
+   "part": 1
+  },
+  {
+   "start": 19.814,
+   "end": 26.257,
+   "show": "It's fairly small, but the developer's evaluation says it beat the earlier 33B model.",
+   "part": 1
+  },
+  {
+   "start": 27.307,
+   "end": 31.552,
+   "show": "Next, another small model: NVIDIA's Dory 2.0 4B.",
+   "part": 2
+  },
+  {
+   "start": 31.802,
+   "end": 38.309,
+   "show": "It reuses the same weights to boost reasoning without making the model bigger.",
+   "part": 2
+  },
+  {
+   "start": 39.359,
+   "end": 47.316,
+   "show": "Now for 3D printing news. TrueToSize turns print accuracy into numbers with a home scanner.",
+   "part": 3
+  },
+  {
+   "start": 47.566,
+   "end": 52.878,
+   "show": "Calibration used to be done by eye. Now image analysis can measure it.",
+   "part": 3
+  },
+  {
+   "start": 53.928,
+   "end": 57.64,
+   "show": "One more from electronics: SonicCam-64.",
+   "part": 4
+  },
+  {
+   "start": 57.89,
+   "end": 67.575,
+   "show": "This DIY device overlays sound direction on video using 64 mics, with core parts around $100.",
+   "part": 4
+  },
+  {
+   "start": 68.625,
+   "end": 78.225,
+   "show": "Last up, AI meets 3D: an editable model built from a single drawing with Gemini and Blender.",
+   "part": 5
+  },
+  {
+   "start": 78.475,
+   "end": 84.278,
+   "show": "A mansion from a catalog drawing in about 17.5 minutes is amazing.",
+   "part": 5
+  },
+  {
+   "start": 85.328,
+   "end": 92.901,
+   "show": "Today's highlights were TrueToSize and SonicCam-64. Turning the unseen into numbers is a fun idea.",
+   "part": 6
+  },
+  {
+   "start": 93.151,
+   "end": 95.541,
+   "show": "That was Mono Radio. Have a great day!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.177
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.177,
+   "end": 27.307
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.307,
+   "end": 39.359
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 39.359,
+   "end": 53.928
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 53.928,
+   "end": 68.625
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 68.625,
+   "end": 85.328
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 85.328,
+   "end": 97.591
+  }
+ ],
+ "made_at": "2026-12-27T06:13:04"
+}
