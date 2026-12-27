@@ -1,0 +1,379 @@
+{
+ "title": "KiCad自動配線が4秒で完了",
+ "opening": [
+  {
+   "say": "ものラジオです。12月28日月曜日、おはようございます。",
+   "show": "ものラジオです。12月28日月曜日、おはようございます。"
+  },
+  {
+   "say": "今日は5本のニュースをお届けします。",
+   "show": "今日は5本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "KiCad自動配線KouRoute",
+   "points": [
+    "4層基板を約4秒で配線",
+    "DRCエラーもゼロ",
+    "エージェント向け手順書付き"
+   ],
+   "url": "https://github.com/kouhei1970/KouRoute#実績",
+   "lines": [
+    {
+     "say": "まずは電子工作から、キカッドの自動配線ツール、コウルートです。",
+     "show": "まずは電子工作から、KiCadの自動配線ツール、KouRouteです。"
+    },
+    {
+     "say": "四層基板を約4秒で配線して、エラーもゼロでした。",
+     "show": "4層基板を約4秒で配線して、エラーもゼロでした。"
+    },
+    {
+     "say": "エージェント向けの手順書も付いています。",
+     "show": "エージェント向けの手順書も付いています。"
+    }
+   ],
+   "details": [
+    "34×26mmの4層見本基板で、116カ所の未接続を約4秒でゼロにしました。",
+    "配線と設計ルールチェックを一括で実行し、エラーはゼロでした。",
+    "Claude Codeなどのエージェント向け手順書が付属しています。MITライセンスです。"
+   ],
+   "link": {
+    "url": "https://github.com/kouhei1970/KouRoute#実績",
+    "title": "GitHub - kouhei1970/KouRoute",
+    "site": "GitHub",
+    "description": "Contribute to kouhei1970/KouRoute development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/7ad17eb62996a8d4a337d603e23e4b977e6bcaaba4649ac7cbca314c8c66d415/kouhei1970/KouRoute",
+    "icon": null
+   }
+  },
+  {
+   "label": "Open Maker 0.2.0",
+   "points": [
+    "文章や写真から3Dモデル生成",
+    "新プラグインが20種類",
+    "ブラウザ版にも対応"
+   ],
+   "url": "https://github.com/afterlight-engineering/open-maker/releases/tag/v0.2.0",
+   "lines": [
+    {
+     "say": "続いては3D。オープンメイカーの0.2.0が出ました。",
+     "show": "続いては3D。Open Makerの0.2.0が出ました。"
+    },
+    {
+     "say": "文章や写真から、寸法を変えられるモデルが作れます。",
+     "show": "文章や写真から、寸法を変えられるモデルが作れます。"
+    },
+    {
+     "say": "新しいプラグインが20種類も増えました。",
+     "show": "新しいプラグインが20種類も増えました。"
+    }
+   ],
+   "details": [
+    "寸法を変更できる3Dプリント用モデルを、文章や写真から生成します。",
+    "Blender、Fusion、FreeCAD、KiCad、OrcaSlicerなどとの連携が含まれます。",
+    "ブラウザ版とUbuntu 22.04以降に対応し、STL・3MF・STEPへ出力できます。"
+   ],
+   "link": {
+    "url": "https://github.com/afterlight-engineering/open-maker/releases/tag/v0.2.0",
+    "title": "Release Open Maker 0.2.0 beta · afterlight-engineering/open-maker",
+    "site": "GitHub",
+    "description": "Every plugin has its own name now, the one its author gave it, with a picture, who made it, what it is in plain words and one thing to ask for. Bent sheet metal is text-to-cad again.\nTwenty plugins...",
+    "image": "https://opengraph.githubassets.com/2e7f05f3cade8da371c7e089d6ca1f6bf2826377d0c0595669427246ef5850ef/afterlight-engineering/open-maker/releases/tag/v0.2.0",
+    "icon": null
+   }
+  },
+  {
+   "label": "DeepSeek画像検索API",
+   "points": [
+    "文章・参照画像で検索",
+    "1回で最大50件取得",
+    "1000回0.75ドル"
+   ],
+   "url": "https://api-docs.deepseek.com/guides/search/#image-search",
+   "lines": [
+    {
+     "say": "次はディープシークの検索に、画像検索が加わりました。",
+     "show": "次はDeepSeekの検索に、画像検索が加わりました。"
+    },
+    {
+     "say": "文章でも参照画像でも探せて、1000回で0.75ドルです。",
+     "show": "文章でも参照画像でも探せて、1000回で0.75ドルです。"
+    },
+    {
+     "say": "部品の写真から似た物を探すのに使えそうです。",
+     "show": "部品の写真から似た物を探すのに使えそうです。"
+    }
+   ],
+   "details": [
+    "文章から画像を探す検索と、参照画像から類似画像を探す検索に対応しました。",
+    "参照画像の一部分の指定や、文章での条件追加もできます。",
+    "料金は通常のテキスト検索と同じ、成功した検索1000回当たり0.75ドルです。"
+   ],
+   "link": {
+    "url": "https://api-docs.deepseek.com/guides/search/#image-search",
+    "title": "Web Search | DeepSeek API Docs",
+    "site": "api-docs.deepseek.com",
+    "description": "The Search API returns structured search results and supports text search and image search, powered by DeepSeek's in-house search engine.",
+    "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+    "icon": null
+   }
+  },
+  {
+   "label": "LLaVA-OneVision-2.5",
+   "points": [
+    "最大30fpsの動画を認識",
+    "回答中も映像を認識",
+    "最大遅延25.2秒から187msへ"
+   ],
+   "url": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
+   "lines": [
+    {
+     "say": "AIからもうひとつ、動画を見続けるモデルです。",
+     "show": "AIからもうひとつ、動画を見続けるモデルです。"
+    },
+    {
+     "say": "ラバオンビジョン2.5は、答えを作る間も映像を見続けます。",
+     "show": "LLaVA-OneVision-2.5は、答えを作る間も映像を見続けます。"
+    },
+    {
+     "say": "ロボットの動作認識などに向きそうですね。",
+     "show": "ロボットの動作認識などに向きそうですね。"
+    }
+   ],
+   "details": [
+    "30fpsは対応する入力の上限です。4Bと9Bのモデルが公開されました。",
+    "回答を生成している間も、入力映像の認識を続ける構造です。",
+    "開発元による1fps入力・2048トークン生成の比較での数字です。"
+   ],
+   "link": {
+    "url": "https://aiweekly.co/alerts/llava-onevision-25-ships-4b-9b-at-30-fps-via-codec-tokens",
+    "title": "LLaVA-OneVision-2.5 ships 4B, 9B at 30 fps via codec tokens | AI Weekly",
+    "site": "AI Weekly",
+    "description": "At an input rate of one frame per second, generating a 2,048-token response in LLaVA-OneVision-2.5's parent stream had been stalling the next incoming…",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-29247-547c2a4b6c.png",
+    "icon": "https://aiweekly.co/themes/custom/aiweekly/images/apple-touch-icon.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "site": "evolvinglmms-lab.github.io",
+    "description": "LLaVA-OneVision-2.5 reads every frame from the video bitstream and keeps watching while it answers. Explore the model’s design and benchmark results.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "ESP32-C6の電子ペーパー",
+   "points": [
+    "スリープ時97µA",
+    "30分ごとに画像更新",
+    "3Dプリント製スペーサー"
+   ],
+   "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+   "lines": [
+    {
+     "say": "最後は、電子ペーパーのオーナメントです。",
+     "show": "最後は、電子ペーパーのオーナメントです。"
+    },
+    {
+     "say": "イーエスピーサーティツーシックスを使って、スリープ中は97マイクロアンペアです。",
+     "show": "ESP32-C6を使って、スリープ中は97µAです。"
+    },
+    {
+     "say": "3Dプリントのスペーサーで、画面割れを防いだ工夫も注目です。",
+     "show": "3Dプリントのスペーサーで、画面割れを防いだ工夫も注目です。"
+    }
+   ],
+   "details": [
+    "表示回路の電源を独立して切ることで、スリープ時97µAを実現しました。",
+    "6色の丸型電子ペーパーとESP32-C6を搭載した写真オーナメントです。",
+    "部品の寸法差による画面破損を、3Dプリント製スペーサーなどで解決しました。"
+   ],
+   "link": {
+    "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+    "title": "It’s A Christmas E-ink Bauble Miracle!",
+    "site": "Hackaday",
+    "description": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver…",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg",
+    "icon": "https://hackaday.com/wp-content/themes/hackaday-2/img/hackaday-logo_1024x1024.png?v=3"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、基板の配線から筐体設計までをAIがつなぐ流れです。",
+   "show": "今日の注目は、基板の配線から筐体設計までをAIがつなぐ流れです。"
+  },
+  {
+   "say": "ものラジオでした。また明日。",
+   "show": "ものラジオでした。また明日。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-28",
+ "lang": "ja",
+ "seconds": 82.59,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.356,
+   "show": "ものラジオです。12月28日月曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.606,
+   "end": 7.785,
+   "show": "今日は5本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.835,
+   "end": 13.498,
+   "show": "まずは電子工作から、KiCadの自動配線ツール、KouRouteです。",
+   "part": 1
+  },
+  {
+   "start": 13.748,
+   "end": 17.68,
+   "show": "4層基板を約4秒で配線して、エラーもゼロでした。",
+   "part": 1
+  },
+  {
+   "start": 17.93,
+   "end": 20.364,
+   "show": "エージェント向けの手順書も付いています。",
+   "part": 1
+  },
+  {
+   "start": 21.414,
+   "end": 25.613,
+   "show": "続いては3D。Open Makerの0.2.0が出ました。",
+   "part": 2
+  },
+  {
+   "start": 25.863,
+   "end": 29.667,
+   "show": "文章や写真から、寸法を変えられるモデルが作れます。",
+   "part": 2
+  },
+  {
+   "start": 29.917,
+   "end": 32.769,
+   "show": "新しいプラグインが20種類も増えました。",
+   "part": 2
+  },
+  {
+   "start": 33.819,
+   "end": 37.832,
+   "show": "次はDeepSeekの検索に、画像検索が加わりました。",
+   "part": 3
+  },
+  {
+   "start": 38.082,
+   "end": 42.606,
+   "show": "文章でも参照画像でも探せて、1000回で0.75ドルです。",
+   "part": 3
+  },
+  {
+   "start": 42.856,
+   "end": 45.975,
+   "show": "部品の写真から似た物を探すのに使えそうです。",
+   "part": 3
+  },
+  {
+   "start": 47.025,
+   "end": 50.307,
+   "show": "AIからもうひとつ、動画を見続けるモデルです。",
+   "part": 4
+  },
+  {
+   "start": 50.557,
+   "end": 54.976,
+   "show": "LLaVA-OneVision-2.5は、答えを作る間も映像を見続けます。",
+   "part": 4
+  },
+  {
+   "start": 55.226,
+   "end": 58.032,
+   "show": "ロボットの動作認識などに向きそうですね。",
+   "part": 4
+  },
+  {
+   "start": 59.082,
+   "end": 61.841,
+   "show": "最後は、電子ペーパーのオーナメントです。",
+   "part": 5
+  },
+  {
+   "start": 62.091,
+   "end": 67.242,
+   "show": "ESP32-C6を使って、スリープ中は97µAです。",
+   "part": 5
+  },
+  {
+   "start": 67.492,
+   "end": 72.062,
+   "show": "3Dプリントのスペーサーで、画面割れを防いだ工夫も注目です。",
+   "part": 5
+  },
+  {
+   "start": 73.112,
+   "end": 78.274,
+   "show": "今日の注目は、基板の配線から筐体設計までをAIがつなぐ流れです。",
+   "part": 6
+  },
+  {
+   "start": 78.524,
+   "end": 80.54,
+   "show": "ものラジオでした。また明日。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.835
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.835,
+   "end": 21.414
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 21.414,
+   "end": 33.819
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 33.819,
+   "end": 47.025
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 47.025,
+   "end": 59.082
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.082,
+   "end": 73.112
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 73.112,
+   "end": 82.59
+  }
+ ],
+ "made_at": "2026-12-28T06:11:56"
+}
