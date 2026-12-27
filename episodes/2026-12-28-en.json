@@ -1,0 +1,379 @@
+{
+ "title": "KiCad Autorouter Finishes in Four Seconds",
+ "opening": [
+  {
+   "say": "This is Mono Radio. Good morning, it's Monday, December twenty-eighth.",
+   "show": "This is Mono Radio. Good morning, it's Monday, December 28."
+  },
+  {
+   "say": "We have five stories for you today.",
+   "show": "We have five stories for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's big theme is AI linking everything from circuit board routing to enclosure design.",
+   "show": "Today's big theme: AI linking board routing all the way to enclosure design."
+  },
+  {
+   "say": "That was Mono Radio. See you tomorrow.",
+   "show": "That was Mono Radio. See you tomorrow."
+  }
+ ],
+ "news": [
+  {
+   "label": "KiCad Autorouter KouRoute",
+   "points": [
+    "Routes a four-layer board in about 4 seconds",
+    "Zero DRC errors",
+    "Includes a guide for AI agents"
+   ],
+   "details": [
+    "On a 34 by 26 millimeter four-layer sample board, it cleared all 116 unconnected nets in about four seconds.",
+    "Routing and the design rule check run in one go, and there were zero errors.",
+    "It comes with a guide for agents such as Claude Code, and it's released under the MIT license."
+   ],
+   "lines": [
+    {
+     "say": "First up in electronics, an autorouter for KiCad called KouRoute.",
+     "show": "First up in electronics, an autorouter for KiCad called KouRoute."
+    },
+    {
+     "say": "It routed a four-layer board in about four seconds, with zero errors.",
+     "show": "It routed a four-layer board in about 4 seconds, with zero errors."
+    },
+    {
+     "say": "It even comes with a guide for AI agents.",
+     "show": "It even comes with a guide for AI agents."
+    }
+   ],
+   "url": "https://github.com/kouhei1970/KouRoute#実績",
+   "link": {
+    "url": "https://github.com/kouhei1970/KouRoute#実績",
+    "title": "GitHub - kouhei1970/KouRoute",
+    "site": "GitHub",
+    "description": "Contribute to kouhei1970/KouRoute development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/7ad17eb62996a8d4a337d603e23e4b977e6bcaaba4649ac7cbca314c8c66d415/kouhei1970/KouRoute",
+    "icon": null
+   }
+  },
+  {
+   "label": "Open Maker 0.2.0",
+   "points": [
+    "3D models from text or photos",
+    "20 new plugins",
+    "Browser version supported"
+   ],
+   "details": [
+    "It generates adjustable, dimension-editable models for 3D printing from text or photos.",
+    "It includes integrations with Blender, Fusion, FreeCAD, KiCad, OrcaSlicer and more.",
+    "It supports a browser version and Ubuntu 22.04 or later, and exports to STL, 3MF and STEP."
+   ],
+   "lines": [
+    {
+     "say": "Next, in 3D, Open Maker version zero point two point zero is out.",
+     "show": "Next, in 3D: Open Maker 0.2.0 is out."
+    },
+    {
+     "say": "From text or photos, it can build models with dimensions you can change.",
+     "show": "From text or photos, it can build models with dimensions you can change."
+    },
+    {
+     "say": "And it adds a whopping twenty new plugins.",
+     "show": "And it adds a whopping 20 new plugins."
+    }
+   ],
+   "url": "https://github.com/afterlight-engineering/open-maker/releases/tag/v0.2.0",
+   "link": {
+    "url": "https://github.com/afterlight-engineering/open-maker/releases/tag/v0.2.0",
+    "title": "Release Open Maker 0.2.0 beta · afterlight-engineering/open-maker",
+    "site": "GitHub",
+    "description": "Every plugin has its own name now, the one its author gave it, with a picture, who made it, what it is in plain words and one thing to ask for. Bent sheet metal is text-to-cad again.\nTwenty plugins...",
+    "image": "https://opengraph.githubassets.com/2e7f05f3cade8da371c7e089d6ca1f6bf2826377d0c0595669427246ef5850ef/afterlight-engineering/open-maker/releases/tag/v0.2.0",
+    "icon": null
+   }
+  },
+  {
+   "label": "DeepSeek Image Search API",
+   "points": [
+    "Search by text or reference image",
+    "Up to 50 results per request",
+    "$0.75 per 1,000 searches"
+   ],
+   "details": [
+    "It now supports finding images from text, and finding similar images from a reference image.",
+    "You can also specify just part of a reference image, or add conditions in text.",
+    "Pricing matches regular text search: 75 cents per 1,000 successful searches."
+   ],
+   "lines": [
+    {
+     "say": "Next, DeepSeek search has added image search.",
+     "show": "Next, DeepSeek search has added image search."
+    },
+    {
+     "say": "You can search with text or a reference image, at seventy-five cents per thousand searches.",
+     "show": "Search with text or a reference image, at $0.75 per 1,000 searches."
+    },
+    {
+     "say": "It looks handy for finding similar items from a photo of a part.",
+     "show": "It looks handy for finding similar items from a photo of a part."
+    }
+   ],
+   "url": "https://api-docs.deepseek.com/guides/search/#image-search",
+   "link": {
+    "url": "https://api-docs.deepseek.com/guides/search/#image-search",
+    "title": "Web Search | DeepSeek API Docs",
+    "site": "api-docs.deepseek.com",
+    "description": "The Search API returns structured search results and supports text search and image search, powered by DeepSeek's in-house search engine.",
+    "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+    "icon": null
+   }
+  },
+  {
+   "label": "LLaVA-OneVision-2.5",
+   "points": [
+    "Understands video up to 30 fps",
+    "Keeps watching while answering",
+    "Max latency cut from 25.2 s to 187 ms"
+   ],
+   "details": [
+    "Thirty frames per second is the upper limit of supported input, and 4B and 9B models have been released.",
+    "The design keeps recognizing the incoming video even while it generates an answer.",
+    "The figures come from the developers' comparison using one frame per second input and 2048 tokens of output."
+   ],
+   "lines": [
+    {
+     "say": "One more from AI, a model that keeps watching video.",
+     "show": "One more from AI: a model that keeps watching video."
+    },
+    {
+     "say": "Lava One Vision two point five keeps watching the footage even while it builds its answer.",
+     "show": "LLaVA-OneVision-2.5 keeps watching even while it builds its answer."
+    },
+    {
+     "say": "It sounds like a good fit for things like robot motion recognition.",
+     "show": "It sounds like a good fit for things like robot motion recognition."
+    }
+   ],
+   "url": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
+   "link": {
+    "url": "https://aiweekly.co/alerts/llava-onevision-25-ships-4b-9b-at-30-fps-via-codec-tokens",
+    "title": "LLaVA-OneVision-2.5 ships 4B, 9B at 30 fps via codec tokens | AI Weekly",
+    "site": "AI Weekly",
+    "description": "At an input rate of one frame per second, generating a 2,048-token response in LLaVA-OneVision-2.5's parent stream had been stalling the next incoming…",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-29247-547c2a4b6c.png",
+    "icon": "https://aiweekly.co/themes/custom/aiweekly/images/apple-touch-icon.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "site": "evolvinglmms-lab.github.io",
+    "description": "LLaVA-OneVision-2.5 reads every frame from the video bitstream and keeps watching while it answers. Explore the model’s design and benchmark results.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "ESP32-C6 E-Paper Ornament",
+   "points": [
+    "97 µA in sleep mode",
+    "Image refresh every 30 minutes",
+    "3D-printed spacers"
+   ],
+   "details": [
+    "By cutting power to the display circuit independently, it reaches 97 microamps in sleep.",
+    "It's a photo ornament with a round six-color e-paper display and an ESP32-C6.",
+    "Screen damage caused by differences in part dimensions was solved with 3D-printed spacers and more."
+   ],
+   "lines": [
+    {
+     "say": "Last up, an e-paper ornament.",
+     "show": "Last up, an e-paper ornament."
+    },
+    {
+     "say": "Built on the E S P thirty-two C six, it draws just ninety-seven microamps in sleep.",
+     "show": "Built on the ESP32-C6, it draws just 97 µA in sleep."
+    },
+    {
+     "say": "The 3D-printed spacers that prevent screen cracks are a neat touch too.",
+     "show": "The 3D-printed spacers that prevent screen cracks are a neat touch too."
+    }
+   ],
+   "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+   "link": {
+    "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+    "title": "It’s A Christmas E-ink Bauble Miracle!",
+    "site": "Hackaday",
+    "description": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver…",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg",
+    "icon": "https://hackaday.com/wp-content/themes/hackaday-2/img/hackaday-logo_1024x1024.png?v=3"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-28",
+ "lang": "en",
+ "seconds": 84.06,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 4.867,
+   "show": "This is Mono Radio. Good morning, it's Monday, December 28.",
+   "part": 0
+  },
+  {
+   "start": 5.117,
+   "end": 7.058,
+   "show": "We have five stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 8.108,
+   "end": 12.161,
+   "show": "First up in electronics, an autorouter for KiCad called KouRoute.",
+   "part": 1
+  },
+  {
+   "start": 12.411,
+   "end": 16.251,
+   "show": "It routed a four-layer board in about 4 seconds, with zero errors.",
+   "part": 1
+  },
+  {
+   "start": 16.501,
+   "end": 19.083,
+   "show": "It even comes with a guide for AI agents.",
+   "part": 1
+  },
+  {
+   "start": 20.133,
+   "end": 24.954,
+   "show": "Next, in 3D: Open Maker 0.2.0 is out.",
+   "part": 2
+  },
+  {
+   "start": 25.204,
+   "end": 29.577,
+   "show": "From text or photos, it can build models with dimensions you can change.",
+   "part": 2
+  },
+  {
+   "start": 29.827,
+   "end": 31.897,
+   "show": "And it adds a whopping 20 new plugins.",
+   "part": 2
+  },
+  {
+   "start": 32.947,
+   "end": 35.613,
+   "show": "Next, DeepSeek search has added image search.",
+   "part": 3
+  },
+  {
+   "start": 35.863,
+   "end": 41.197,
+   "show": "Search with text or a reference image, at $0.75 per 1,000 searches.",
+   "part": 3
+  },
+  {
+   "start": 41.447,
+   "end": 45.287,
+   "show": "It looks handy for finding similar items from a photo of a part.",
+   "part": 3
+  },
+  {
+   "start": 46.337,
+   "end": 49.665,
+   "show": "One more from AI: a model that keeps watching video.",
+   "part": 4
+  },
+  {
+   "start": 49.915,
+   "end": 55.184,
+   "show": "LLaVA-OneVision-2.5 keeps watching even while it builds its answer.",
+   "part": 4
+  },
+  {
+   "start": 55.434,
+   "end": 59.402,
+   "show": "It sounds like a good fit for things like robot motion recognition.",
+   "part": 4
+  },
+  {
+   "start": 60.452,
+   "end": 62.372,
+   "show": "Last up, an e-paper ornament.",
+   "part": 5
+  },
+  {
+   "start": 62.622,
+   "end": 68.275,
+   "show": "Built on the ESP32-C6, it draws just 97 µA in sleep.",
+   "part": 5
+  },
+  {
+   "start": 68.525,
+   "end": 72.813,
+   "show": "The 3D-printed spacers that prevent screen cracks are a neat touch too.",
+   "part": 5
+  },
+  {
+   "start": 73.863,
+   "end": 79.346,
+   "show": "Today's big theme: AI linking board routing all the way to enclosure design.",
+   "part": 6
+  },
+  {
+   "start": 79.596,
+   "end": 82.007,
+   "show": "That was Mono Radio. See you tomorrow.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.108
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.108,
+   "end": 20.133
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 20.133,
+   "end": 32.947
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 32.947,
+   "end": 46.337
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 46.337,
+   "end": 60.452
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 60.452,
+   "end": 73.863
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 73.863,
+   "end": 84.057
+  }
+ ],
+ "made_at": "2026-12-28T06:12:51"
+}
