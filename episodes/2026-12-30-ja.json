@@ -1,0 +1,326 @@
+{
+ "title": "電子部品3DライブラリとOrcaSlicer修正が注目",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月三十日、水曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月30日、水曜日の朝です。"
+  },
+  {
+   "say": "今日のニュースは全部で五本、さっそくいきましょう。",
+   "show": "今日のニュースは全部で5本、さっそくいきましょう。"
+  }
+ ],
+ "news": [
+  {
+   "label": "音声付き動画生成AI公開",
+   "points": [
+    "MAGI-2のモデル重みを公開",
+    "映像と音声を同時に生成",
+    "推論にGPU8基が必要"
+   ],
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "lines": [
+    {
+     "say": "まずは動画生成AIの話題です。サンドエーアイが、音声つきで動画を作れるマギツーのモデル重みを公開しました。",
+     "show": "まずは動画生成AIの話題です。Sand.aiが、音声つきで動画を作れるMAGI-2のモデル重みを公開しました。"
+    },
+    {
+     "say": "映像と音声を同時に作れるのが面白いところですが、動かすにはGPUが八基も必要なんです。",
+     "show": "映像と音声を同時に作れるのが面白いところですが、動かすにはGPUが8基も必要なんです。"
+    }
+   ],
+   "details": [
+    "Sand.aiが総482B・活性約27Bの動画生成モデルの重みと推論コードを公開しました。",
+    "テキストや参照素材から、最大720pの映像と44.1kHzステレオ音声を同時生成できます。",
+    "標準の推論には約240GBのGPUメモリを持つGPUが8基必要で、商用利用には別途書面による許可が必要です。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/sand-ai/MAGI-2",
+    "title": "sand-ai/MAGI-2 · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Text-to-Video model with 482B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sand-ai/MAGI-2.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "OrcaSlicer 2.5.5で修正",
+   "points": [
+    "薄い格子の造形不具合を修正",
+    "4種のスライサーに共通",
+    "樹脂量が最大82%増加"
+   ],
+   "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.5",
+   "lines": [
+    {
+     "say": "続いては三Dプリンターのスライサーから。オルカスライサー二.五.五で、薄い格子を造形するときの不具合が直りました。",
+     "show": "続いては3Dプリンターのスライサーから。OrcaSlicer 2.5.5で、薄い格子を造形するときの不具合が直りました。"
+    },
+    {
+     "say": "ほかの人気スライサーにも修正案が出ているので、広がるかどうか注目です。",
+     "show": "ほかの人気スライサーにも修正案が出ているので、広がるかどうか注目です。"
+    }
+   ],
+   "details": [
+    "Arachne方式で薄い格子を造形する際、一部の層で壁と充填が重なる問題が修正されました。",
+    "PrusaSlicer、Bambu Studio、CuraEngineにも修正案が提出されましたが、29日時点では未採用です。",
+    "提出者の検証では、異常層の樹脂量がOrcaSlicerで82%増える例や、Bambu Studioで最大76%減る例がありました。"
+   ],
+   "link": {
+    "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.5",
+    "title": "Release OrcaSlicer V2.5.5 Official Release · OrcaSlicer/OrcaSlicer",
+    "site": "GitHub",
+    "description": "What's Changed\nThis is the OrcaSlicer V2.5.5 release, a maintenance update on top of 2.5.4. Thank you to everyone who reported problems with 2.5.4!\nYour own presets are safer: a preset file that fa...",
+    "image": "https://opengraph.githubassets.com/363cfda7d9bc5affb1120badd5cd2610d753af54332bd027f3383a7a4734f959/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.5",
+    "icon": null
+   }
+  },
+  {
+   "label": "Blender用PrintBench",
+   "points": [
+    "無料・MITライセンスの拡張",
+    "問題箇所を色分け表示",
+    "修復や一括出力にも対応"
+   ],
+   "url": "https://blenderartists.org/t/i-built-a-free-open-source-blender-add-on-to-help-prevent-failed-3d-prints/1662056",
+   "lines": [
+    {
+     "say": "さらに、ブレンダーの拡張機能の話です。プリントベンチは、造形する前にモデルの問題を色分けで教えてくれる無料の拡張です。",
+     "show": "さらに、Blenderの拡張機能の話です。PrintBenchは、造形する前にモデルの問題を色分けで教えてくれる無料の拡張です。"
+    },
+    {
+     "say": "薄い壁やオーバーハングを見つけてくれるので、失敗を減らす助けになりそうです。",
+     "show": "薄い壁やオーバーハングを見つけてくれるので、失敗を減らす助けになりそうです。"
+    }
+   ],
+   "details": [
+    "PrintBench 0.4.0は無料で、MITライセンスのBlender拡張として紹介されました。",
+    "薄い壁やオーバーハング、接地面を検査し、問題箇所を色分けできます。",
+    "造形方向の比較、メッシュ修復、分割、材料量計算、STL・3MFの一括出力にも対応します。"
+   ],
+   "link": {
+    "url": "https://blenderartists.org/t/i-built-a-free-open-source-blender-add-on-to-help-prevent-failed-3d-prints/1662056",
+    "title": "I built a free, open-source Blender add-on to help prevent failed 3D prints",
+    "site": "Blender Artists Community",
+    "description": "The largest forum for Blender 3D artists",
+    "image": "https://blenderartists.org/uploads/default/original/4X/b/2/7/b277e0d1fae7ba105b6d03e603c55efe2f52b59d.png",
+    "icon": "https://blenderartists.org/uploads/default/optimized/4X/4/1/1/4118e510bdd20a6de9184915747bbb92df70e5e1_2_180x180.png"
+   }
+  },
+  {
+   "label": "国産電子部品3Dライブラリ",
+   "points": [
+    "公開2日で435種に拡充",
+    "秋月電子の取扱品が中心",
+    "STEP・STL・3MFに対応"
+   ],
+   "url": "https://github.com/sin1n24/electronic-parts-3d/blob/main/README.md",
+   "lines": [
+    {
+     "say": "次は電子工作のCADから。国産の電子部品三Dライブラリが、公開二日で四百三十五種まで増えました。",
+     "show": "次は電子工作のCADから。国産の電子部品3Dライブラリが、公開2日で435種まで増えました。"
+    },
+    {
+     "say": "コネクターやスイッチのモデルを一から作らなくていいので、筐体づくりがぐっと楽になりますね。",
+     "show": "コネクターやスイッチのモデルを一から作らなくていいので、筐体づくりがぐっと楽になりますね。"
+    }
+   ],
+   "details": [
+    "12月27日の公開時の216種から、29日付のv1.15.0で計435種になりました。",
+    "sin1’s studioが、秋月電子通商の取扱品を中心とする電子部品モデルを公開しました。",
+    "ライセンスはデータの由来ごとに異なります。独自作成モデルは実物未計測のため、製造前の寸法確認が必要です。"
+   ],
+   "link": {
+    "url": "https://github.com/sin1n24/electronic-parts-3d/blob/main/README.md",
+    "title": "electronic-parts-3d/README.md at main · sin1n24/electronic-parts-3d",
+    "site": "GitHub",
+    "description": "電子部品 合計435種の3Dデータ (STEP / STL、うちM5Stack公式データ64種)。Free 3D models of electronic parts, drawn from datasheets. Unofficial. CC BY 4.0 (vendor folders have their own licenses) - sin1n24/electronic-parts-3d",
+    "image": "https://opengraph.githubassets.com/050272f96cfb8f1221685c275683fe127c66e1b9b658bb019889a71850dfba54/sin1n24/electronic-parts-3d",
+    "icon": null
+   }
+  },
+  {
+   "label": "1ドルのXIAO CH32X035",
+   "points": [
+    "1ドルのRISC-Vボード",
+    "最大48MHz、GPIO 18本",
+    "無線機能は非搭載"
+   ],
+   "url": "https://www.seeedstudio.com/blog/2026/12/23/meet-the-seed-studio-xiao-ch32x035-a-risc-v-development-board-for-just-1/",
+   "lines": [
+    {
+     "say": "最後はマイコンボードです。シードスタジオから、一ドルのリスクファイブボード、シャオ シーエイチ三二エックス零三五が登場しました。",
+     "show": "最後はマイコンボードです。Seeed Studioから、1ドルのRISC-Vボード、XIAO CH32X035が登場しました。"
+    },
+    {
+     "say": "気軽に試作に使える安さが魅力ですよ。",
+     "show": "気軽に試作に使える安さが魅力ですよ。"
+    }
+   ],
+   "details": [
+    "WCHのCH32X035を搭載する小型開発ボードが、Seeed Studioから1ドルで発表されました。",
+    "SRAM 20KB、Flash 62KB、USB Full Speedを備え、Arduino IDEとPlatformIOに対応します。",
+    "標準ブートローダー構成ではアプリ用Flashは46KBで、送料や在庫状況にも注意が必要です。"
+   ],
+   "link": {
+    "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
+    "title": "XIAO CH32X035 - A tiny, one-dollar USB-C RISC-V development board - CNX Software",
+    "site": "CNX Software - Embedded Systems News",
+    "description": "Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V",
+    "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/XIAO-CH32X035.jpg",
+    "icon": "https://www.cnx-software.com/wp-content/uploads/2021/04/cropped-CNX-Software-Square-Logo-Light-Grey-1-192x192.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.seeedstudio.com/blog/2026/12/23/meet-the-seed-studio-xiao-ch32x035-a-risc-v-development-board-for-just-1/",
+    "error": "HTTPError",
+    "status": 403
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、電子部品の三Dライブラリとオルカスライサーの修正。筐体設計から造形まで、すぐ役立ちそうな情報でした。",
+   "show": "今日の注目は、電子部品の3DライブラリとOrcaSlicerの修正。筐体設計から造形まで、すぐ役立ちそうな情報でした。"
+  },
+  {
+   "say": "ものラジオでした、また明日お会いしましょう。",
+   "show": "ものラジオでした、また明日お会いしましょう。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-30",
+ "lang": "ja",
+ "seconds": 98.78,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.029,
+   "show": "おはようございます、ものラジオです。12月30日、水曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.279,
+   "end": 9.456,
+   "show": "今日のニュースは全部で5本、さっそくいきましょう。",
+   "part": 0
+  },
+  {
+   "start": 10.506,
+   "end": 18.257,
+   "show": "まずは動画生成AIの話題です。Sand.aiが、音声つきで動画を作れるMAGI-2のモデル重みを公開しました。",
+   "part": 1
+  },
+  {
+   "start": 18.507,
+   "end": 25.272,
+   "show": "映像と音声を同時に作れるのが面白いところですが、動かすにはGPUが8基も必要なんです。",
+   "part": 1
+  },
+  {
+   "start": 26.322,
+   "end": 34.712,
+   "show": "続いては3Dプリンターのスライサーから。OrcaSlicer 2.5.5で、薄い格子を造形するときの不具合が直りました。",
+   "part": 2
+  },
+  {
+   "start": 34.962,
+   "end": 39.997,
+   "show": "ほかの人気スライサーにも修正案が出ているので、広がるかどうか注目です。",
+   "part": 2
+  },
+  {
+   "start": 41.047,
+   "end": 50.041,
+   "show": "さらに、Blenderの拡張機能の話です。PrintBenchは、造形する前にモデルの問題を色分けで教えてくれる無料の拡張です。",
+   "part": 3
+  },
+  {
+   "start": 50.291,
+   "end": 55.291,
+   "show": "薄い壁やオーバーハングを見つけてくれるので、失敗を減らす助けになりそうです。",
+   "part": 3
+  },
+  {
+   "start": 56.341,
+   "end": 64.151,
+   "show": "次は電子工作のCADから。国産の電子部品3Dライブラリが、公開2日で435種まで増えました。",
+   "part": 4
+  },
+  {
+   "start": 64.401,
+   "end": 70.423,
+   "show": "コネクターやスイッチのモデルを一から作らなくていいので、筐体づくりがぐっと楽になりますね。",
+   "part": 4
+  },
+  {
+   "start": 71.473,
+   "end": 80.548,
+   "show": "最後はマイコンボードです。Seeed Studioから、1ドルのRISC-Vボード、XIAO CH32X035が登場しました。",
+   "part": 5
+  },
+  {
+   "start": 80.798,
+   "end": 83.58,
+   "show": "気軽に試作に使える安さが魅力ですよ。",
+   "part": 5
+  },
+  {
+   "start": 84.63,
+   "end": 93.659,
+   "show": "今日の注目は、電子部品の3DライブラリとOrcaSlicerの修正。筐体設計から造形まで、すぐ役立ちそうな情報でした。",
+   "part": 6
+  },
+  {
+   "start": 93.909,
+   "end": 96.726,
+   "show": "ものラジオでした、また明日お会いしましょう。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.506
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.506,
+   "end": 26.322
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.322,
+   "end": 41.047
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 41.047,
+   "end": 56.341
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 56.341,
+   "end": 71.473
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 71.473,
+   "end": 84.63
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 84.63,
+   "end": 98.776
+  }
+ ],
+ "made_at": "2026-12-30T06:12:04"
+}
