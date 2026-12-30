@@ -1,0 +1,329 @@
+{
+ "title": "画像も3Dも音声も、年の瀬の新作ラッシュ",
+ "opening": [
+  {
+   "say": "ものラジオです。十二月三十一日木曜日、おはようございます。",
+   "show": "ものラジオです。12月31日木曜日、おはようございます。"
+  },
+  {
+   "say": "今日は大みそかの朝に、エーアイと電子工作のニュースを五本お届けします。",
+   "show": "今日は大みそかの朝に、AIと電子工作のニュースを5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Qwen-Image-3.5 公開",
+   "points": [
+    "100回以上の連続編集に対応",
+    "最大10枚の参照画像とRGBA出力",
+    "API料金は1K画像0.012ドル"
+   ],
+   "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "lines": [
+    {
+     "say": "まずは画像生成から。アリババのクウェンチームが、生成と編集をひとつにしたクウェンイメージサンテンゴを公開しました。",
+     "show": "まずは画像生成から。AlibabaのQwenチームが、生成と編集をひとつにしたQwen-Image-3.5を公開しました。"
+    },
+    {
+     "say": "百回以上編集しても細部を保てて、透明な背景の画像も出せます。",
+     "show": "100回以上編集しても細部を保てて、透明な背景の画像も出せます。"
+    }
+   ],
+   "details": [
+    "開発元によると、100回以上の編集でも変更対象外の細部を維持できます。",
+    "最大10枚の参照画像と、RGBAの透過出力に対応します。",
+    "出力料金は2K画像が0.024ドル、入力画像は1枚0.008ドルです。"
+   ],
+   "link": {
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "title": "Qwen-Image-3.5正式发布：生编一体，百轮如初",
+    "site": "qwen.ai",
+    "description": "今天，阿里巴巴ATH正式发布Qwen-Image-3.5，新一代图像生成与编辑一体模型。一盘象棋，从上海的弄堂一路下到千军万马的战场。写在纸上的地址逐字变长，孩子的衣着不断变化，一枚棋子又把我们带进另一个世界。先来看这支短片。Qwen-Image-3.5支持文生图、图生图和多轮连续编辑。相比上一代，模型生成图像更快，对指令的理解更准确，也更善于保留画面中不需要改动的部分。从电商和品牌广告到影视分镜",
+    "image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Kandinsky 3D 公開",
+   "points": [
+    "コードとモデル重みを公開",
+    "PBR材質付きGLBを出力",
+    "形状生成はH100で中央値105.6秒"
+   ],
+   "url": "https://habr.com/ru/companies/sberbank/articles/1126662/",
+   "lines": [
+    {
+     "say": "続いてスリーディーの話題。ロシアのスベルが、画像からスリーディーモデルを作るカンディンスキースリーディーの新版を公開しました。",
+     "show": "続いて3Dの話題。ロシアのSberが、画像から3Dモデルを作るKandinsky 3Dの新版を公開しました。"
+    },
+    {
+     "say": "色や金属感まで持ったデータが作れて、重みも公開されています。",
+     "show": "色や金属感まで持ったデータが作れて、重みも公開されています。"
+    }
+   ],
+   "details": [
+    null,
+    "ベースカラー・金属度・粗さを含むPBRテクスチャ付きのGLBを出力できます。",
+    "16GB VRAMでもオフロードによる動作を想定していますが、すべての入力で動く保証はありません。"
+   ],
+   "link": {
+    "url": "https://habr.com/ru/companies/sberbank/articles/1126662/",
+    "title": "Kandinsky 3D — новая версия генеративной модели для создания 3D-объектов теперь в Open Source",
+    "site": "Хабр",
+    "description": "Привет, Хабр! В прошлой статье мы рассказывали о первой версии Kandinsky 3D и о том, как научили нейросеть создавать трёхмерные объекты по текстовому описанию или изображению. С тех пор в мире...",
+    "image": "https://habrastorage.org/extt/e8/77/ad/e877ad0d80c04c90c474500abc57ff74.jpg",
+    "icon": "https://assets.habr.com/habr-web/release_2.380.2/client/img/favicons/apple-touch-icon-256.png"
+   }
+  },
+  {
+   "label": "MiniCPM-o 5.5 公開",
+   "points": [
+    "総35B・活性3BのMoE",
+    "映像・音声を受けつつ発話",
+    "Mac向けGGUF実行環境も公開"
+   ],
+   "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+   "lines": [
+    {
+     "say": "お次は音声エーアイ。オープンビーエムビーのミニシーピーエムオーごてんごは、映像と音声を受けながら話して道具も使えるモデルです。",
+     "show": "お次は音声AI。OpenBMBのMiniCPM-o 5.5は、映像と音声を受けながら話して道具も使えるモデルです。"
+    },
+    {
+     "say": "ライセンスはアパッチニテンゼロで、マック向けの環境も出ています。",
+     "show": "ライセンスはApache-2.0で、Mac向けの環境も出ています。"
+    }
+   ],
+   "details": [
+    "Apache-2.0で公開されました。",
+    "発話・推論・外部ツールの実行を並行できます。",
+    "Mac用デスクトップアプリでは32GBのユニファイドメモリが推奨されています。"
+   ],
+   "link": {
+    "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+    "title": "MiniCPM-o 5.5 Overview | OpenBMB Docs",
+    "site": "OpenBMB 文档中心",
+    "description": "MiniCPM-o 5.5 is the latest generation in the MiniCPM-o series and the world's first native full-duplex omni-modal agent model, built on a 35B-A3B MoE architecture. It moves from full-duplex conversat",
+    "image": "https://openbmb.cn/docs/en/img/openbmb-social-card.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "ミューオンで鳴る THE BELL",
+   "points": [
+    "シンチレーターとSiPMで検出",
+    "ESP32-S3が鐘とLEDを制御",
+    "部品代は約150ドル"
+   ],
+   "url": "https://fabscene.com/new/make/the-bell-muon-detector-christmas-ornament-sean-hodgins/",
+   "lines": [
+    {
+     "say": "ここからは電子工作。宇宙から届くミューオンを検出すると、真ちゅうの鐘が鳴るオーナメント、ザベルです。",
+     "show": "ここからは電子工作。宇宙から届くミューオンを検出すると、真ちゅうの鐘が鳴るオーナメント、THE BELLです。"
+    },
+    {
+     "say": "作者はショーンホジンズさんで、机の上で毎分一回から二回ほど鳴るそうです。",
+     "show": "作者はSean Hodginsさんで、机の上で毎分1回から2回ほど鳴るそうです。"
+    }
+   ],
+   "details": [
+    "2本のプラスチックシンチレーターとSiPMを使った検出器です。",
+    "同時検出したイベントでLEDとサーボを動かし、真ちゅうの鐘を鳴らします。",
+    "回路・ファームウェア・筐体データも公開されています。観測記録はWi-Fi経由で確認できます。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/make/the-bell-muon-detector-christmas-ornament-sean-hodgins/",
+    "title": "宇宙線のミューオン検出器付きオーナメントを自作 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "ミューオン検出器付きのクリスマスオーナメント「THE BELL」の設計データが、GitHubで公開された。ミューオンの通過ごとに真ちゅうのベルが鳴る。作者のSean Hodgins氏によると、部品代は約150ドル（約2万4000円）だ。ライセンスはGPL-3.0だ。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-285.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "NII 科学特化8Bモデル",
+   "points": [
+    "日本語対応の8Bモデル",
+    "11課題の平均評価は64.9",
+    "sci-llm-jp-4-8b-thinking"
+   ],
+   "url": "https://llmc.nii.ac.jp/topics/20261228/",
+   "lines": [
+    {
+     "say": "最後は日本から。国立情報学研究所が、科学や研究に強い日本語対応のモデルを公開しました。",
+     "show": "最後は日本から。国立情報学研究所が、科学や研究に強い日本語対応のモデルを公開しました。"
+    },
+    {
+     "say": "従来モデルより平均スコアが上がっていて、気軽に試しやすいサイズです。",
+     "show": "従来モデルより平均スコアが上がっていて、気軽に試しやすいサイズです。"
+    }
+   ],
+   "details": [
+    "科学的推論、数理問題、科学計算コード、外部ツール利用を強化しています。",
+    "従来のLLM-jp-4.1-8Bの53.2を上回りましたが、Qwen3.5-9Bの73.6には届いていません。",
+    null
+   ],
+   "link": {
+    "url": "https://labmemo.com/nii-sci-llm-jp-4-8b-thinking/",
+    "title": "NII、学術特化LLM「sci-llm-jp-4-8b-thinking」公開、GPQAでQwen3-8B超え",
+    "site": "ラボメモ",
+    "description": "NIIのLLM-jpが学術特化モデル「sci-llm-jp-4-8b-thinking」をApache 2.0で公開。8Bで日英対応し、SciBench v1.1の平均65.8はQwen3-8B超え。GPQA Diamondも日英で上回る。推奨設定と注意点を解説します。",
+    "image": "https://labmemo.com/wp-content/uploads/2026/12/nii-sci-llm-jp-4-8b-thinking-eyecatch.png",
+    "icon": "https://labmemo.com/wp-content/uploads/2026/09/cropped-099bd2467e9a9c2c92336191b19d9d17-192x192.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://llmc.nii.ac.jp/topics/20261228/",
+    "title": "学術分野に特化した大規模言語モデル「sci-llm-jp-4-8b-thinking」を公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター",
+    "site": "llmc.nii.ac.jp",
+    "description": "国立情報学研究所 大規模言語モデル研究開発センターのWebサイトです。",
+    "image": null,
+    "icon": "https://llmc.nii.ac.jp/wp-content/uploads/2024/08/fabicon-300x300.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "画像も三Dも音声も、そして鐘まで、盛りだくさんの年の瀬でした。",
+   "show": "画像も3Dも音声も、そして鐘まで、盛りだくさんの年の瀬でした。"
+  },
+  {
+   "say": "それではよいお年を。ものラジオでした。",
+   "show": "それではよいお年を。ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-31",
+ "lang": "ja",
+ "seconds": 90.25,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.426,
+   "show": "ものラジオです。12月31日木曜日、おはようございます。",
+   "part": 0
+  },
+  {
+   "start": 5.676,
+   "end": 10.583,
+   "show": "今日は大みそかの朝に、AIと電子工作のニュースを5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.633,
+   "end": 19.489,
+   "show": "まずは画像生成から。AlibabaのQwenチームが、生成と編集をひとつにしたQwen-Image-3.5を公開しました。",
+   "part": 1
+  },
+  {
+   "start": 19.739,
+   "end": 24.681,
+   "show": "100回以上編集しても細部を保てて、透明な背景の画像も出せます。",
+   "part": 1
+  },
+  {
+   "start": 25.731,
+   "end": 33.517,
+   "show": "続いて3Dの話題。ロシアのSberが、画像から3Dモデルを作るKandinsky 3Dの新版を公開しました。",
+   "part": 2
+  },
+  {
+   "start": 33.767,
+   "end": 38.384,
+   "show": "色や金属感まで持ったデータが作れて、重みも公開されています。",
+   "part": 2
+  },
+  {
+   "start": 39.434,
+   "end": 47.731,
+   "show": "お次は音声AI。OpenBMBのMiniCPM-o 5.5は、映像と音声を受けながら話して道具も使えるモデルです。",
+   "part": 3
+  },
+  {
+   "start": 47.981,
+   "end": 51.959,
+   "show": "ライセンスはApache-2.0で、Mac向けの環境も出ています。",
+   "part": 3
+  },
+  {
+   "start": 53.009,
+   "end": 60.366,
+   "show": "ここからは電子工作。宇宙から届くミューオンを検出すると、真ちゅうの鐘が鳴るオーナメント、THE BELLです。",
+   "part": 4
+  },
+  {
+   "start": 60.616,
+   "end": 65.941,
+   "show": "作者はSean Hodginsさんで、机の上で毎分1回から2回ほど鳴るそうです。",
+   "part": 4
+  },
+  {
+   "start": 66.991,
+   "end": 74.638,
+   "show": "最後は日本から。国立情報学研究所が、科学や研究に強い日本語対応のモデルを公開しました。",
+   "part": 5
+  },
+  {
+   "start": 74.888,
+   "end": 79.574,
+   "show": "従来モデルより平均スコアが上がっていて、気軽に試しやすいサイズです。",
+   "part": 5
+  },
+  {
+   "start": 80.624,
+   "end": 85.392,
+   "show": "画像も3Dも音声も、そして鐘まで、盛りだくさんの年の瀬でした。",
+   "part": 6
+  },
+  {
+   "start": 85.642,
+   "end": 88.204,
+   "show": "それではよいお年を。ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.633
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.633,
+   "end": 25.731
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.731,
+   "end": 39.434
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 39.434,
+   "end": 53.009
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 53.009,
+   "end": 66.991
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 66.991,
+   "end": 80.624
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 80.624,
+   "end": 90.254
+  }
+ ],
+ "made_at": "2026-12-31T08:33:19"
+}
