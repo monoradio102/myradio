@@ -1,0 +1,330 @@
+{
+ "title": "NVIDIAが動画をBlenderシーンに変換",
+ "opening": [
+  {
+   "say": "ものラジオです。1月1日金曜日、あけましておめでとうございます。",
+   "show": "ものラジオです。1月1日金曜日、あけましておめでとうございます。"
+  },
+  {
+   "say": "今日は5本のニュースをお届けします。",
+   "show": "今日は5本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "SceneAnything",
+   "points": [
+    "動画から編集可能な3Dシーン",
+    "複数AIがBlenderコード生成",
+    "物体の移動・削除や光源変更"
+   ],
+   "url": "https://research.nvidia.com/labs/rtr/project/sceneanything/",
+   "lines": [
+    {
+     "say": "まずはエヌビディアの研究から。1本の動画を、あとから編集できるブレンダーのシーンに変えてしまいます。",
+     "show": "まずはNVIDIAの研究から。1本の動画を、あとから編集できるBlenderのシーンに変えてしまいます。"
+    },
+    {
+     "say": "物体ごとにメッシュや材質、照明まで分かれていて、動かしたり消したりできるのが面白いですね。",
+     "show": "物体ごとにメッシュや材質、照明まで分かれていて、動かしたり消したりできるのが面白いですね。"
+    }
+   ],
+   "details": [
+    "物体ごとに分離されたメッシュ、材質、照明を持つBlenderシーンを構築します。",
+    "複数のAIエージェントがBlenderコードを生成・検証します。",
+    "物体の移動・削除、光源の変更、別視点からの描画ができます。"
+   ],
+   "link": {
+    "url": "https://research.nvidia.com/labs/rtr/project/sceneanything/",
+    "title": "SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video | NVIDIA Real-Time Graphics Research",
+    "site": "NVIDIA Real-Time Graphics Research",
+    "description": "SceneAnything reconstructs editable Blender scenes from a single recorded or generated video.",
+    "image": "http://research.nvidia.com/labs/rtr/images/logo_hu2fe6632db44d28c9b9d53edd3914c1d6_112452_300x300_fit_lanczos_3.png",
+    "icon": "https://research.nvidia.com/labs/rtr/images/icon_hu2fe6632db44d28c9b9d53edd3914c1d6_112452_192x192_fill_lanczos_center_3.png"
+   }
+  },
+  {
+   "label": "LLaDA3.0 Air",
+   "points": [
+    "重みをMITライセンスで公開",
+    "拡散と自己回帰を併用",
+    "一般タスクで3.27倍高速"
+   ],
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "lines": [
+    {
+     "say": "続いては、アントグループのチームが公開した新しい言語モデル、ラダ3.0エアのプレビュー版です。",
+     "show": "続いては、Ant Groupのチームが公開した新しい言語モデル、LLaDA3.0 Airのプレビュー版です。"
+    },
+    {
+     "say": "拡散方式と自己回帰を組み合わせて、一般タスクで3倍以上も速くなったそうです。",
+     "show": "拡散方式と自己回帰を組み合わせて、一般タスクで3倍以上も速くなったそうです。"
+    }
+   ],
+   "details": [
+    "Ant GroupのinclusionAIが総124B・活性5.5Bの視覚言語モデルを公開しました。",
+    "複数トークンを拡散方式でまとめて生成し、自己回帰処理で検証するため、下書き用の別モデルが不要です。",
+    "開発元の評価では、視覚言語タスクでも2.58倍の高速化を記録しました。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "title": "inclusionAI/LLaDA3.0-Air-Preview · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Image-Text-to-Text model with 125B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/LLaDA3.0-Air-Preview.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Mundus Dev",
+   "points": [
+    "文章・写真から3D空間生成",
+    "fast版は約1分(RTX 4090)",
+    "静的空間で商用に条件あり"
+   ],
+   "url": "https://huggingface.co/speridlabs/mundus-dev",
+   "lines": [
+    {
+     "say": "次は3D生成です。ムンダス・デブは、文章や写真から、探索できる3D空間を作るモデルです。",
+     "show": "次は3D生成です。Mundus Devは、文章や写真から、探索できる3D空間を作るモデルです。"
+    },
+    {
+     "say": "24ギガバイトのジーピーユー1枚で動いて、速い版なら1分ほどで作れるのが魅力です。",
+     "show": "24GBのGPU1枚で動いて、速い版なら1分ほどで作れるのが魅力です。"
+    }
+   ],
+   "details": [
+    "文章、最大4枚の写真、360度パノラマからGaussian Splatting形式の空間を生成します。",
+    "dev版は見えていない部分まで補完し、11〜15分かかります。SOG・PLY形式で出力できます。",
+    "生成空間は静的で、衝突判定もありません。独自ライセンスで、サービス提供には別途契約が必要です。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/speridlabs/mundus-dev",
+    "title": "speridlabs/mundus-dev · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Image-to-3D model. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/speridlabs/mundus-dev.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Granularity 0.3.5",
+   "points": [
+    "AMD Radeon RX 5000以降対応",
+    "砂・布・柔らかい物体を操作",
+    "Alembic出力に対応"
+   ],
+   "url": "https://github.com/msa206/Granularity/releases/tag/v0.3.5",
+   "lines": [
+    {
+     "say": "お次はブレンダーつながりで、グラニュラリティ0.3.5です。",
+     "show": "お次はBlenderつながりで、Granularity 0.3.5です。"
+    },
+    {
+     "say": "無料の粒子シミュレーターが、エーエムディーのラデオンにも対応しました。",
+     "show": "無料の粒子シミュレーターが、AMDのRadeonにも対応しました。"
+    },
+    {
+     "say": "砂や布の動きを手軽に試せますね。",
+     "show": "砂や布の動きを手軽に試せますね。"
+    }
+   ],
+   "details": [
+    "Windows単体版とBlenderアドオンの両方で対応しました。",
+    "操作しながらシミュレーションでき、OBJ・STLを衝突物として読み込めます。",
+    "Blenderでのベイクにも対応しますが、現在はアルファ版で一部の素材は実験的です。"
+   ],
+   "link": {
+    "url": "https://github.com/msa206/Granularity/releases/tag/v0.3.5",
+    "title": "Release Granularity 0.3.5 · msa206/Granularity",
+    "site": "GitHub",
+    "description": "Granularity 0.3.5 introduces full support for AMD graphics cards. It adds this support for the standalone Windows app as well as the Blender add-on.\n\n\n\n\nNVIDIA GPU\nAMD GPU\n\n\n\n\nWindows app\nGranulari...",
+    "image": "https://opengraph.githubassets.com/7e41e04feb1c4fcbd3b4fe49c2d922b90c4b0f69205e9d03a1b34b9402c66c72/msa206/Granularity/releases/tag/v0.3.5",
+    "icon": null
+   }
+  },
+  {
+   "label": "Smart Trashbox",
+   "points": [
+    "投げたゴミの落下点を予測",
+    "ESP32でオムニホイール制御",
+    "19投中14投成功（74%）"
+   ],
+   "url": "https://fabscene.com/new/news/smart-trashbox-tribute-catching-trash-bin-raspberry-pi-realsense-esp32/",
+   "lines": [
+    {
+     "say": "最後は電子工作から。投げたゴミの落下地点を予測して、受け止めるゴミ箱ロボットです。",
+     "show": "最後は電子工作から。投げたゴミの落下地点を予測して、受け止めるゴミ箱ロボットです。"
+    },
+    {
+     "say": "19回投げて14回キャッチ。設計も3Dプリントデータも公開されています。",
+     "show": "19回投げて14回キャッチ。設計も3Dプリントデータも公開されています。"
+    }
+   ],
+   "details": [
+    "RealSense D435とRaspberry Pi 4で投げた物の軌道を計算します。",
+    "ESP-NOWで毎秒60回目標位置を更新し、外部カメラで車輪の滑りによる位置誤差も補正します。",
+    "待機位置から70cm以内の落下での作者の実験結果です。部品表・回路図・3Dプリントデータも公開されています。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/news/smart-trashbox-tribute-catching-trash-bin-raspberry-pi-realsense-esp32/",
+    "title": "落下地点を予測して、空中のゴミを3輪の自走式ゴミ箱でキャッチ 新潟のエンジニアが自作 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "車輪付きのゴミ箱が、空中の紙くずや空き缶の落下地点まで自分で走る。新潟在住のソフトウェアエンジニアY.Ohara氏の作品だ。深度カメラとRaspberry Pi 4で落下地点を予測する。待機位置から70cm以内の落下では19投中14投が入った。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/desk.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、シーンアニシングとムンダス・デブ。作り方の違う3Dの話が並びました。",
+   "show": "今日の注目は、SceneAnythingとMundus Dev。作り方の違う3Dの話が並びました。"
+  },
+  {
+   "say": "それでは、今年もものラジオをよろしくお願いします。",
+   "show": "それでは、今年もものラジオをよろしくお願いします。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2027-01-01",
+ "lang": "ja",
+ "seconds": 91.28,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.321,
+   "show": "ものラジオです。1月1日金曜日、あけましておめでとうございます。",
+   "part": 0
+  },
+  {
+   "start": 5.571,
+   "end": 7.75,
+   "show": "今日は5本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.8,
+   "end": 15.53,
+   "show": "まずはNVIDIAの研究から。1本の動画を、あとから編集できるBlenderのシーンに変えてしまいます。",
+   "part": 1
+  },
+  {
+   "start": 15.78,
+   "end": 22.545,
+   "show": "物体ごとにメッシュや材質、照明まで分かれていて、動かしたり消したりできるのが面白いですね。",
+   "part": 1
+  },
+  {
+   "start": 23.595,
+   "end": 30.336,
+   "show": "続いては、Ant Groupのチームが公開した新しい言語モデル、LLaDA3.0 Airのプレビュー版です。",
+   "part": 2
+  },
+  {
+   "start": 30.586,
+   "end": 36.364,
+   "show": "拡散方式と自己回帰を組み合わせて、一般タスクで3倍以上も速くなったそうです。",
+   "part": 2
+  },
+  {
+   "start": 37.414,
+   "end": 45.235,
+   "show": "次は3D生成です。Mundus Devは、文章や写真から、探索できる3D空間を作るモデルです。",
+   "part": 3
+  },
+  {
+   "start": 45.485,
+   "end": 51.797,
+   "show": "24GBのGPU1枚で動いて、速い版なら1分ほどで作れるのが魅力です。",
+   "part": 3
+  },
+  {
+   "start": 52.847,
+   "end": 56.941,
+   "show": "お次はBlenderつながりで、Granularity 0.3.5です。",
+   "part": 4
+  },
+  {
+   "start": 57.191,
+   "end": 61.692,
+   "show": "無料の粒子シミュレーターが、AMDのRadeonにも対応しました。",
+   "part": 4
+  },
+  {
+   "start": 61.942,
+   "end": 64.655,
+   "show": "砂や布の動きを手軽に試せますね。",
+   "part": 4
+  },
+  {
+   "start": 65.705,
+   "end": 71.715,
+   "show": "最後は電子工作から。投げたゴミの落下地点を予測して、受け止めるゴミ箱ロボットです。",
+   "part": 5
+  },
+  {
+   "start": 71.965,
+   "end": 77.731,
+   "show": "19回投げて14回キャッチ。設計も3Dプリントデータも公開されています。",
+   "part": 5
+  },
+  {
+   "start": 78.781,
+   "end": 85.627,
+   "show": "今日の注目は、SceneAnythingとMundus Dev。作り方の違う3Dの話が並びました。",
+   "part": 6
+  },
+  {
+   "start": 85.877,
+   "end": 89.228,
+   "show": "それでは、今年もものラジオをよろしくお願いします。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.8
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.8,
+   "end": 23.595
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.595,
+   "end": 37.414
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.414,
+   "end": 52.847
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 52.847,
+   "end": 65.705
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 65.705,
+   "end": 78.781
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.781,
+   "end": 91.278
+  }
+ ],
+ "made_at": "2027-01-01T06:11:54"
+}
