@@ -1,0 +1,330 @@
+{
+ "title": "NVIDIA turns video into Blender scenes",
+ "opening": [
+  {
+   "say": "Good morning, this is Mono Radio. It's Friday, January 1, and happy New Year!",
+   "show": "Good morning, this is Mono Radio. It's Friday, January 1, and happy New Year!"
+  },
+  {
+   "say": "We've got five stories lined up for you today.",
+   "show": "We've got five stories lined up for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were SceneAnything and Mundus Dev, two very different takes on 3D.",
+   "show": "Today's highlights were SceneAnything and Mundus Dev, two very different takes on 3D."
+  },
+  {
+   "say": "That's all for today. Thanks for listening to Mono Radio, and here's to a great year ahead!",
+   "show": "That's all for today. Thanks for listening to Mono Radio, and here's to a great year ahead!"
+  }
+ ],
+ "news": [
+  {
+   "label": "SceneAnything",
+   "points": [
+    "Editable 3D scenes from video",
+    "Multiple AI agents write Blender code",
+    "Move or delete objects, change lights"
+   ],
+   "details": [
+    "It builds a Blender scene with separate meshes, materials and lighting for each object.",
+    "Multiple AI agents generate and verify the Blender code.",
+    "You can move or delete objects, change the lights, and render from a different viewpoint."
+   ],
+   "lines": [
+    {
+     "say": "Let's start with new research from NVIDIA. It turns a single video into a Blender scene you can edit afterward.",
+     "show": "First up, new NVIDIA research turns a single video into an editable Blender scene."
+    },
+    {
+     "say": "Each object gets its own mesh, materials and lighting, so you can move things around or remove them. Pretty cool.",
+     "show": "Each object gets its own mesh, materials and lighting, so you can move or remove it. Pretty cool."
+    }
+   ],
+   "url": "https://research.nvidia.com/labs/rtr/project/sceneanything/",
+   "link": {
+    "url": "https://research.nvidia.com/labs/rtr/project/sceneanything/",
+    "title": "SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video | NVIDIA Real-Time Graphics Research",
+    "site": "NVIDIA Real-Time Graphics Research",
+    "description": "SceneAnything reconstructs editable Blender scenes from a single recorded or generated video.",
+    "image": "http://research.nvidia.com/labs/rtr/images/logo_hu2fe6632db44d28c9b9d53edd3914c1d6_112452_300x300_fit_lanczos_3.png",
+    "icon": "https://research.nvidia.com/labs/rtr/images/icon_hu2fe6632db44d28c9b9d53edd3914c1d6_112452_192x192_fill_lanczos_center_3.png"
+   }
+  },
+  {
+   "label": "LLaDA 3.0 Air",
+   "points": [
+    "Weights released under MIT license",
+    "Combines diffusion and autoregression",
+    "3.27x faster on general tasks"
+   ],
+   "details": [
+    "Ant Group's inclusionAI released a vision language model with 124 billion total and 5.5 billion active parameters.",
+    "It generates several tokens at once with diffusion and checks them autoregressively, so no separate draft model is needed.",
+    "In the developers' evaluation, vision language tasks also ran 2.58 times faster."
+   ],
+   "lines": [
+    {
+     "say": "Next, a preview of LLaDA three point zero Air, a new language model from a team at Ant Group.",
+     "show": "Next, a preview of LLaDA 3.0 Air, a new language model from a team at Ant Group."
+    },
+    {
+     "say": "It blends diffusion with autoregression, and reportedly runs more than three times faster on general tasks.",
+     "show": "It blends diffusion with autoregression and reportedly runs over three times faster on general tasks."
+    }
+   ],
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "link": {
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "title": "inclusionAI/LLaDA3.0-Air-Preview · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Image-Text-to-Text model with 125B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/LLaDA3.0-Air-Preview.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Mundus Dev",
+   "points": [
+    "3D spaces from text or photos",
+    "Fast version takes about 1 min on RTX 4090",
+    "Static spaces, commercial use has terms"
+   ],
+   "details": [
+    "It generates Gaussian Splatting spaces from text, up to four photos, or a 360 degree panorama.",
+    "The dev version fills in unseen areas and takes 11 to 15 minutes. It can export SOG and PLY formats.",
+    "Generated spaces are static and have no collision detection. It uses a custom license, and offering it as a service requires a separate agreement."
+   ],
+   "lines": [
+    {
+     "say": "On to 3D generation. Mundus Dev is a model that creates explorable 3D spaces from text or photos.",
+     "show": "On to 3D generation. Mundus Dev creates explorable 3D spaces from text or photos."
+    },
+    {
+     "say": "It runs on a single 24 gigabyte GPU, and the fast version can finish in about a minute. That's a big plus.",
+     "show": "It runs on a single 24GB GPU, and the fast version can finish in about a minute."
+    }
+   ],
+   "url": "https://huggingface.co/speridlabs/mundus-dev",
+   "link": {
+    "url": "https://huggingface.co/speridlabs/mundus-dev",
+    "title": "speridlabs/mundus-dev · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Image-to-3D model. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/speridlabs/mundus-dev.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Granularity 0.3.5",
+   "points": [
+    "Supports AMD Radeon RX 5000 and newer",
+    "Sand, cloth and soft bodies",
+    "Alembic export supported"
+   ],
+   "details": [
+    "Support has arrived in both the standalone Windows version and the Blender add-on.",
+    "You can interact while simulating, and import OBJ and STL files as colliders.",
+    "Baking in Blender is supported too, but it's still an alpha release and some materials are experimental."
+   ],
+   "lines": [
+    {
+     "say": "Staying with Blender, here's Granularity version zero point three point five.",
+     "show": "Staying with Blender, here's Granularity version 0.3.5."
+    },
+    {
+     "say": "This free particle simulator now supports AMD Radeon graphics cards too.",
+     "show": "This free particle simulator now supports AMD Radeon graphics cards too."
+    },
+    {
+     "say": "It's an easy way to play with sand and cloth motion.",
+     "show": "It's an easy way to play with sand and cloth motion."
+    }
+   ],
+   "url": "https://github.com/msa206/Granularity/releases/tag/v0.3.5",
+   "link": {
+    "url": "https://github.com/msa206/Granularity/releases/tag/v0.3.5",
+    "title": "Release Granularity 0.3.5 · msa206/Granularity",
+    "site": "GitHub",
+    "description": "Granularity 0.3.5 introduces full support for AMD graphics cards. It adds this support for the standalone Windows app as well as the Blender add-on.\n\n\n\n\nNVIDIA GPU\nAMD GPU\n\n\n\n\nWindows app\nGranulari...",
+    "image": "https://opengraph.githubassets.com/7e41e04feb1c4fcbd3b4fe49c2d922b90c4b0f69205e9d03a1b34b9402c66c72/msa206/Granularity/releases/tag/v0.3.5",
+    "icon": null
+   }
+  },
+  {
+   "label": "Smart Trashbox",
+   "points": [
+    "Predicts where thrown trash lands",
+    "ESP32 drives omni wheels",
+    "Caught 14 of 19 throws (74 percent)"
+   ],
+   "details": [
+    "A RealSense D435 and a Raspberry Pi 4 calculate the trajectory of a thrown object.",
+    "It updates the target position 60 times per second over ESP-NOW, and an external camera corrects position errors caused by wheel slip.",
+    "The result comes from tests with landings within 70 centimeters of the waiting position. The parts list, circuit diagram and 3D print files are also available."
+   ],
+   "lines": [
+    {
+     "say": "And finally, a fun electronics project: a trash can robot that predicts where your throw will land and moves to catch it.",
+     "show": "Finally, a fun project: a trash can robot that predicts where your throw lands and catches it."
+    },
+    {
+     "say": "It caught 14 out of 19 throws, and the design and 3D print files are all available.",
+     "show": "It caught 14 of 19 throws, and the design and 3D print files are all available."
+    }
+   ],
+   "url": "https://fabscene.com/new/news/smart-trashbox-tribute-catching-trash-bin-raspberry-pi-realsense-esp32/",
+   "link": {
+    "url": "https://fabscene.com/new/news/smart-trashbox-tribute-catching-trash-bin-raspberry-pi-realsense-esp32/",
+    "title": "落下地点を予測して、空中のゴミを3輪の自走式ゴミ箱でキャッチ 新潟のエンジニアが自作 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "車輪付きのゴミ箱が、空中の紙くずや空き缶の落下地点まで自分で走る。新潟在住のソフトウェアエンジニアY.Ohara氏の作品だ。深度カメラとRaspberry Pi 4で落下地点を予測する。待機位置から70cm以内の落下では19投中14投が入った。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/desk.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2027-01-01",
+ "lang": "en",
+ "seconds": 95.9,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.677,
+   "show": "Good morning, this is Mono Radio. It's Friday, January 1, and happy New Year!",
+   "part": 0
+  },
+  {
+   "start": 5.927,
+   "end": 8.551,
+   "show": "We've got five stories lined up for you today.",
+   "part": 0
+  },
+  {
+   "start": 9.601,
+   "end": 16.065,
+   "show": "First up, new NVIDIA research turns a single video into an editable Blender scene.",
+   "part": 1
+  },
+  {
+   "start": 16.315,
+   "end": 23.377,
+   "show": "Each object gets its own mesh, materials and lighting, so you can move or remove it. Pretty cool.",
+   "part": 1
+  },
+  {
+   "start": 24.427,
+   "end": 30.869,
+   "show": "Next, a preview of LLaDA 3.0 Air, a new language model from a team at Ant Group.",
+   "part": 2
+  },
+  {
+   "start": 31.119,
+   "end": 37.519,
+   "show": "It blends diffusion with autoregression and reportedly runs over three times faster on general tasks.",
+   "part": 2
+  },
+  {
+   "start": 38.569,
+   "end": 46.143,
+   "show": "On to 3D generation. Mundus Dev creates explorable 3D spaces from text or photos.",
+   "part": 3
+  },
+  {
+   "start": 46.393,
+   "end": 53.731,
+   "show": "It runs on a single 24GB GPU, and the fast version can finish in about a minute.",
+   "part": 3
+  },
+  {
+   "start": 54.781,
+   "end": 59.347,
+   "show": "Staying with Blender, here's Granularity version 0.3.5.",
+   "part": 4
+  },
+  {
+   "start": 59.597,
+   "end": 64.567,
+   "show": "This free particle simulator now supports AMD Radeon graphics cards too.",
+   "part": 4
+  },
+  {
+   "start": 64.817,
+   "end": 67.74,
+   "show": "It's an easy way to play with sand and cloth motion.",
+   "part": 4
+  },
+  {
+   "start": 68.79,
+   "end": 76.214,
+   "show": "Finally, a fun project: a trash can robot that predicts where your throw lands and catches it.",
+   "part": 5
+  },
+  {
+   "start": 76.464,
+   "end": 82.139,
+   "show": "It caught 14 of 19 throws, and the design and 3D print files are all available.",
+   "part": 5
+  },
+  {
+   "start": 83.189,
+   "end": 88.394,
+   "show": "Today's highlights were SceneAnything and Mundus Dev, two very different takes on 3D.",
+   "part": 6
+  },
+  {
+   "start": 88.644,
+   "end": 93.849,
+   "show": "That's all for today. Thanks for listening to Mono Radio, and here's to a great year ahead!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.601
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.601,
+   "end": 24.427
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.427,
+   "end": 38.569
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 38.569,
+   "end": 54.781
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 54.781,
+   "end": 68.79
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 68.79,
+   "end": 83.189
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 83.189,
+   "end": 95.899
+  }
+ ],
+ "made_at": "2027-01-01T06:12:49"
+}
