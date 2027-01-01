@@ -1,0 +1,389 @@
+{
+ "title": "国産AI開発環境T3 Build公開、基板も筐体も一体設計",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。一月二日、土曜日のニュースです。",
+   "show": "おはようございます、ものラジオです。1月2日、土曜日のニュースです。"
+  },
+  {
+   "say": "今日は五本お届けします。",
+   "show": "今日は5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "国産T3 Build公開",
+   "points": [
+    "Codexなどでも動作",
+    "CADから基板配線まで統合",
+    "製造ファイルも出力"
+   ],
+   "url": "https://github.com/notef-neighbor/t3-build#why-t3-build",
+   "lines": [
+    {
+     "say": "まずは国産のエーアイ開発環境、ティースリービルドが公開されました。",
+     "show": "まずは国産のAI開発環境、T3 Buildが公開されました。"
+    },
+    {
+     "say": "筐体から基板、回路のシミュレーションまで一体で設計できます。",
+     "show": "筐体から基板、回路のシミュレーションまで一体で設計できます。"
+    },
+    {
+     "say": "試作の流れがひとつにつながりそうですね。",
+     "show": "試作の流れがひとつにつながりそうですね。"
+    }
+   ],
+   "details": [
+    "Codex・Claude Code・Gemini CLIでも動作するオープンソースのハードウェア開発環境です。",
+    "CadQuery、MuJoCo、有限要素解析、ngspice、Rust製の2層基板自動配線を統合しています。",
+    "STEP・STL・3MFやKiCadデータ、JLCPCB向け製造ファイルを出力できます。製造前の検証は引き続き必要です。"
+   ],
+   "link": {
+    "url": "https://github.com/notef-neighbor/t3-build#why-t3-build",
+    "title": "GitHub - notef-neighbor/t3-build: T3 Build — Open-Source 3D CAD, MuJoCo 4.2 Physics, 3D FEA, ngspice Circuit Co-Sim, Code-to-PCB (JLCPCB + KiCad) & Sculta Bluep",
+    "site": "GitHub",
+    "description": "T3 Build — Open-Source 3D CAD, MuJoCo 4.2 Physics, 3D FEA, ngspice Circuit Co-Sim, Code-to-PCB (JLCPCB + KiCad) & Sculta Blueprints for T3 Code - notef-neighbor/t3-build",
+    "image": "https://opengraph.githubassets.com/0d9f9639786f0a9148d928b2693ade7294af6f80559a7d323e073b1cc0b99805/notef-neighbor/t3-build",
+    "icon": null
+   }
+  },
+  {
+   "label": "Qwen-Audio-4発表",
+   "points": [
+    "全二重で割り込みに対応",
+    "TTSは138言語に対応",
+    "ASRは153言語に対応"
+   ],
+   "url": "https://docs.qwencloud.com/models/qwen-audio-4-live",
+   "lines": [
+    {
+     "say": "続いて、アリババのクウェンオーディオフォーです。",
+     "show": "続いて、AlibabaのQwen-Audio-4です。"
+    },
+    {
+     "say": "聞きながら話せて、割り込みもできる音声エーアイ。",
+     "show": "聞きながら話せて、割り込みもできる音声AI。"
+    },
+    {
+     "say": "百三十八言語に対応とは、広いですね。",
+     "show": "138言語に対応とは、広いですね。"
+    }
+   ],
+   "details": [
+    "聞きながら話すことや双方向の割り込みに対応し、会話用モデルと裏の推論モデルを連携させます。",
+    "音声合成のTTSは138言語に対応すると発表されています。",
+    "音声認識のASRは153言語に対応すると発表されています。"
+   ],
+   "link": {
+    "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+    "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips · TechNode",
+    "site": "TechNode",
+    "description": "Alibaba released its Qwen-Audio-4 family of voice AI models on Wednesday, with part of the post-training process completed on its proprietary Zhenwu AI",
+    "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+    "icon": "https://i0.wp.com/technode.com/wp-content/uploads/2020/03/cropped-cropped-technode-icon-2020_512x512-1.png?fit=192%2C192&ssl=1",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://docs.qwencloud.com/models/qwen-audio-4-live",
+    "title": "qwen-audio-4-live - QwenCloud",
+    "site": "docs.qwencloud.com",
+    "description": "Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and age",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Blender衣装制作キット",
+   "points": [
+    "文章や画像から衣装を制作",
+    "リグ付き素体を同梱",
+    "v1.0.1で寸法誤りを修正"
+   ],
+   "url": "https://github.com/towa-aidev/outfit-atelier#使い方",
+   "lines": [
+    {
+     "say": "続いてはスリーディーの話題、ブレンダー用の衣装づくりキットです。",
+     "show": "続いては3Dの話題、Blender用の衣装づくりキットです。"
+    },
+    {
+     "say": "文章や画像から、キャラクターの衣装を作れます。",
+     "show": "文章や画像から、キャラクターの衣装を作れます。"
+    },
+    {
+     "say": "体型のスライダーつきで試しやすいです。",
+     "show": "体型のスライダーつきで試しやすいです。"
+    }
+   ],
+   "details": [
+    "CodexやClaude CodeからBlenderの衣装を制作できる、MITライセンスのキットです。",
+    "男女のリグ付き素体と体型調整用スライダーを同梱し、手持ちのキャラクターモデルにも対応します。",
+    "12月31日のv1.0.1で、単位スケールの違いによる寸法誤りを修正しました。"
+   ],
+   "link": {
+    "url": "https://github.com/towa-aidev/outfit-atelier#使い方",
+    "title": "GitHub - towa-aidev/outfit-atelier: 着せたいキャラの衣装を、文章や画像からBlender用に仕立てるローカルの制作室 / A local studio for making avatar outfits in Blender with Codex",
+    "site": "GitHub",
+    "description": "着せたいキャラの衣装を、文章や画像からBlender用に仕立てるローカルの制作室 / A local studio for making avatar outfits in Blender with Codex - towa-aidev/outfit-atelier",
+    "image": "https://opengraph.githubassets.com/c3900a5907a43d32259adc680fbb36aa78444d9fe0b9eb9a96195b47016a32fd/towa-aidev/outfit-atelier",
+    "icon": null
+   }
+  },
+  {
+   "label": "Xiaomi-Robotics-2発表",
+   "points": [
+    "200種類以上の作業を実行",
+    "未知環境の成功率54.2%",
+    "20時間連続で箱を折る"
+   ],
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+   "lines": [
+    {
+     "say": "次はロボット。シャオミが基盤モデルの第二世代を出しました。",
+     "show": "次はロボット。Xiaomiが基盤モデルの第2世代を出しました。"
+    },
+    {
+     "say": "追加学習なしで二百種類以上の作業をこなしたそうです。",
+     "show": "追加学習なしで200種類以上の作業をこなしたそうです。"
+    },
+    {
+     "say": "工場では二十時間の連続稼働も。",
+     "show": "工場では20時間の連続稼働も。"
+    }
+   ],
+   "details": [
+    "開発元によれば、追加学習なしで200種類以上の作業を達成しました。",
+    "未知の環境での評価成功率です。第三者による再現検証はこれからです。",
+    "追加学習した2台のロボットが、物流用の箱3294個を折りたたみました。"
+   ],
+   "link": {
+    "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
+    "title": "Xiaomi robots fold 3,294 boxes in 20 hours using new foundation model",
+    "site": "Interesting Engineering",
+    "description": "Xiaomi's new generalist robot model is designed to handle a wider range of tasks in diverse settings and operate reliably in the real world.",
+    "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xiaomi-robotics-2.jpg",
+    "icon": "https://interestingengineering.com/icons/android-icon-192x192.png?v=14",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+    "title": "Xiaomi-Robotics-2 · Xiaomi Robotics",
+    "site": "robotics.xiaomi.com",
+    "description": "Xiaomi-Robotics-2: a generalist robot foundation model for the real world.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "電子ペーパーのミニワープロ",
+   "points": [
+    "4.26インチ電子ペーパー",
+    "40キーのメカニカル式",
+    "ファームと3Dデータ公開"
+   ],
+   "url": "https://www.huyvector.org/smart-devices/e-ink-typer",
+   "lines": [
+    {
+     "say": "最後は電子工作、折りたたみ式のミニワープロです。",
+     "show": "最後は電子工作、折りたたみ式のミニワープロです。"
+    },
+    {
+     "say": "電子ペーパーとメカニカルキーボードの手作り端末。",
+     "show": "電子ペーパーとメカニカルキーボードの手作り端末。"
+    },
+    {
+     "say": "データも公開されていて、まねしやすいのがうれしいですね。",
+     "show": "データも公開されていて、まねしやすいのがうれしいですね。"
+    }
+   ],
+   "details": [
+    "部分更新による文字入力に対応します。",
+    "SDカードへの自動保存、Wi-Fiでのファイル管理、Bluetoothキーボード機能も備えます。",
+    "作者がファームウェア、部品表、3Dデータを公開しています。"
+   ],
+   "link": {
+    "url": "https://www.huyvector.org/smart-devices/e-ink-typer",
+    "title": "Huy Vector DIY - E-Ink Typer",
+    "site": "www.huyvector.org",
+    "description": "Materials used :",
+    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQe3SXR841GRv_V2ewyLauYHiiSBYRIftymQ0iBgQdhMVRid7qVB3dnxnbGxaLZP-XEbJwCit3Z8HQsk8X7nspgZ2RZqUlMPGtvKTvC1YJV74z957rEMBvFaL2J4v7JZH2cxPrCnNLGbFYlbvxqAFRFynffluuUCpdEhQjkOpOHnHICXtDaNams3UKfUE-w=w16383",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目はティースリービルド。基板も筐体も一気通貫で設計できるのが面白いですね。",
+   "show": "今日の注目はT3 Build。基板も筐体も一気通貫で設計できるのが面白いですね。"
+  },
+  {
+   "say": "今日もよい一日を、ものラジオでした。",
+   "show": "今日もよい一日を、ものラジオでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2027-01-02",
+ "lang": "ja",
+ "seconds": 79.22,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.623,
+   "show": "おはようございます、ものラジオです。1月2日、土曜日のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 5.873,
+   "end": 7.529,
+   "show": "今日は5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.579,
+   "end": 13.382,
+   "show": "まずは国産のAI開発環境、T3 Buildが公開されました。",
+   "part": 1
+  },
+  {
+   "start": 13.632,
+   "end": 17.726,
+   "show": "筐体から基板、回路のシミュレーションまで一体で設計できます。",
+   "part": 1
+  },
+  {
+   "start": 17.976,
+   "end": 20.724,
+   "show": "試作の流れがひとつにつながりそうですね。",
+   "part": 1
+  },
+  {
+   "start": 21.774,
+   "end": 24.568,
+   "show": "続いて、AlibabaのQwen-Audio-4です。",
+   "part": 2
+  },
+  {
+   "start": 24.818,
+   "end": 28.181,
+   "show": "聞きながら話せて、割り込みもできる音声AI。",
+   "part": 2
+  },
+  {
+   "start": 28.431,
+   "end": 31.759,
+   "show": "138言語に対応とは、広いですね。",
+   "part": 2
+  },
+  {
+   "start": 32.809,
+   "end": 36.81,
+   "show": "続いては3Dの話題、Blender用の衣装づくりキットです。",
+   "part": 3
+  },
+  {
+   "start": 37.06,
+   "end": 40.342,
+   "show": "文章や画像から、キャラクターの衣装を作れます。",
+   "part": 3
+  },
+  {
+   "start": 40.592,
+   "end": 43.038,
+   "show": "体型のスライダーつきで試しやすいです。",
+   "part": 3
+  },
+  {
+   "start": 44.088,
+   "end": 48.031,
+   "show": "次はロボット。Xiaomiが基盤モデルの第2世代を出しました。",
+   "part": 4
+  },
+  {
+   "start": 48.281,
+   "end": 52.073,
+   "show": "追加学習なしで200種類以上の作業をこなしたそうです。",
+   "part": 4
+  },
+  {
+   "start": 52.323,
+   "end": 54.943,
+   "show": "工場では20時間の連続稼働も。",
+   "part": 4
+  },
+  {
+   "start": 55.993,
+   "end": 59.495,
+   "show": "最後は電子工作、折りたたみ式のミニワープロです。",
+   "part": 5
+  },
+  {
+   "start": 59.745,
+   "end": 63.12,
+   "show": "電子ペーパーとメカニカルキーボードの手作り端末。",
+   "part": 5
+  },
+  {
+   "start": 63.37,
+   "end": 67.081,
+   "show": "データも公開されていて、まねしやすいのがうれしいですね。",
+   "part": 5
+  },
+  {
+   "start": 68.131,
+   "end": 74.385,
+   "show": "今日の注目はT3 Build。基板も筐体も一気通貫で設計できるのが面白いですね。",
+   "part": 6
+  },
+  {
+   "start": 74.635,
+   "end": 77.174,
+   "show": "今日もよい一日を、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.579
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.579,
+   "end": 21.774
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 21.774,
+   "end": 32.809
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 32.809,
+   "end": 44.088
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 44.088,
+   "end": 55.993
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 55.993,
+   "end": 68.131
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 68.131,
+   "end": 79.224
+  }
+ ],
+ "made_at": "2027-01-02T06:12:13"
+}
