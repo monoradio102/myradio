@@ -1,0 +1,389 @@
+{
+ "title": "Japan-Built AI Dev Environment T3 Build Launches, Covering Boards and Enclosures",
+ "opening": [
+  {
+   "say": "Good morning, this is Mono Radio. Here's the news for Saturday, January second.",
+   "show": "Good morning, this is Mono Radio. Here's the news for Saturday, January 2."
+  },
+  {
+   "say": "We have five stories for you today.",
+   "show": "We have five stories for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's pick is T three Build. Designing both the board and the enclosure in one flow is really appealing.",
+   "show": "Today's pick is T3 Build. Designing board and enclosure in one flow is appealing."
+  },
+  {
+   "say": "Have a great day. This was Mono Radio.",
+   "show": "Have a great day. This was Mono Radio."
+  }
+ ],
+ "news": [
+  {
+   "label": "Japan-built T3 Build released",
+   "points": [
+    "Works with Codex and others",
+    "CAD to PCB routing in one tool",
+    "Outputs manufacturing files"
+   ],
+   "details": [
+    "It's an open-source hardware development environment that also works with Codex, Claude Code, and Gemini CLI.",
+    "It integrates CadQuery, MuJoCo, finite element analysis, ngspice, and a Rust-based two-layer PCB autorouter.",
+    "It can output STEP, STL, and 3MF files, KiCad data, and manufacturing files for JLCPCB. Verification before manufacturing is still necessary."
+   ],
+   "lines": [
+    {
+     "say": "First up, a Japan-built AI development environment called T three Build has been released.",
+     "show": "First up, a Japan-built AI development environment, T3 Build, has been released."
+    },
+    {
+     "say": "You can design everything together, from the enclosure to the board to circuit simulation.",
+     "show": "You can design everything together, from enclosure to board to circuit simulation."
+    },
+    {
+     "say": "It looks like the whole prototyping workflow could come together in one place.",
+     "show": "The whole prototyping workflow could come together in one place."
+    }
+   ],
+   "url": "https://github.com/notef-neighbor/t3-build#why-t3-build",
+   "link": {
+    "url": "https://github.com/notef-neighbor/t3-build#why-t3-build",
+    "title": "GitHub - notef-neighbor/t3-build: T3 Build — Open-Source 3D CAD, MuJoCo 4.2 Physics, 3D FEA, ngspice Circuit Co-Sim, Code-to-PCB (JLCPCB + KiCad) & Sculta Bluep",
+    "site": "GitHub",
+    "description": "T3 Build — Open-Source 3D CAD, MuJoCo 4.2 Physics, 3D FEA, ngspice Circuit Co-Sim, Code-to-PCB (JLCPCB + KiCad) & Sculta Blueprints for T3 Code - notef-neighbor/t3-build",
+    "image": "https://opengraph.githubassets.com/0d9f9639786f0a9148d928b2693ade7294af6f80559a7d323e073b1cc0b99805/notef-neighbor/t3-build",
+    "icon": null
+   }
+  },
+  {
+   "label": "Qwen-Audio-4 announced",
+   "points": [
+    "Full duplex with interruptions",
+    "TTS supports 138 languages",
+    "ASR supports 153 languages"
+   ],
+   "details": [
+    "It can listen while speaking and handle two-way interruptions, linking a conversation model with a reasoning model behind the scenes.",
+    "Its text-to-speech is announced to support 138 languages.",
+    "Its speech recognition is announced to support 153 languages."
+   ],
+   "lines": [
+    {
+     "say": "Next, Alibaba's Qwen Audio four.",
+     "show": "Next, Alibaba's Qwen-Audio-4."
+    },
+    {
+     "say": "It's a voice AI that can listen while it talks, and even handle interruptions.",
+     "show": "It's a voice AI that listens while it talks and handles interruptions."
+    },
+    {
+     "say": "Support for one hundred thirty eight languages is quite broad.",
+     "show": "Support for 138 languages is quite broad."
+    }
+   ],
+   "url": "https://docs.qwencloud.com/models/qwen-audio-4-live",
+   "link": {
+    "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+    "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips · TechNode",
+    "site": "TechNode",
+    "description": "Alibaba released its Qwen-Audio-4 family of voice AI models on Wednesday, with part of the post-training process completed on its proprietary Zhenwu AI",
+    "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+    "icon": "https://i0.wp.com/technode.com/wp-content/uploads/2020/03/cropped-cropped-technode-icon-2020_512x512-1.png?fit=192%2C192&ssl=1",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://docs.qwencloud.com/models/qwen-audio-4-live",
+    "title": "qwen-audio-4-live - QwenCloud",
+    "site": "docs.qwencloud.com",
+    "description": "Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and age",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Blender costume creation kit",
+   "points": [
+    "Make costumes from text or images",
+    "Rigged base bodies included",
+    "v1.0.1 fixes a sizing error"
+   ],
+   "details": [
+    "It's an MIT-licensed kit for creating Blender costumes from Codex or Claude Code.",
+    "It includes male and female rigged base bodies and body-shape sliders, and it also works with your own character models.",
+    "Version 1.0.1, released on December 31, fixed a sizing error caused by differing unit scales."
+   ],
+   "lines": [
+    {
+     "say": "Now a three D topic: a costume making kit for Blender.",
+     "show": "Now a 3D topic: a costume-making kit for Blender."
+    },
+    {
+     "say": "You can create character costumes from text or images.",
+     "show": "You can create character costumes from text or images."
+    },
+    {
+     "say": "With body shape sliders included, it's easy to try out.",
+     "show": "With body-shape sliders included, it's easy to try out."
+    }
+   ],
+   "url": "https://github.com/towa-aidev/outfit-atelier#使い方",
+   "link": {
+    "url": "https://github.com/towa-aidev/outfit-atelier#使い方",
+    "title": "GitHub - towa-aidev/outfit-atelier: 着せたいキャラの衣装を、文章や画像からBlender用に仕立てるローカルの制作室 / A local studio for making avatar outfits in Blender with Codex",
+    "site": "GitHub",
+    "description": "着せたいキャラの衣装を、文章や画像からBlender用に仕立てるローカルの制作室 / A local studio for making avatar outfits in Blender with Codex - towa-aidev/outfit-atelier",
+    "image": "https://opengraph.githubassets.com/c3900a5907a43d32259adc680fbb36aa78444d9fe0b9eb9a96195b47016a32fd/towa-aidev/outfit-atelier",
+    "icon": null
+   }
+  },
+  {
+   "label": "Xiaomi-Robotics-2 announced",
+   "points": [
+    "Performs 200+ kinds of tasks",
+    "54.2% success in unseen settings",
+    "Folds boxes for 20 hours straight"
+   ],
+   "details": [
+    "According to the developer, it achieved more than 200 kinds of tasks without additional training.",
+    "The 54.2 percent figure is the evaluation success rate in unseen environments. Independent third-party verification is still to come.",
+    "Two robots with additional training folded 3,294 logistics boxes."
+   ],
+   "lines": [
+    {
+     "say": "Next, robots. Xiaomi has released the second generation of its foundation model.",
+     "show": "Next, robots. Xiaomi has released the second generation of its foundation model."
+    },
+    {
+     "say": "It reportedly handled more than two hundred kinds of tasks without additional training.",
+     "show": "It reportedly handled over 200 kinds of tasks without additional training."
+    },
+    {
+     "say": "In a factory setting, it even ran for twenty hours straight.",
+     "show": "In a factory setting, it even ran for 20 hours straight."
+    }
+   ],
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+   "link": {
+    "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
+    "title": "Xiaomi robots fold 3,294 boxes in 20 hours using new foundation model",
+    "site": "Interesting Engineering",
+    "description": "Xiaomi's new generalist robot model is designed to handle a wider range of tasks in diverse settings and operate reliably in the real world.",
+    "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xiaomi-robotics-2.jpg",
+    "icon": "https://interestingengineering.com/icons/android-icon-192x192.png?v=14",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+    "title": "Xiaomi-Robotics-2 · Xiaomi Robotics",
+    "site": "robotics.xiaomi.com",
+    "description": "Xiaomi-Robotics-2: a generalist robot foundation model for the real world.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "E-paper mini word processor",
+   "points": [
+    "4.26-inch e-paper display",
+    "40-key mechanical keyboard",
+    "Firmware and 3D files published"
+   ],
+   "details": [
+    "It supports text entry with partial screen refresh.",
+    "It also offers auto-save to an SD card, file management over Wi-Fi, and a Bluetooth keyboard function.",
+    "The firmware, bill of materials, and 3D data have been published."
+   ],
+   "lines": [
+    {
+     "say": "Last up, a DIY electronics project: a foldable mini word processor.",
+     "show": "Last up, a DIY electronics project: a foldable mini word processor."
+    },
+    {
+     "say": "It's a handmade device with an e-paper display and a mechanical keyboard.",
+     "show": "It's a handmade device with an e-paper display and mechanical keyboard."
+    },
+    {
+     "say": "The data is public, so it's nice and easy to build your own.",
+     "show": "The data is public, so it's easy to build your own."
+    }
+   ],
+   "url": "https://www.huyvector.org/smart-devices/e-ink-typer",
+   "link": {
+    "url": "https://www.huyvector.org/smart-devices/e-ink-typer",
+    "title": "Huy Vector DIY - E-Ink Typer",
+    "site": "www.huyvector.org",
+    "description": "Materials used :",
+    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQe3SXR841GRv_V2ewyLauYHiiSBYRIftymQ0iBgQdhMVRid7qVB3dnxnbGxaLZP-XEbJwCit3Z8HQsk8X7nspgZ2RZqUlMPGtvKTvC1YJV74z957rEMBvFaL2J4v7JZH2cxPrCnNLGbFYlbvxqAFRFynffluuUCpdEhQjkOpOHnHICXtDaNams3UKfUE-w=w16383",
+    "icon": null
+   }
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2027-01-02",
+ "lang": "en",
+ "seconds": 89.45,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.613,
+   "show": "Good morning, this is Mono Radio. Here's the news for Saturday, January 2.",
+   "part": 0
+  },
+  {
+   "start": 5.863,
+   "end": 7.805,
+   "show": "We have five stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 8.855,
+   "end": 14.764,
+   "show": "First up, a Japan-built AI development environment, T3 Build, has been released.",
+   "part": 1
+  },
+  {
+   "start": 15.014,
+   "end": 20.198,
+   "show": "You can design everything together, from enclosure to board to circuit simulation.",
+   "part": 1
+  },
+  {
+   "start": 20.448,
+   "end": 24.779,
+   "show": "The whole prototyping workflow could come together in one place.",
+   "part": 1
+  },
+  {
+   "start": 25.829,
+   "end": 28.197,
+   "show": "Next, Alibaba's Qwen-Audio-4.",
+   "part": 2
+  },
+  {
+   "start": 28.447,
+   "end": 33.055,
+   "show": "It's a voice AI that listens while it talks and handles interruptions.",
+   "part": 2
+  },
+  {
+   "start": 33.305,
+   "end": 36.761,
+   "show": "Support for 138 languages is quite broad.",
+   "part": 2
+  },
+  {
+   "start": 37.811,
+   "end": 41.395,
+   "show": "Now a 3D topic: a costume-making kit for Blender.",
+   "part": 3
+  },
+  {
+   "start": 41.645,
+   "end": 44.717,
+   "show": "You can create character costumes from text or images.",
+   "part": 3
+  },
+  {
+   "start": 44.967,
+   "end": 48.316,
+   "show": "With body-shape sliders included, it's easy to try out.",
+   "part": 3
+  },
+  {
+   "start": 49.366,
+   "end": 54.657,
+   "show": "Next, robots. Xiaomi has released the second generation of its foundation model.",
+   "part": 4
+  },
+  {
+   "start": 54.907,
+   "end": 59.451,
+   "show": "It reportedly handled over 200 kinds of tasks without additional training.",
+   "part": 4
+  },
+  {
+   "start": 59.701,
+   "end": 62.858,
+   "show": "In a factory setting, it even ran for 20 hours straight.",
+   "part": 4
+  },
+  {
+   "start": 63.908,
+   "end": 68.857,
+   "show": "Last up, a DIY electronics project: a foldable mini word processor.",
+   "part": 5
+  },
+  {
+   "start": 69.107,
+   "end": 73.417,
+   "show": "It's a handmade device with an e-paper display and mechanical keyboard.",
+   "part": 5
+  },
+  {
+   "start": 73.667,
+   "end": 77.059,
+   "show": "The data is public, so it's easy to build your own.",
+   "part": 5
+  },
+  {
+   "start": 78.109,
+   "end": 84.573,
+   "show": "Today's pick is T3 Build. Designing board and enclosure in one flow is appealing.",
+   "part": 6
+  },
+  {
+   "start": 84.823,
+   "end": 87.404,
+   "show": "Have a great day. This was Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.855
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.855,
+   "end": 25.829
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.829,
+   "end": 37.811
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.811,
+   "end": 49.366
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.366,
+   "end": 63.908
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.908,
+   "end": 78.109
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.109,
+   "end": 89.454
+  }
+ ],
+ "made_at": "2027-01-02T06:13:09"
+}
