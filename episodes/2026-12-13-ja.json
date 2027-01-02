@@ -1,0 +1,391 @@
+{
+ "title": "小惑星を光で指す作品が登場",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。",
+   "show": "おはようございます、ものラジオです。"
+  },
+  {
+   "say": "十二月十三日日曜日、今日は五本お届けします。",
+   "show": "12月13日日曜日、今日は5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Kakaoの小型マルチAI",
+   "points": [
+    "総1.53Bの小型モデル",
+    "話者識別・文字起こし",
+    "4bit版あり・商用利用可"
+   ],
+   "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/5112669c1f031c13c2e648c23fdaaa6e33ad88e3/README.md",
+   "lines": [
+    {
+     "say": "まずは韓国のカカオから。",
+     "show": "まずは韓国のKakaoから。"
+    },
+    {
+     "say": "画像と音声と文字を理解する小さなエーアイが公開されました。",
+     "show": "画像と音声と文字を理解する小さなAIが公開されました。"
+    },
+    {
+     "say": "話者の識別にも対応しているのが面白いですね。",
+     "show": "話者の識別にも対応しているのが面白いですね。"
+    }
+   ],
+   "details": [
+    "言語モデル約1.29Bと視覚・音声エンコーダーを統合した構成です。",
+    "ストリーミング文字起こし、最大7人の話者識別、音声からのツール呼び出しに対応します。",
+    "4ビット量子化版も公開され、独自ライセンスの条件下で商用利用できます。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/5112669c1f031c13c2e648c23fdaaa6e33ad88e3/README.md",
+    "title": "README.md · kakaocorp/kanana-2-o-1.3b at 5112669",
+    "site": "huggingface.co",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/kakaocorp/kanana-2-o-1.3b.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "NeXus 2026.1正式版",
+   "points": [
+    "雪・砂・液体を統合",
+    "C4D版とエンジン統一",
+    "Blender 4.3以降が必要"
+   ],
+   "url": "https://insydium.ltd/news/latest-news/insydium-nexus-2026-1/",
+   "lines": [
+    {
+     "say": "続いてブレンダーの話題です。",
+     "show": "続いてBlenderの話題です。"
+    },
+    {
+     "say": "ネクサスの正式版で、雪や砂や液体を一度にシミュレーションできるようになりました。",
+     "show": "NeXusの正式版で、雪や砂や液体を一度にシミュレーションできるようになりました。"
+    },
+    {
+     "say": "映像づくりの幅が広がりそうです。",
+     "show": "映像づくりの幅が広がりそうです。"
+    }
+   ],
+   "details": [
+    "新しいMPMソルバーで液体、雪、砂、弾性体、金属などを同じシミュレーションに組み込めます。",
+    "Cinema 4D版とBlender版の計算エンジンが統一されました。",
+    "VRAM 4GB以上の対応GPUが必要で、macOSではMetal 3を使用します。"
+   ],
+   "link": {
+    "url": "https://insydium.ltd/news/latest-news/insydium-nexus-2026-1/",
+    "title": "INSYDIUM LTD | INSYDIUM NeXus 2026.1",
+    "site": "insydium.ltd",
+    "description": null,
+    "image": null,
+    "icon": "https://insydium.ltd/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "接近する小惑星を光で指す",
+   "points": [
+    "最接近の小惑星へ光を向ける",
+    "Raspberry Pi＋2軸モーター",
+    "台座に名称・距離を表示"
+   ],
+   "url": "https://rootkid.me/works/a-close-approach",
+   "lines": [
+    {
+     "say": "お次は電子工作から。",
+     "show": "お次は電子工作から。"
+    },
+    {
+     "say": "地球に近い小惑星の方向を、光で指し示し続ける作品が公開されました。",
+     "show": "地球に近い小惑星の方向を、光で指し示し続ける作品が公開されました。"
+    },
+    {
+     "say": "ラズベリーパイとモーターで動きます。",
+     "show": "Raspberry Piとモーターで動きます。"
+    },
+    {
+     "say": "宇宙のデータが光になるなんて素敵です。",
+     "show": "宇宙のデータが光になるなんて素敵です。"
+    }
+   ],
+   "details": [
+    "軌道データから地球に最も近い小惑星の方向を計算し、オレンジ色のLED光を向けます。",
+    "GPSと2軸のステッピングモーターを組み合わせ、光の広がりを約0.5°に絞っています。",
+    "小惑星の名称、距離、速度、衝突リスクが表示され、地平線下に沈むと次の対象へ移ります。"
+   ],
+   "link": {
+    "url": "https://rootkid.me/works/a-close-approach",
+    "title": "A Close Approach (2026)",
+    "site": "rootkid.me",
+    "description": "A kinetic light sculpture that aims a narrow beam of amber light, in real time, at the asteroid passing nearest to Earth.",
+    "image": "https://img.snaplink.dev/341c0c5da4/?w=1200&h=630",
+    "icon": null
+   }
+  },
+  {
+   "label": "駅ホームを3Dプリント設計",
+   "points": [
+    "転落時の待避空間を確保",
+    "工場で造形し現地で組立",
+    "実物大の載荷試験へ"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000056935.html",
+   "lines": [
+    {
+     "say": "日本からは三ディープリントの話題です。",
+     "show": "日本からは3Dプリントの話題です。"
+    },
+    {
+     "say": "ジェイアール西日本が、転落時の待避空間がある駅ホームを設計しました。",
+     "show": "JR西日本が、転落時の待避空間がある駅ホームを設計しました。"
+    },
+    {
+     "say": "部材は工場で造形して、現地で組み立てます。",
+     "show": "部材は工場で造形して、現地で組み立てます。"
+    }
+   ],
+   "details": [
+    "脚を左右に開くことで、線路への転落時の待避空間を確保する構造を検討しています。",
+    "曲線区間や異なるホーム寸法にも対応しやすい方式です。",
+    "概略設計を終え、今後は実物大の載荷試験を予定しています。導入駅・時期は未定です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000020.000056935.html",
+    "title": "セレンディクス、世界初の3Dプリンターによる駅プラットホームの実現に向けて検討に着手",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "セレンディクス株式会社のプレスリリース（2026年12月11日 10時00分）セレンディクス、世界初の3Dプリンターによる駅プラットホームの実現に向けて検討に着手",
+    "image": "https://prcdn.freetls.fastly.net/release_image/56935/20/56935-20-cc9b7b47d2c995c3db7bba11af19f023-1672x941.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "Lychee Slicer 8.0.7",
+   "points": [
+    "巨大OBJ読み込み14倍速",
+    "複数モデルの一括出力",
+    "旧Windows版に不正改変"
+   ],
+   "url": "https://lychee.co/changelogs/lychee-slicer-8-0-7",
+   "lines": [
+    {
+     "say": "最後は光造形です。",
+     "show": "最後は光造形です。"
+    },
+    {
+     "say": "ライチスライサーの新版で、大きなデータの読み込みが十四倍速くなりました。",
+     "show": "Lychee Slicerの新版で、大きなデータの読み込みが14倍速くなりました。"
+    },
+    {
+     "say": "ただ、旧ウィンドウズ版の不正な配布もあったので、ご注意ください。",
+     "show": "ただ、旧Windows版の不正な配布もあったので、ご注意ください。"
+    }
+   ],
+   "details": [
+    "開発元の測定による数値です。",
+    "サポート同士の干渉の自動修正や、異常終了前のシーン保存も追加されました。",
+    "11月30日〜12月3日配布のWindows版8.0.5が改変されていました。現在の配布物は正常です。"
+   ],
+   "link": {
+    "url": "https://lychee.co/changelogs/lychee-slicer-8-0-7",
+    "title": "Lychee Slicer 8.0.7",
+    "site": "lychee.co",
+    "description": "Lychee Slicer 8.0.7 saves you time from import to export. You can now export several models in one click, Lychee remembers your raft settings for each shape, and your scene is saved automatically befo",
+    "image": "https://strapi.mango3d.net/uploads/slicer_8_changelog_0ceb43aabc.jpg",
+    "icon": "https://lychee.co/static/metas/apple-touch-icon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、小惑星の方向を光で示す作品です。",
+   "show": "今日の注目は、小惑星の方向を光で示す作品です。"
+  },
+  {
+   "say": "宇宙のデータを光に変える発想が素敵でした。",
+   "show": "宇宙のデータを光に変える発想が素敵でした。"
+  },
+  {
+   "say": "よい日曜日をお過ごしください。ものラジオでした。",
+   "show": "よい日曜日をお過ごしください。ものラジオでした。"
+  }
+ ],
+ "highlight": 2,
+ "format": "monoradio/news-1",
+ "date": "2026-12-13",
+ "lang": "ja",
+ "seconds": 82.99,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 2.837,
+   "show": "おはようございます、ものラジオです。",
+   "part": 0
+  },
+  {
+   "start": 3.087,
+   "end": 7.054,
+   "show": "12月13日日曜日、今日は5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 8.104,
+   "end": 9.9,
+   "show": "まずは韓国のKakaoから。",
+   "part": 1
+  },
+  {
+   "start": 10.15,
+   "end": 14.349,
+   "show": "画像と音声と文字を理解する小さなAIが公開されました。",
+   "part": 1
+  },
+  {
+   "start": 14.599,
+   "end": 17.939,
+   "show": "話者の識別にも対応しているのが面白いですね。",
+   "part": 1
+  },
+  {
+   "start": 18.989,
+   "end": 20.715,
+   "show": "続いてBlenderの話題です。",
+   "part": 2
+  },
+  {
+   "start": 20.965,
+   "end": 26.708,
+   "show": "NeXusの正式版で、雪や砂や液体を一度にシミュレーションできるようになりました。",
+   "part": 2
+  },
+  {
+   "start": 26.958,
+   "end": 29.264,
+   "show": "映像づくりの幅が広がりそうです。",
+   "part": 2
+  },
+  {
+   "start": 30.314,
+   "end": 32.04,
+   "show": "お次は電子工作から。",
+   "part": 3
+  },
+  {
+   "start": 32.29,
+   "end": 38.137,
+   "show": "地球に近い小惑星の方向を、光で指し示し続ける作品が公開されました。",
+   "part": 3
+  },
+  {
+   "start": 38.387,
+   "end": 40.519,
+   "show": "Raspberry Piとモーターで動きます。",
+   "part": 3
+  },
+  {
+   "start": 40.769,
+   "end": 43.459,
+   "show": "宇宙のデータが光になるなんて素敵です。",
+   "part": 3
+  },
+  {
+   "start": 44.509,
+   "end": 47.048,
+   "show": "日本からは3Dプリントの話題です。",
+   "part": 4
+  },
+  {
+   "start": 47.298,
+   "end": 52.46,
+   "show": "JR西日本が、転落時の待避空間がある駅ホームを設計しました。",
+   "part": 4
+  },
+  {
+   "start": 52.71,
+   "end": 56.05,
+   "show": "部材は工場で造形して、現地で組み立てます。",
+   "part": 4
+  },
+  {
+   "start": 57.1,
+   "end": 58.652,
+   "show": "最後は光造形です。",
+   "part": 5
+  },
+  {
+   "start": 58.902,
+   "end": 64.064,
+   "show": "Lychee Slicerの新版で、大きなデータの読み込みが14倍速くなりました。",
+   "part": 5
+  },
+  {
+   "start": 64.314,
+   "end": 68.85,
+   "show": "ただ、旧Windows版の不正な配布もあったので、ご注意ください。",
+   "part": 5
+  },
+  {
+   "start": 69.9,
+   "end": 74.099,
+   "show": "今日の注目は、小惑星の方向を光で示す作品です。",
+   "part": 6
+  },
+  {
+   "start": 74.349,
+   "end": 77.445,
+   "show": "宇宙のデータを光に変える発想が素敵でした。",
+   "part": 6
+  },
+  {
+   "start": 77.695,
+   "end": 80.942,
+   "show": "よい日曜日をお過ごしください。ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.104
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.104,
+   "end": 18.989
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 18.989,
+   "end": 30.314
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 30.314,
+   "end": 44.509
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 44.509,
+   "end": 57.1
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 57.1,
+   "end": 69.9
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 69.9,
+   "end": 82.992
+  }
+ ],
+ "made_at": "2026-12-13T06:12:13"
+}

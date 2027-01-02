@@ -1,0 +1,384 @@
+{
+ "title": "Blender Physics Gets Up to 21.9 Times Faster",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Friday, December 18.",
+   "show": "Good morning, and welcome to Mono Radio. It's Friday, December 18."
+  },
+  {
+   "say": "We've got five stories for you today.",
+   "show": "We've got five stories for you today."
+  }
+ ],
+ "news": [
+  {
+   "label": "Mistral 5 Open-Weight Models",
+   "points": [
+    "Two MoE models in preview",
+    "Low-cost API pricing",
+    "Nano runs on a single GPU"
+   ],
+   "details": [
+    "Nano has 95B total and 7B active parameters, and Flash has 422B total and 24B active.",
+    "Per million tokens, Nano costs 0.105 dollars for input and 0.30 dollars for output, and Flash costs 0.21 dollars for input and 0.60 dollars for output.",
+    "According to the developer, a setup that runs on a single Hopper generation GPU is possible."
+   ],
+   "lines": [
+    {
+     "say": "First up, new models from Mistral AI: Mistral 5 Nano and Flash.",
+     "show": "First up, new models from Mistral AI: Mistral 5 Nano and Flash."
+    },
+    {
+     "say": "The weights are open, and the pricing is wonderfully low.",
+     "show": "The weights are open, and the pricing is wonderfully low."
+    },
+    {
+     "say": "There's even a setup where Nano runs on just one GPU.",
+     "show": "There's even a setup where Nano runs on just one GPU."
+    }
+   ],
+   "url": "https://mistral.ai/fr/news/mistral-5/",
+   "link": {
+    "url": "https://mistral.ai/fr/news/mistral-5/",
+    "title": "Mistral 5 | Mistral",
+    "site": "Mistral",
+    "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+    "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+    "icon": null
+   }
+  },
+  {
+   "label": "Physika Physics Engine",
+   "points": [
+    "Rigid body sims up to 21.9x faster",
+    "140,000 dominoes: 49 min to 2 min",
+    "Works with Blender 4.5 and later"
+   ],
+   "details": [
+    "Across eight comparison scenes, it was 2.4 to 21.9 times faster. The figures are the developer's own measurements.",
+    "Baking 145,408 dominoes dropped from 49 minutes 4 seconds to 2 minutes 14 seconds.",
+    "It also supports a Python API and a CLI, helping AI agents build, bake, and fix scenes."
+   ],
+   "lines": [
+    {
+     "say": "Next, some news for Blender fans.",
+     "show": "Next, some news for Blender fans."
+    },
+    {
+     "say": "A physics engine called Physika makes rigid body simulation up to twenty-one point nine times faster.",
+     "show": "A physics engine called Physika makes rigid body simulation up to 21.9 times faster."
+    },
+    {
+     "say": "Baking a huge domino run in just a couple of minutes is pretty amazing.",
+     "show": "Baking a huge domino run in just a couple of minutes is pretty amazing."
+    }
+   ],
+   "url": "https://github.com/voyager-so/physika#benchmarks",
+   "link": {
+    "url": "https://github.com/voyager-so/physika#benchmarks",
+    "title": "GitHub - voyager-so/physika: Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender ba",
+    "site": "GitHub",
+    "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake - voyager-so/physika",
+    "image": "https://opengraph.githubassets.com/ec4faa45db59ba8c3f486a6a44ab15b2848f094f76dc827baf528a6742dc68e2/voyager-so/physika",
+    "icon": null
+   }
+  },
+  {
+   "label": "Syntiant NDP130",
+   "points": [
+    "3.8mm always-on chip",
+    "15 GOPS and 3MB of RAM",
+    "Mass production planned for Q3 2027"
+   ],
+   "details": [
+    "It combines a neural processor, an audio DSP, and low-latency processing circuitry on one chip.",
+    "It supports up to 3 million 8-bit parameters and offers up to 14 audio inputs.",
+    "Samples are planned for the second quarter of 2027, with mass production in the third quarter. It is not meant for general-purpose LLMs."
+   ],
+   "lines": [
+    {
+     "say": "Now, an audio chip from Syntiant called the NDP one thirty.",
+     "show": "Now, an audio chip from Syntiant called the NDP130."
+    },
+    {
+     "say": "It's just three point eight millimeters square, and it keeps listening all the time.",
+     "show": "It's just 3.8mm square, and it keeps listening all the time."
+    },
+    {
+     "say": "It's great that it can keep up things like wake word detection while using very little power.",
+     "show": "It's great that it can keep up things like wake word detection while using very little power."
+    }
+   ],
+   "url": "https://www.syntiant.com/press-release/syntiant-introduces-ndp130-neural-decision-processor-for-always-on-audio-ai-in-battery-constrained-devices/",
+   "link": {
+    "url": "https://audioxpress.com/news/syntiant-introduces-ndp130-neural-decision-processor-for-always-on-audio-ai-in-battery-constrained-devices",
+    "title": "Syntiant Introduces NDP130 Neural Decision Processor for Always-On Audio AI in Battery-Constrained Devices",
+    "site": "audioXpress",
+    "description": "Syntiant introduced the NDP130 Neural Decision Processor, a new architecture that combines the Syntiant Core 3 neural engine, a Cadence Tensilica HiFi 5s DSP and a programmable low-latency processor o",
+    "image": "https://cdn.xingosoftware.com/audioxpress/images/fetch/dpr_1/https%3A%2F%2Faudioxpress.com%2Fassets%2Fupload%2Fimages%2F1%2F20261215201910_Syntiant-NDP130-NeuralDecisionProcessor-TWeb.jpg",
+    "icon": "https://audioxpress.com/apple-touch-icon-144x144-precomposed.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.syntiant.com/press-release/syntiant-introduces-ndp130-neural-decision-processor-for-always-on-audio-ai-in-battery-constrained-devices/",
+    "error": "RemoteDisconnected"
+   }
+  },
+  {
+   "label": "Stick-On Stiffness Sensor",
+   "points": [
+    "1cm square, 1.4mm thick",
+    "Pinches objects to estimate stiffness",
+    "Tracked tomato ripening for 5 days"
+   ],
+   "details": [
+    "A shape memory alloy actuator and a liquid metal strain sensor are combined in silicone rubber.",
+    "It estimates stiffness from the change in resistance as it deforms an object. It runs on about 6 volts.",
+    "It also succeeded in measurements while worn on skin for 12 hours."
+   ],
+   "lines": [
+    {
+     "say": "And from the University of Tokyo, a soft sensor just one centimeter square.",
+     "show": "And from the University of Tokyo, a soft sensor just 1cm square."
+    },
+    {
+     "say": "It pinches whatever it's attached to, and even measures how stiff it is.",
+     "show": "It pinches whatever it's attached to, and even measures how stiff it is."
+    },
+    {
+     "say": "It was even able to record how a tomato ripened over time.",
+     "show": "It was even able to record how a tomato ripened over time."
+    }
+   ],
+   "url": "https://www.rcast.u-tokyo.ac.jp/ja/news/release/20261216.html",
+   "link": {
+    "url": "https://www.rcast.u-tokyo.ac.jp/ja/news/release/20261216.html",
+    "title": "貼るだけで『つまんで』硬さを測るウェアラブル・ソフトロボットセンサ―肌・筋肉から食品まで、硬さの変化を連続モニタリング― | 東京大学 先端科学技術研究センター",
+    "site": "東京大学 先端科学技術研究センター",
+    "description": null,
+    "image": "https://www.rcast.u-tokyo.ac.jp/content/000028161.jpg",
+    "icon": "https://www.rcast.u-tokyo.ac.jp/content/000017986.png"
+   }
+  },
+  {
+   "label": "Pagaro DIY Keyboard",
+   "points": [
+    "36 keys, AMOLED, and trackball",
+    "Moving the ball switches to mouse layer",
+    "Shared as STEP, STL, and DXF files"
+   ],
+   "details": [
+    "Built on the RP2350B, it has two encoders and a 2.1 inch AMOLED display.",
+    "You can adjust the LEDs and sensitivity on the screen.",
+    "The design files use a non-commercial license, the board design is not public, and the release date and price are not yet decided."
+   ],
+   "lines": [
+    {
+     "say": "Last up, a DIY keyboard called Pagaro.",
+     "show": "Last up, a DIY keyboard called Pagaro."
+    },
+    {
+     "say": "It even has a little screen and a trackball, so it's exciting just to look at.",
+     "show": "It even has a little screen and a trackball, so it's exciting just to look at."
+    },
+    {
+     "say": "Data for the three D printed parts is being shared too.",
+     "show": "Data for the 3D printed parts is being shared too."
+    }
+   ],
+   "url": "https://t-ogura.github.io/pagaro-buildguide/",
+   "link": {
+    "url": "https://fabscene.com/new/make/pagaro-36-key-keyboard-amoled-trackball/",
+    "title": "画面とトラックボール付き・36キーの自作キーボード「Pagaro」 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "2.1インチのAMOLEDタッチ画面とトラックボールを36キーのキーボードに組み込んだ「Pagaro」を、Tadashi Ogura氏が設計し、組み立てガイドと3Dプリント部品のデータ、ファームウェアをGitHubで公開した。マイコンはPGA2350で、Vialに対応する。基板の頒布の時期と価格はガイドに記載がない。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-156.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://t-ogura.github.io/pagaro-buildguide/",
+    "title": "Pagaro — Build guide",
+    "site": "t-ogura.github.io",
+    "description": "Pagaro（Agar Mini ケース用、画面とトラックボール付きキーボード）の組み立てガイド。",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights are Physika and the NDP one thirty.",
+   "show": "Today's highlights are Physika and the NDP130."
+  },
+  {
+   "say": "It's reassuring that both are real, working examples. That's all from Mono Radio.",
+   "show": "It's reassuring that both are real, working examples. That's all from Mono Radio."
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-18",
+ "lang": "en",
+ "seconds": 85.91,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.165,
+   "show": "Good morning, and welcome to Mono Radio. It's Friday, December 18.",
+   "part": 0
+  },
+  {
+   "start": 5.415,
+   "end": 7.399,
+   "show": "We've got five stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 8.449,
+   "end": 12.759,
+   "show": "First up, new models from Mistral AI: Mistral 5 Nano and Flash.",
+   "part": 1
+  },
+  {
+   "start": 13.009,
+   "end": 16.059,
+   "show": "The weights are open, and the pricing is wonderfully low.",
+   "part": 1
+  },
+  {
+   "start": 16.309,
+   "end": 19.744,
+   "show": "There's even a setup where Nano runs on just one GPU.",
+   "part": 1
+  },
+  {
+   "start": 20.794,
+   "end": 22.735,
+   "show": "Next, some news for Blender fans.",
+   "part": 2
+  },
+  {
+   "start": 22.985,
+   "end": 29.684,
+   "show": "A physics engine called Physika makes rigid body simulation up to 21.9 times faster.",
+   "part": 2
+  },
+  {
+   "start": 29.934,
+   "end": 34.478,
+   "show": "Baking a huge domino run in just a couple of minutes is pretty amazing.",
+   "part": 2
+  },
+  {
+   "start": 35.528,
+   "end": 39.368,
+   "show": "Now, an audio chip from Syntiant called the NDP130.",
+   "part": 3
+  },
+  {
+   "start": 39.618,
+   "end": 43.607,
+   "show": "It's just 3.8mm square, and it keeps listening all the time.",
+   "part": 3
+  },
+  {
+   "start": 43.857,
+   "end": 48.615,
+   "show": "It's great that it can keep up things like wake word detection while using very little power.",
+   "part": 3
+  },
+  {
+   "start": 49.665,
+   "end": 54.273,
+   "show": "And from the University of Tokyo, a soft sensor just 1cm square.",
+   "part": 4
+  },
+  {
+   "start": 54.523,
+   "end": 58.405,
+   "show": "It pinches whatever it's attached to, and even measures how stiff it is.",
+   "part": 4
+  },
+  {
+   "start": 58.655,
+   "end": 62.282,
+   "show": "It was even able to record how a tomato ripened over time.",
+   "part": 4
+  },
+  {
+   "start": 63.332,
+   "end": 66.041,
+   "show": "Last up, a DIY keyboard called Pagaro.",
+   "part": 5
+  },
+  {
+   "start": 66.291,
+   "end": 70.515,
+   "show": "It even has a little screen and a trackball, so it's exciting just to look at.",
+   "part": 5
+  },
+  {
+   "start": 70.765,
+   "end": 73.987,
+   "show": "Data for the 3D printed parts is being shared too.",
+   "part": 5
+  },
+  {
+   "start": 75.037,
+   "end": 78.514,
+   "show": "Today's highlights are Physika and the NDP130.",
+   "part": 6
+  },
+  {
+   "start": 78.764,
+   "end": 83.863,
+   "show": "It's reassuring that both are real, working examples. That's all from Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.449
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.449,
+   "end": 20.794
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 20.794,
+   "end": 35.528
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.528,
+   "end": 49.665
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.665,
+   "end": 63.332
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.332,
+   "end": 75.037
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.037,
+   "end": 85.913
+  }
+ ],
+ "made_at": "2026-12-18T06:13:26"
+}

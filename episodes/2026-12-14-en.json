@@ -1,0 +1,371 @@
+{
+ "title": "Chess on a Microcontroller! Meet TinyPawn",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Monday morning, December fourteenth.",
+   "show": "Good morning, and welcome to Mono Radio. It's Monday morning, December 14."
+  },
+  {
+   "say": "We have five stories for you today.",
+   "show": "We have five stories for you today."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Our pick today is TinyPawn. It's fun to see how a dedicated AI can run on such a tiny microcontroller.",
+   "show": "Our pick today is TinyPawn, a dedicated AI running on a tiny microcontroller."
+  },
+  {
+   "say": "That's all from Mono Radio. Have a great day!",
+   "show": "That's all from Mono Radio. Have a great day!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Chess AI on the ESP8266",
+   "points": [
+    "2.82 seconds per move on ESP8266",
+    "36.6 KB of working RAM",
+    "77.1% on chess puzzles"
+   ],
+   "details": [
+    "On the ESP32-S3, a model with 6.2 million parameters runs in about three seconds per move.",
+    "Eight-bit quantized weights are read from flash in separate chunks.",
+    "In an evaluation on 10,000 chess puzzles, the ESP8266 version scored 77.1%."
+   ],
+   "lines": [
+    {
+     "say": "First up is TinyPawn, an AI that plays chess on a microcontroller.",
+     "show": "First up is TinyPawn, an AI that plays chess on a microcontroller."
+    },
+    {
+     "say": "A transformer with eight hundred eighty thousand parameters runs on an E S P eight two six six.",
+     "show": "A transformer with 880,000 parameters runs on an ESP8266."
+    },
+    {
+     "say": "The key trick is loading the weights in pieces to save R A M.",
+     "show": "The key trick is loading the weights in pieces to save RAM."
+    }
+   ],
+   "url": "https://github.com/Xtardy/tinypawn#making-it-fit",
+   "link": {
+    "url": "https://github.com/Xtardy/tinypawn#making-it-fit",
+    "title": "GitHub - Xtardy/tinypawn: Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess",
+    "site": "GitHub",
+    "description": "Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess - Xtardy/tinypawn",
+    "image": "https://repository-images.githubusercontent.com/1493766592/87c1c8b7-6337-44a2-9214-fa3f675192a0",
+    "icon": null
+   }
+  },
+  {
+   "label": "Per-Light Shading in EEVEE",
+   "points": [
+    "Shade each light separately",
+    "New in Blender 5.3",
+    "Toon looks at calculation stage"
+   ],
+   "details": [
+    "You can process color, shadow, and falloff separately for each light.",
+    "A technical explainer was published. It is an explanation, not the first reveal of the feature.",
+    "The older Shader to RGB only handled the combined light, but now you can process each light during its calculation."
+   ],
+   "lines": [
+    {
+     "say": "Next, Blender.",
+     "show": "Next, Blender."
+    },
+    {
+     "say": "An explainer is out on Material Lighting Nodes in EEVEE, which let you shape the shading for each light.",
+     "show": "An explainer is out on Material Lighting Nodes in EEVEE, for shading each light."
+    },
+    {
+     "say": "It lets you build toon style looks right at the light calculation stage.",
+     "show": "It lets you build toon-style looks right at the light calculation stage."
+    }
+   ],
+   "url": "https://modelingtechnote.com/2026/12/12/eevee-material-lighting-nodes/",
+   "link": {
+    "url": "https://modelingtechnote.com/2026/12/12/eevee-material-lighting-nodes/",
+    "title": "Material Lighting Nodes｜BlenderのEEVEEでライトごとにトゥーンの陰影を作れる",
+    "site": "ModelingTechNote",
+    "description": "Blender 5.3でEEVEEに入ったMaterial Lighting Nodesの解説を、開発者のMiguel Pozo Cantón氏が12月11日にBlenderの開発ブログで公開しました。マテリアルがライトの光をどう受けるかをシェーダーノードで組めるので、トゥーン調の陰影をライト1灯ごとに作り分けられます。",
+    "image": "https://modelingtechnote.com/wp-content/uploads/2026/12/featured.webp",
+    "icon": "https://modelingtechnote.com/wp-content/uploads/2026/07/mtn-icon-512-300x300.png"
+   }
+  },
+  {
+   "label": "LEGO Auto Scan Turntable",
+   "points": [
+    "Two SG90 servos do the moving",
+    "Volume signal fires the shutter",
+    "32 angles by 5 tilt levels",
+    "Code released under MIT"
+   ],
+   "details": [
+    "Two servos control the rotation and tilt of the object.",
+    "An ESP32 sends a Bluetooth HID volume up signal to trigger the phone's shutter.",
+    "The photos can be turned into a 3D model with tools such as Meshroom.",
+    "The MicroPython code is available under the MIT license."
+   ],
+   "lines": [
+    {
+     "say": "Now, an automatic three D scanning stand built from LEGO, called OpenScan Bricked.",
+     "show": "Now, an automatic 3D scanning stand built from LEGO, called OpenScan-Bricked."
+    },
+    {
+     "say": "An E S P thirty two presses your phone's shutter while the stand turns and tilts the object.",
+     "show": "An ESP32 presses your phone's shutter while the stand turns and tilts the object."
+    }
+   ],
+   "url": "https://github.com/GoHoHa/OpenScan-Bricked#how-it-works",
+   "link": {
+    "url": "https://github.com/GoHoHa/OpenScan-Bricked#how-it-works",
+    "title": "GitHub - GoHoHa/OpenScan-Bricked: A 3D-scanner made with LEGO, ESP32 and Micro Python",
+    "site": "GitHub",
+    "description": "A 3D-scanner made with LEGO, ESP32 and Micro Python - GoHoHa/OpenScan-Bricked",
+    "image": "https://opengraph.githubassets.com/c3b2e6425930c2dd15c3db2054d61fdf08d161c4d3e3bbfb6b261b603ec6bc25/GoHoHa/OpenScan-Bricked",
+    "icon": null
+   }
+  },
+  {
+   "label": "Gemini Transcribe 1 Released",
+   "points": [
+    "Recordings up to 8 hours",
+    "One model each: recorded, real-time",
+    "Up to 1,000 custom terms",
+    "Up to 8 speakers under 15 minutes"
+   ],
+   "details": [
+    "The recorded version supports 93 languages, including Japanese, and adds word-level timestamps.",
+    "Two speech recognition models are out, available through the Gemini API.",
+    "Both models accept up to 1,000 specialized terms.",
+    "The recorded version can identify up to eight speakers in audio under 15 minutes."
+   ],
+   "lines": [
+    {
+     "say": "In AI news, Google has released Gemini Transcribe one.",
+     "show": "In AI news, Google has released Gemini Transcribe 1."
+    },
+    {
+     "say": "It can transcribe recordings up to eight hours long, in ninety three languages.",
+     "show": "It can transcribe recordings up to eight hours long, in 93 languages."
+    },
+    {
+     "say": "You can also give it up to one thousand specialized terms.",
+     "show": "You can also give it up to 1,000 specialized terms."
+    }
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "title": "Accurate, robust transcription for real-world audio",
+    "site": "Google",
+    "description": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+   }
+  },
+  {
+   "label": "Fujitsu's Robot Teamwork OS",
+   "points": [
+    "Kozuchi Physical OS V1.0",
+    "Breaks orders into tasks",
+    "Success rate up from 81.3% to 98.3%"
+   ],
+   "details": [
+    "The platform combines action intelligence, 3D digital twin spatial awareness, and role sharing among multiple robots.",
+    "It splits plain-language work instructions into tasks and sets the order based on each robot's status.",
+    "In Fujitsu's own evaluation, motion also got 2.4 times faster on average."
+   ],
+   "lines": [
+    {
+     "say": "Last up, a robot story from Fujitsu.",
+     "show": "Last up, a robot story from Fujitsu."
+    },
+    {
+     "say": "With Kozuchi Physical O S, multiple robots share roles and work together.",
+     "show": "With Kozuchi Physical OS, multiple robots share roles and work together."
+    },
+    {
+     "say": "The success rate for teamwork tasks reportedly rose from eighty one point three percent to ninety eight point three percent.",
+     "show": "The success rate for teamwork tasks reportedly rose from 81.3% to 98.3%."
+    }
+   ],
+   "url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01",
+   "link": {
+    "url": "https://it.impress.co.jp/articles/-/30092",
+    "title": "富士通、複数ロボットに作業を割り振るフィジカルAI基盤「Fujitsu Kozuchi Physical OS」を開発 | IT Leaders",
+    "site": "IT Leaders",
+    "description": "富士通は2026年12月9日、複数のロボットを協調させて現場の作業をこなすフィジカルAI基盤ソフトウェア「Fujitsu Kozuchi Physical OS」のバージョン1.0（V1.0）を開発したと発表した。同日、トライアルを始めた。自然言語の業務指示をもとに、どのロボットが何をどの順番で実行するかを計画し、各ロボットを動かす。",
+    "image": "https://it.impress.co.jp/mwimgs/7/c/400/img_7c6f41f84513c4fa93a02e1fb7746b3a173985.jpg",
+    "icon": null,
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01",
+    "error": "HTTPError",
+    "status": 429
+   }
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-14",
+ "lang": "en",
+ "seconds": 89.46,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.72,
+   "show": "Good morning, and welcome to Mono Radio. It's Monday morning, December 14.",
+   "part": 0
+  },
+  {
+   "start": 5.97,
+   "end": 7.911,
+   "show": "We have five stories for you today.",
+   "part": 0
+  },
+  {
+   "start": 8.961,
+   "end": 13.335,
+   "show": "First up is TinyPawn, an AI that plays chess on a microcontroller.",
+   "part": 1
+  },
+  {
+   "start": 13.585,
+   "end": 19.387,
+   "show": "A transformer with 880,000 parameters runs on an ESP8266.",
+   "part": 1
+  },
+  {
+   "start": 19.637,
+   "end": 23.136,
+   "show": "The key trick is loading the weights in pieces to save RAM.",
+   "part": 1
+  },
+  {
+   "start": 24.186,
+   "end": 25.274,
+   "show": "Next, Blender.",
+   "part": 2
+  },
+  {
+   "start": 25.524,
+   "end": 31.455,
+   "show": "An explainer is out on Material Lighting Nodes in EEVEE, for shading each light.",
+   "part": 2
+  },
+  {
+   "start": 31.705,
+   "end": 35.651,
+   "show": "It lets you build toon-style looks right at the light calculation stage.",
+   "part": 2
+  },
+  {
+   "start": 36.701,
+   "end": 41.651,
+   "show": "Now, an automatic 3D scanning stand built from LEGO, called OpenScan-Bricked.",
+   "part": 3
+  },
+  {
+   "start": 41.901,
+   "end": 47.383,
+   "show": "An ESP32 presses your phone's shutter while the stand turns and tilts the object.",
+   "part": 3
+  },
+  {
+   "start": 48.433,
+   "end": 52.167,
+   "show": "In AI news, Google has released Gemini Transcribe 1.",
+   "part": 4
+  },
+  {
+   "start": 52.417,
+   "end": 57.046,
+   "show": "It can transcribe recordings up to eight hours long, in 93 languages.",
+   "part": 4
+  },
+  {
+   "start": 57.296,
+   "end": 60.368,
+   "show": "You can also give it up to 1,000 specialized terms.",
+   "part": 4
+  },
+  {
+   "start": 61.418,
+   "end": 63.935,
+   "show": "Last up, a robot story from Fujitsu.",
+   "part": 5
+  },
+  {
+   "start": 64.185,
+   "end": 68.665,
+   "show": "With Kozuchi Physical OS, multiple robots share roles and work together.",
+   "part": 5
+  },
+  {
+   "start": 68.915,
+   "end": 76.105,
+   "show": "The success rate for teamwork tasks reportedly rose from 81.3% to 98.3%.",
+   "part": 5
+  },
+  {
+   "start": 77.155,
+   "end": 84.344,
+   "show": "Our pick today is TinyPawn, a dedicated AI running on a tiny microcontroller.",
+   "part": 6
+  },
+  {
+   "start": 84.594,
+   "end": 87.41,
+   "show": "That's all from Mono Radio. Have a great day!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 8.961
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.961,
+   "end": 24.186
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.186,
+   "end": 36.701
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.701,
+   "end": 48.433
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 48.433,
+   "end": 61.418
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 61.418,
+   "end": 77.155
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.155,
+   "end": 89.46
+  }
+ ],
+ "made_at": "2026-12-14T06:12:52"
+}

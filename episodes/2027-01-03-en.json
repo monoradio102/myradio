@@ -1,0 +1,379 @@
+{
+ "title": "AI Partial Edits for 3D Models and Turning the A1 into a Pen Plotter",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Sunday morning, January third.",
+   "show": "Good morning, and welcome to Mono Radio. It's Sunday morning, January 3."
+  },
+  {
+   "say": "Today we have five stories on AI, three D, and electronics projects.",
+   "show": "Today we have five stories on AI, 3D, and electronics projects."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights are TRELLIS point three, and the A1 pen plotter conversion.",
+   "show": "Today's highlights: TRELLIS.3 and the A1 pen plotter conversion."
+  },
+  {
+   "say": "Partial edits for three D models and repurposing a printer, both sound exciting. That was Mono Radio, see you tomorrow.",
+   "show": "Partial 3D edits and repurposing a printer both sound exciting. That was Mono Radio, see you tomorrow."
+  }
+ ],
+ "news": [
+  {
+   "label": "TRELLIS.3 Announced",
+   "points": [
+    "3D generation model, 3.88B parameters",
+    "Regenerate parts and add fine detail",
+    "Inference code under MIT license"
+   ],
+   "details": [
+    "It accepts up to eight reference images plus text, and generates shapes up to 2048 cubed without going through a dedicated 3D VAE.",
+    "A research demo showed regenerating just a chosen part and adding fine details.",
+    "Inference code for shape generation has been released, but the trained weights are awaiting approval, and the full partial-editing implementation is not yet public."
+   ],
+   "lines": [
+    {
+     "say": "First up, Microsoft's three D model generation AI, TRELLIS point three.",
+     "show": "First up, Microsoft's 3D model generation AI, TRELLIS.3."
+    },
+    {
+     "say": "The fun part is that you can remake just the section you choose.",
+     "show": "The fun part is that you can remake just the section you choose."
+    },
+    {
+     "say": "It's still at the research release stage, though.",
+     "show": "It's still at the research release stage, though."
+    }
+   ],
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "link": {
+    "url": "https://aiweekly.co/alerts/microsoft-trellis3-ships-vae-free-3d-generator-with-mit-code",
+    "title": "Microsoft TRELLIS.3 ships VAE-free 3D generator with MIT code | AI Weekly",
+    "site": "AI Weekly",
+    "description": "The arXiv paper posted on December 30, 2026 gives Microsoft's new 3D model a plain name, TRELLIS.3, and two numbers: 3.88B trainable parameters, plus a…",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-30131-e18eca7d49.png",
+    "icon": "https://aiweekly.co/themes/custom/aiweekly/images/apple-touch-icon.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "title": "TRELLIS.3: A Unified 3D Generation Model for the Agent Era",
+    "site": "microsoft.github.io",
+    "description": "TRELLIS.3: A Unified, VAE-Free 3D Generation Model for the Agent Era.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "MatDuet Material Generation",
+   "points": [
+    "Generates materials from photos or text",
+    "LPIPS reduced by 9.3 to 26.1 percent",
+    "Photo input needs VideoNeuMat"
+   ],
+   "details": [
+    "Code has been released for a technique that creates procedural materials from photos or text.",
+    "That figure is the reduction in perceptual image error compared with the best previous method.",
+    "Using photos requires VideoNeuMat separately, and running the generation code in an isolated environment is recommended."
+   ],
+   "lines": [
+    {
+     "say": "Next is MatDuet, a technique that creates materials from photos.",
+     "show": "Next is MatDuet, a technique that creates materials from photos."
+    },
+    {
+     "say": "It turns things like wood grain and metal into Blender shaders you can edit afterward.",
+     "show": "It turns things like wood grain and metal into Blender shaders you can edit afterward."
+    },
+    {
+     "say": "The code has been released too.",
+     "show": "The code has been released too."
+    }
+   ],
+   "url": "https://arxiv.org/abs/2612.49288",
+   "link": {
+    "url": "https://arxiv.org/abs/2612.49288",
+    "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+    "site": "arXiv.org",
+    "description": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging p",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Turning the A1 into a Pen Plotter",
+   "points": [
+    "Pen holder and paper stand released",
+    "Converts text, SVG, and PDF to strokes",
+    "Only the standard-size A1 supported"
+   ],
+   "details": [
+    "Printed leaf springs provide pen pressure, and the holder fits pens from 7 to 18.5 millimeters in diameter.",
+    "Dedicated software converts text, SVG, and PDF into drawing strokes. STL and STEP files and instructions for AI agents are also available.",
+    "The improved version is untested, and for now only the standard-size A1 is supported."
+   ],
+   "lines": [
+    {
+     "say": "Now for a three D printer hack.",
+     "show": "Now for a 3D printer hack."
+    },
+    {
+     "say": "A kit has been released that turns the Bambu Lab A1 into a pen plotter.",
+     "show": "A kit has been released that turns the Bambu Lab A1 into a pen plotter."
+    },
+    {
+     "say": "You can make the pen holder with three D printing.",
+     "show": "You can make the pen holder with 3D printing."
+    }
+   ],
+   "url": "https://github.com/basicallysource/plotter-adapter#readme",
+   "link": {
+    "url": "https://github.com/basicallysource/plotter-adapter#readme",
+    "title": "GitHub - basicallysource/plotter-adapter: Turn your 3D printer into 2D printer",
+    "site": "GitHub",
+    "description": "Turn your 3D printer into 2D printer. Contribute to basicallysource/plotter-adapter development by creating an account on GitHub.",
+    "image": "https://repository-images.githubusercontent.com/1519956485/22da41c5-24fd-4afb-9172-fff08019d713",
+    "icon": null
+   }
+  },
+  {
+   "label": "NihiPerfCAD Released",
+   "points": [
+    "18 board types and 147 parts",
+    "Two-sided wiring, DRC, 3D preview",
+    "Exports KiCad, STL, and GLB"
+   ],
+   "details": [
+    "It includes popular boards from Akizuki Denshi.",
+    "It supports wiring on both sides, real-time DRC, and a 3D preview.",
+    "It can import and export KiCad netlists, and output life-size PDFs, STL and GLB files, and parts lists. It also has a CLI for AI automation."
+   ],
+   "lines": [
+    {
+     "say": "From the electronics side, here's NihiPerfCAD, a CAD tool made just for perfboards.",
+     "show": "From the electronics side, here's NihiPerfCAD, a CAD tool made just for perfboards."
+    },
+    {
+     "say": "You can check your wiring in three D, and it's under the MIT license.",
+     "show": "You can check your wiring in 3D, and it's under the MIT license."
+    },
+    {
+     "say": "It could help you catch mistakes before you pick up the soldering iron.",
+     "show": "It could help you catch mistakes before you pick up the soldering iron."
+    }
+   ],
+   "url": "https://github.com/nihinihikun/NihiPerfCAD#readme",
+   "link": {
+    "url": "https://github.com/nihinihikun/NihiPerfCAD#readme",
+    "title": "GitHub - nihinihikun/NihiPerfCAD: Cross-platform Rust Perfboard / Universal PCB Layout & Wiring CAD (KiCad-style workflow, 3D Viewer, 165 built-in libraries)",
+    "site": "GitHub",
+    "description": "Cross-platform Rust Perfboard / Universal PCB Layout & Wiring CAD (KiCad-style workflow, 3D Viewer, 165 built-in libraries) - nihinihikun/NihiPerfCAD",
+    "image": "https://repository-images.githubusercontent.com/1519140307/37878e91-813e-4a5c-97c6-da0c755f5990",
+    "icon": null
+   }
+  },
+  {
+   "label": "Arcee Neo-Flash",
+   "points": [
+    "Middle 24 layers run three times",
+    "Neo-Flash-Base, 426B total parameters",
+    "More inference compute, hard on consumer GPUs"
+   ],
+   "details": [
+    "Of its 48 layers, the middle 24 are run three times with the same weights, for an effective 96 layers.",
+    "Neo-Lite-Base, with 206B total parameters, has also been released, and Lite was pretrained on 65 trillion tokens.",
+    "The method adds computational depth without adding stored parameters, but the total parameter count makes it hard to run on a consumer GPU."
+   ],
+   "lines": [
+    {
+     "say": "Last up is Neo-Flash-Base from Arcee AI.",
+     "show": "Last up is Neo-Flash-Base from Arcee AI."
+    },
+    {
+     "say": "It's a new language model that reuses its middle layers three times to gain computational depth.",
+     "show": "It's a new language model that reuses its middle layers three times to gain computational depth."
+    },
+    {
+     "say": "Running it on a personal GPU looks pretty tough.",
+     "show": "Running it on a personal GPU looks pretty tough."
+    }
+   ],
+   "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+   "link": {
+    "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+    "title": "Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs",
+    "site": "Arcee AI",
+    "description": "Inside Arcee’s second-gen open base models: 13.2B looped activations, 65T training tokens, 512K context, and custom NVFP4/MXFP8 kernels on GB300 NVL72.",
+    "image": "https://cdn.sanity.io/images/qmhg7q8j/prod/c33ace8896119546f652c63c53b08a123d173c1c-2400x1080.png?rect=172,0,2057,1080&w=1200&h=630&q=80&auto=format",
+    "icon": "https://www.arcee.ai/apple-icon.png?apple-icon.2qxq6mvnubshs.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2027-01-03",
+ "lang": "en",
+ "seconds": 88.84,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.507,
+   "show": "Good morning, and welcome to Mono Radio. It's Sunday morning, January 3.",
+   "part": 0
+  },
+  {
+   "start": 5.757,
+   "end": 10.301,
+   "show": "Today we have five stories on AI, 3D, and electronics projects.",
+   "part": 0
+  },
+  {
+   "start": 11.351,
+   "end": 15.937,
+   "show": "First up, Microsoft's 3D model generation AI, TRELLIS.3.",
+   "part": 1
+  },
+  {
+   "start": 16.187,
+   "end": 19.579,
+   "show": "The fun part is that you can remake just the section you choose.",
+   "part": 1
+  },
+  {
+   "start": 19.829,
+   "end": 22.176,
+   "show": "It's still at the research release stage, though.",
+   "part": 1
+  },
+  {
+   "start": 23.226,
+   "end": 27.407,
+   "show": "Next is MatDuet, a technique that creates materials from photos.",
+   "part": 2
+  },
+  {
+   "start": 27.657,
+   "end": 32.777,
+   "show": "It turns things like wood grain and metal into Blender shaders you can edit afterward.",
+   "part": 2
+  },
+  {
+   "start": 33.027,
+   "end": 34.606,
+   "show": "The code has been released too.",
+   "part": 2
+  },
+  {
+   "start": 35.656,
+   "end": 37.448,
+   "show": "Now for a 3D printer hack.",
+   "part": 3
+  },
+  {
+   "start": 37.698,
+   "end": 42.071,
+   "show": "A kit has been released that turns the Bambu Lab A1 into a pen plotter.",
+   "part": 3
+  },
+  {
+   "start": 42.321,
+   "end": 44.689,
+   "show": "You can make the pen holder with 3D printing.",
+   "part": 3
+  },
+  {
+   "start": 45.739,
+   "end": 51.457,
+   "show": "From the electronics side, here's NihiPerfCAD, a CAD tool made just for perfboards.",
+   "part": 4
+  },
+  {
+   "start": 51.707,
+   "end": 55.824,
+   "show": "You can check your wiring in 3D, and it's under the MIT license.",
+   "part": 4
+  },
+  {
+   "start": 56.074,
+   "end": 59.679,
+   "show": "It could help you catch mistakes before you pick up the soldering iron.",
+   "part": 4
+  },
+  {
+   "start": 60.729,
+   "end": 63.588,
+   "show": "Last up is Neo-Flash-Base from Arcee AI.",
+   "part": 5
+  },
+  {
+   "start": 63.838,
+   "end": 70.174,
+   "show": "It's a new language model that reuses its middle layers three times to gain computational depth.",
+   "part": 5
+  },
+  {
+   "start": 70.424,
+   "end": 73.197,
+   "show": "Running it on a personal GPU looks pretty tough.",
+   "part": 5
+  },
+  {
+   "start": 74.247,
+   "end": 78.77,
+   "show": "Today's highlights: TRELLIS.3 and the A1 pen plotter conversion.",
+   "part": 6
+  },
+  {
+   "start": 79.02,
+   "end": 86.785,
+   "show": "Partial 3D edits and repurposing a printer both sound exciting. That was Mono Radio, see you tomorrow.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.351
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.351,
+   "end": 23.226
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.226,
+   "end": 35.656
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.656,
+   "end": 45.739
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 45.739,
+   "end": 60.729
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 60.729,
+   "end": 74.247
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 74.247,
+   "end": 88.835
+  }
+ ],
+ "made_at": "2027-01-03T06:13:23"
+}

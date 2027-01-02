@@ -1,0 +1,379 @@
+{
+ "title": "Voice AI and LCD to HDMI, Running It Yourself",
+ "opening": [
+  {
+   "say": "Good morning, this is Mono Radio. Here are your news headlines for Tuesday, December fifteenth.",
+   "show": "Good morning, this is Mono Radio. Here are your news headlines for Tuesday, December 15."
+  },
+  {
+   "say": "We have five stories today, so let's jump right in.",
+   "show": "We have 5 stories today, so let's jump right in."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights: voice conversation AI you can run yourself, and a tiny LCD on a big screen.",
+   "show": "Today's highlights: voice AI you can run yourself, and a tiny LCD on a big screen."
+  },
+  {
+   "say": "That was Mono Radio. See you tomorrow!",
+   "show": "That was Mono Radio. See you tomorrow!"
+  }
+ ],
+ "news": [
+  {
+   "label": "DeepSeek V4.1 Flash",
+   "points": [
+    "Parallel tool calls cut task time",
+    "OSWorld V2.1 score up to 83.3",
+    "Weights released, pricing unchanged"
+   ],
+   "details": [
+    "The new version uses parallel tool calling to finish complex tasks faster.",
+    "In the developer's evaluations, Terminal-Bench 4.1 rose from 39.2 to 61.1, and OSWorld V2.1 rose from 74.9 to 83.3.",
+    "The weights are also public, and the model name and pricing on the existing API stay the same."
+   ],
+   "lines": [
+    {
+     "say": "First, from China: a new version of DeepSeek.",
+     "show": "First, from China: a new version of DeepSeek."
+    },
+    {
+     "say": "Calling tools in parallel makes it stronger at computer operation and long tasks.",
+     "show": "Calling tools in parallel makes it stronger at computer use and long tasks."
+    },
+    {
+     "say": "The weights are public too, and pricing stays the same.",
+     "show": "The weights are public too, and pricing stays the same."
+    }
+   ],
+   "url": "https://api-docs.deepseek.com/news/news261214/",
+   "link": {
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | DeepSeek API Docs",
+    "site": "api-docs.deepseek.com",
+    "description": "🚀 DeepSeek-V4.1-Flash-1214 is here!",
+    "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Fish Audio Releases Voice AI",
+   "points": [
+    "Tells backchannels from interruptions",
+    "Turn-taking checked every 320 ms",
+    "Evaluated in 10 languages incl. Japanese"
+   ],
+   "details": [
+    "It generates replies and tool calls straight from speech without transcription, and tells backchannels from real interruptions.",
+    "The release includes a voice reasoning model with 35B total and 3B active parameters, plus an ATD model that judges turn-taking every 320 ms.",
+    "ATD was evaluated in 10 languages including Japanese, and the cloud version offers a WebSocket API compatible with OpenAI Realtime."
+   ],
+   "lines": [
+    {
+     "say": "Next, voice AI. Fish Audio has released its model weights.",
+     "show": "Next, voice AI. Fish Audio has released its model weights."
+    },
+    {
+     "say": "The fun part is that it can tell a quick nod of agreement from a real interruption.",
+     "show": "The fun part is that it can tell a quick \"uh-huh\" from a real interruption."
+    },
+    {
+     "say": "It has been evaluated in ten languages, including Japanese.",
+     "show": "It has been evaluated in 10 languages, including Japanese."
+    }
+   ],
+   "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+   "link": {
+    "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+    "title": "Fish Audio Open-Sources Realtime1-Mini: Full-Duplex Voice Agent",
+    "site": "fish.audio",
+    "description": "Building a real-time voice agent that holds up on a live phone call comes down to two things working in lockstep: hearing what the caller actually said—names, a",
+    "image": "https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69",
+    "icon": "https://fish.audio/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "Substance 3D Designer 16.1",
+   "points": [
+    "Export to MaterialX",
+    "Import Illustrator ai files",
+    "Refreshed node graph look"
+   ],
+   "details": [
+    "You can now export MaterialX mtlx files along with a full set of textures.",
+    "Illustrator ai files can be imported as image resources, and changes to the source file are picked up automatically.",
+    "The node graph's look and search have been refreshed too."
+   ],
+   "lines": [
+    {
+     "say": "Up next, 3D creation: an update to Substance three D Designer.",
+     "show": "Up next, 3D creation: an update to Substance 3D Designer."
+    },
+    {
+     "say": "It adds Material X export and Illustrator integration.",
+     "show": "It adds MaterialX export and Illustrator integration."
+    },
+    {
+     "say": "Sounds like materials will be easier to reuse.",
+     "show": "Sounds like materials will be easier to reuse."
+    }
+   ],
+   "url": "https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/release-notes/version-16-1",
+   "link": {
+    "url": "https://community.adobe.com/announcements-48/substance-3d-designer-16-1-is-here-with-a-refreshed-graph-and-illustrator-import-1659636",
+    "title": "Substance 3D Designer 16.1 is here, with a refreshed graph and Illustrator import | Community",
+    "site": "community.adobe.com",
+    "description": "We’ve just released Substance 3D Designer 16.1! This brings a refreshed, more colorful graph, along with changes that make it easier to read and follow, as well as native support for Illustrator files",
+    "image": "https://uploads-us-west-2.insided.com/adobedme-en/attachment/1440x640/d0b4e175-a983-4fc2-8d93-b636a91d1c02_thumb.png",
+    "icon": null,
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/release-notes/version-16-1",
+    "title": "Version 16.1 | Adobe Substance 3D Designer",
+    "site": "experienceleague.adobe.com",
+    "description": "Review release notes for Substance 3D Designer version 16.1 to learn about new features, improvements, and bug fixes.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "VirtualLcd HDMI",
+   "points": [
+    "Turns SPI LCDs into HDMI output",
+    "Supports ST7789 and ILI9341",
+    "Code released under GPL-3.0"
+   ],
+   "details": [
+    "An RP2350 emulates an SPI LCD controller and outputs video over HDMI without changing the firmware.",
+    "It supports 60 Hz output at 640 by 480 or 720 by 480, with scaling and rotation.",
+    "HDMI or DVI output hardware is required, and input screens up to 320 by 480 are supported."
+   ],
+   "lines": [
+    {
+     "say": "From the maker world: a way to show a tiny E S P thirty-two LCD on an H D M I display.",
+     "show": "From the maker world: a way to show a tiny ESP32 LCD on an HDMI display."
+    },
+    {
+     "say": "An R P twenty-three fifty pretends to be the LCD, so your original program stays exactly as it is.",
+     "show": "An RP2350 pretends to be the LCD, so your original program stays as it is."
+    },
+    {
+     "say": "Handy for exhibits and video recording, isn't it?",
+     "show": "Handy for exhibits and video recording, isn't it?"
+    }
+   ],
+   "url": "https://github.com/TomaszOp/VirtualLCDhdmi#what-it-does",
+   "link": {
+    "url": "https://github.com/TomaszOp/VirtualLCDhdmi#what-it-does",
+    "title": "GitHub - TomaszOp/VirtualLCDhdmi: VirtualLcd HDMI turns an RP2350 board into a virtual SPI display. Connect it to the LCD pins of any microcontroller (ESP32, ST",
+    "site": "GitHub",
+    "description": "VirtualLcd HDMI turns an RP2350 board into a virtual SPI display. Connect it to the LCD pins of any microcontroller (ESP32, STM32, RP2040, …) and the picture that the program draws on its \"LCD...",
+    "image": "https://opengraph.githubassets.com/0aadbd85bcff3c25a273c70a10dfbab99f6352995316c61c284836ff7c9cc0ce/TomaszOp/VirtualLCDhdmi",
+    "icon": null
+   }
+  },
+  {
+   "label": "EOS HELIOR on Sale in Japan",
+   "points": [
+    "Build volume 700 x 380 x 580 mm",
+    "Post-processing cut by up to 80%",
+    "On show at TCT Japan"
+   ],
+   "details": [
+    "It is a large SLS resin 3D printer with three 70 W CO2 lasers.",
+    "The recoater roller's rotation and travel speed can be adjusted separately, and the maker says this cuts post-processing effort by up to 80 percent.",
+    "Build samples are planned for display at TCT Japan, December 16 to 18."
+   ],
+   "lines": [
+    {
+     "say": "Finally, an industrial 3D printer: the E O S Helior is now on sale in Japan.",
+     "show": "Finally, an industrial 3D printer: the EOS HELIOR is now on sale in Japan."
+    },
+    {
+     "say": "The maker says its large build area helps cut down on post-processing work.",
+     "show": "The maker says its large build area helps cut down on post-processing work."
+    },
+    {
+     "say": "It's planned for display at T C T Japan starting December sixteenth.",
+     "show": "It's planned for display at TCT Japan starting December 16."
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000022.000103715.html",
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000022.000103715.html",
+    "title": "新型樹脂3Dプリンター「EOS HELIOR」の国内販売を開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社NTTデータザムテクノロジーズのプレスリリース（2026年12月14日 13時00分）新型樹脂3Dプリンター「EOS HELIOR」の国内販売を開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/103715/22/103715-22-ee75241351f3afbde508bf0de233ef2e-600x400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-15",
+ "lang": "en",
+ "seconds": 93.76,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.253,
+   "show": "Good morning, this is Mono Radio. Here are your news headlines for Tuesday, December 15.",
+   "part": 0
+  },
+  {
+   "start": 6.503,
+   "end": 9.447,
+   "show": "We have 5 stories today, so let's jump right in.",
+   "part": 0
+  },
+  {
+   "start": 10.497,
+   "end": 13.313,
+   "show": "First, from China: a new version of DeepSeek.",
+   "part": 1
+  },
+  {
+   "start": 13.563,
+   "end": 18.555,
+   "show": "Calling tools in parallel makes it stronger at computer use and long tasks.",
+   "part": 1
+  },
+  {
+   "start": 18.805,
+   "end": 21.835,
+   "show": "The weights are public too, and pricing stays the same.",
+   "part": 1
+  },
+  {
+   "start": 22.885,
+   "end": 26.853,
+   "show": "Next, voice AI. Fish Audio has released its model weights.",
+   "part": 2
+  },
+  {
+   "start": 27.103,
+   "end": 31.519,
+   "show": "The fun part is that it can tell a quick \"uh-huh\" from a real interruption.",
+   "part": 2
+  },
+  {
+   "start": 31.769,
+   "end": 35.502,
+   "show": "It has been evaluated in 10 languages, including Japanese.",
+   "part": 2
+  },
+  {
+   "start": 36.552,
+   "end": 40.883,
+   "show": "Up next, 3D creation: an update to Substance 3D Designer.",
+   "part": 3
+  },
+  {
+   "start": 41.133,
+   "end": 44.717,
+   "show": "It adds MaterialX export and Illustrator integration.",
+   "part": 3
+  },
+  {
+   "start": 44.967,
+   "end": 47.719,
+   "show": "Sounds like materials will be easier to reuse.",
+   "part": 3
+  },
+  {
+   "start": 48.769,
+   "end": 55.339,
+   "show": "From the maker world: a way to show a tiny ESP32 LCD on an HDMI display.",
+   "part": 4
+  },
+  {
+   "start": 55.589,
+   "end": 62.629,
+   "show": "An RP2350 pretends to be the LCD, so your original program stays as it is.",
+   "part": 4
+  },
+  {
+   "start": 62.879,
+   "end": 65.781,
+   "show": "Handy for exhibits and video recording, isn't it?",
+   "part": 4
+  },
+  {
+   "start": 66.831,
+   "end": 72.42,
+   "show": "Finally, an industrial 3D printer: the EOS HELIOR is now on sale in Japan.",
+   "part": 5
+  },
+  {
+   "start": 72.67,
+   "end": 77.214,
+   "show": "The maker says its large build area helps cut down on post-processing work.",
+   "part": 5
+  },
+  {
+   "start": 77.464,
+   "end": 81.688,
+   "show": "It's planned for display at TCT Japan starting December 16.",
+   "part": 5
+  },
+  {
+   "start": 82.738,
+   "end": 89.074,
+   "show": "Today's highlights: voice AI you can run yourself, and a tiny LCD on a big screen.",
+   "part": 6
+  },
+  {
+   "start": 89.324,
+   "end": 91.713,
+   "show": "That was Mono Radio. See you tomorrow!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.497
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.497,
+   "end": 22.885
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 22.885,
+   "end": 36.552
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.552,
+   "end": 48.769
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 48.769,
+   "end": 66.831
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 66.831,
+   "end": 82.738
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 82.738,
+   "end": 93.763
+  }
+ ],
+ "made_at": "2026-12-15T06:12:54"
+}

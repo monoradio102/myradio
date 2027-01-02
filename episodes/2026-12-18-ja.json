@@ -1,0 +1,384 @@
+{
+ "title": "ブレンダーの物理演算が最大21.9倍速に",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。12月18日、金曜日の朝になりました。",
+   "show": "おはようございます、ものラジオです。12月18日、金曜日の朝になりました。"
+  },
+  {
+   "say": "今日は五本のニュースをお届けします。",
+   "show": "今日は5本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Mistral 5 公開モデル",
+   "points": [
+    "MoE 2種のプレビュー公開",
+    "低価格なAPI料金",
+    "NanoはGPU 1基で動作可"
+   ],
+   "url": "https://mistral.ai/fr/news/mistral-5/",
+   "lines": [
+    {
+     "say": "まずはミストラルエーアイの新モデル、ミストラルファイブのナノとフラッシュです。",
+     "show": "まずはMistral AIの新モデル、Mistral 5のNanoとFlashです。"
+    },
+    {
+     "say": "重みが公開されていて、料金もぐっと安いのが魅力ですね。",
+     "show": "重みが公開されていて、料金もぐっと安いのが魅力ですね。"
+    },
+    {
+     "say": "ナノはジーピーユー一基で動かせる構成もあるそうです。",
+     "show": "NanoはGPU一基で動かせる構成もあるそうです。"
+    }
+   ],
+   "details": [
+    "Nanoは総95B・活性7B、Flashは総422B・活性24Bです。",
+    "100万トークン当たり、Nanoは入力0.105ドル・出力0.30ドル、Flashは入力0.21ドル・出力0.60ドルです。",
+    "開発元によると、Hopper世代のGPU 1基で動作する構成が可能です。"
+   ],
+   "link": {
+    "url": "https://mistral.ai/fr/news/mistral-5/",
+    "title": "Mistral 5 | Mistral",
+    "site": "Mistral",
+    "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+    "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+    "icon": null
+   }
+  },
+  {
+   "label": "Physika 物理エンジン",
+   "points": [
+    "剛体シミュレーション最大21.9倍",
+    "ドミノ14万個が49分→2分",
+    "Blender 4.5以降に対応"
+   ],
+   "url": "https://github.com/voyager-so/physika#benchmarks",
+   "lines": [
+    {
+     "say": "続いてはブレンダーの話題です。",
+     "show": "続いてはBlenderの話題です。"
+    },
+    {
+     "say": "フィジカという物理エンジンで、剛体シミュレーションが最大で二十一点九倍も速くなりました。",
+     "show": "Physikaという物理エンジンで、剛体シミュレーションが最大で21.9倍も速くなりました。"
+    },
+    {
+     "say": "ドミノ倒しのベイクが数分で終わるのは驚きです。",
+     "show": "ドミノ倒しのベイクが数分で終わるのは驚きです。"
+    }
+   ],
+   "details": [
+    "8つの比較シーンで2.4〜21.9倍高速でした。公表値は開発者の測定です。",
+    "14万5,408個のドミノのベイクが49分4秒から2分14秒に短縮されました。",
+    "Python APIとCLIにも対応し、AIエージェントによるシーン構築・ベイク・修正を支援します。"
+   ],
+   "link": {
+    "url": "https://github.com/voyager-so/physika#benchmarks",
+    "title": "GitHub - voyager-so/physika: Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender ba",
+    "site": "GitHub",
+    "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake - voyager-so/physika",
+    "image": "https://opengraph.githubassets.com/ec4faa45db59ba8c3f486a6a44ab15b2848f094f76dc827baf528a6742dc68e2/voyager-so/physika",
+    "icon": null
+   }
+  },
+  {
+   "label": "Syntiant NDP130",
+   "points": [
+    "3.8mm角の常時動作チップ",
+    "15 GOPS・RAM 3MB",
+    "2027年Q3に量産予定"
+   ],
+   "url": "https://www.syntiant.com/press-release/syntiant-introduces-ndp130-neural-decision-processor-for-always-on-audio-ai-in-battery-constrained-devices/",
+   "lines": [
+    {
+     "say": "次は、シンティアントのエヌディーピー百三十という音声チップです。",
+     "show": "次は、SyntiantのNDP130という音声チップです。"
+    },
+    {
+     "say": "三点八ミリ角の小ささで、常に音を聞き続けてくれます。",
+     "show": "3.8mm角の小ささで、常に音を聞き続けてくれます。"
+    },
+    {
+     "say": "ウェイクワードの検出などを省電力で続けられるのがうれしいところです。",
+     "show": "ウェイクワードの検出などを省電力で続けられるのがうれしいところです。"
+    }
+   ],
+   "details": [
+    "ニューラル演算器、音声DSP、低遅延処理回路を1チップに統合しています。",
+    "最大300万個の8ビットパラメータに対応し、最大14系統の音声入力を備えます。",
+    "2027年第2四半期にサンプル出荷、第3四半期に量産の予定です。汎用LLM向けではありません。"
+   ],
+   "link": {
+    "url": "https://audioxpress.com/news/syntiant-introduces-ndp130-neural-decision-processor-for-always-on-audio-ai-in-battery-constrained-devices",
+    "title": "Syntiant Introduces NDP130 Neural Decision Processor for Always-On Audio AI in Battery-Constrained Devices",
+    "site": "audioXpress",
+    "description": "Syntiant introduced the NDP130 Neural Decision Processor, a new architecture that combines the Syntiant Core 3 neural engine, a Cadence Tensilica HiFi 5s DSP and a programmable low-latency processor o",
+    "image": "https://cdn.xingosoftware.com/audioxpress/images/fetch/dpr_1/https%3A%2F%2Faudioxpress.com%2Fassets%2Fupload%2Fimages%2F1%2F20261215201910_Syntiant-NDP130-NeuralDecisionProcessor-TWeb.jpg",
+    "icon": "https://audioxpress.com/apple-touch-icon-144x144-precomposed.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.syntiant.com/press-release/syntiant-introduces-ndp130-neural-decision-processor-for-always-on-audio-ai-in-battery-constrained-devices/",
+    "error": "RemoteDisconnected"
+   }
+  },
+  {
+   "label": "貼って測る硬さセンサー",
+   "points": [
+    "1cm角・厚さ1.4mm",
+    "対象をつまんで硬さを推定",
+    "トマトの熟成を5日間記録"
+   ],
+   "url": "https://www.rcast.u-tokyo.ac.jp/ja/news/release/20261216.html",
+   "lines": [
+    {
+     "say": "そして東京大学から、一センチ角のやわらかいセンサーです。",
+     "show": "そして東京大学から、1cm角のやわらかいセンサーです。"
+    },
+    {
+     "say": "貼りつけた対象を自分でつまんで、硬さまで測ってしまいます。",
+     "show": "貼りつけた対象を自分でつまんで、硬さまで測ってしまいます。"
+    },
+    {
+     "say": "トマトの熟成の変化まで記録できたそうです。",
+     "show": "トマトの熟成の変化まで記録できたそうです。"
+    }
+   ],
+   "details": [
+    "形状記憶合金のアクチュエーターと液体金属のひずみセンサーをシリコーンゴムに一体化しています。",
+    "対象を変形させたときの抵抗変化から硬さを推定します。約6Vで動作します。",
+    "皮膚に12時間装着した測定にも成功しました。"
+   ],
+   "link": {
+    "url": "https://www.rcast.u-tokyo.ac.jp/ja/news/release/20261216.html",
+    "title": "貼るだけで『つまんで』硬さを測るウェアラブル・ソフトロボットセンサ―肌・筋肉から食品まで、硬さの変化を連続モニタリング― | 東京大学 先端科学技術研究センター",
+    "site": "東京大学 先端科学技術研究センター",
+    "description": null,
+    "image": "https://www.rcast.u-tokyo.ac.jp/content/000028161.jpg",
+    "icon": "https://www.rcast.u-tokyo.ac.jp/content/000017986.png"
+   }
+  },
+  {
+   "label": "Pagaro 自作キーボード",
+   "points": [
+    "36キー+AMOLED+トラックボール",
+    "ボール操作でマウス層に切替",
+    "STEP・STL・DXFで配布"
+   ],
+   "url": "https://t-ogura.github.io/pagaro-buildguide/",
+   "lines": [
+    {
+     "say": "最後は、自作キーボードのパガロです。",
+     "show": "最後は、自作キーボードのPagaroです。"
+    },
+    {
+     "say": "小さな画面とトラックボールまで載っていて、見ているだけでワクワクします。",
+     "show": "小さな画面とトラックボールまで載っていて、見ているだけでワクワクします。"
+    },
+    {
+     "say": "スリーディープリントの部品データも配られています。",
+     "show": "3Dプリントの部品データも配られています。"
+    }
+   ],
+   "details": [
+    "RP2350Bベースで、2基のエンコーダーと2.1インチAMOLEDを搭載しています。",
+    "画面でLEDや感度を設定できます。",
+    "設計データは非商用ライセンスで、基板設計は非公開、頒布時期・価格も未定です。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/make/pagaro-36-key-keyboard-amoled-trackball/",
+    "title": "画面とトラックボール付き・36キーの自作キーボード「Pagaro」 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "2.1インチのAMOLEDタッチ画面とトラックボールを36キーのキーボードに組み込んだ「Pagaro」を、Tadashi Ogura氏が設計し、組み立てガイドと3Dプリント部品のデータ、ファームウェアをGitHubで公開した。マイコンはPGA2350で、Vialに対応する。基板の頒布の時期と価格はガイドに記載がない。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-156.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://t-ogura.github.io/pagaro-buildguide/",
+    "title": "Pagaro — Build guide",
+    "site": "t-ogura.github.io",
+    "description": "Pagaro（Agar Mini ケース用、画面とトラックボール付きキーボード）の組み立てガイド。",
+    "image": null,
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、フィジカとエヌディーピー百三十です。",
+   "show": "今日の注目は、PhysikaとNDP130です。"
+  },
+  {
+   "say": "どちらも実際に動く事例なのが心強いですね。それでは、ものラジオでした。",
+   "show": "どちらも実際に動く事例なのが心強いですね。それでは、ものラジオでした。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-18",
+ "lang": "ja",
+ "seconds": 86.97,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.645,
+   "show": "おはようございます、ものラジオです。12月18日、金曜日の朝になりました。",
+   "part": 0
+  },
+  {
+   "start": 6.895,
+   "end": 9.074,
+   "show": "今日は5本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.124,
+   "end": 14.613,
+   "show": "まずはMistral AIの新モデル、Mistral 5のNanoとFlashです。",
+   "part": 1
+  },
+  {
+   "start": 14.863,
+   "end": 19.259,
+   "show": "重みが公開されていて、料金もぐっと安いのが魅力ですね。",
+   "part": 1
+  },
+  {
+   "start": 19.509,
+   "end": 22.884,
+   "show": "NanoはGPU一基で動かせる構成もあるそうです。",
+   "part": 1
+  },
+  {
+   "start": 23.934,
+   "end": 25.799,
+   "show": "続いてはBlenderの話題です。",
+   "part": 2
+  },
+  {
+   "start": 26.049,
+   "end": 32.024,
+   "show": "Physikaという物理エンジンで、剛体シミュレーションが最大で21.9倍も速くなりました。",
+   "part": 2
+  },
+  {
+   "start": 32.274,
+   "end": 35.381,
+   "show": "ドミノ倒しのベイクが数分で終わるのは驚きです。",
+   "part": 2
+  },
+  {
+   "start": 36.431,
+   "end": 40.792,
+   "show": "次は、SyntiantのNDP130という音声チップです。",
+   "part": 3
+  },
+  {
+   "start": 41.042,
+   "end": 45.345,
+   "show": "3.8mm角の小ささで、常に音を聞き続けてくれます。",
+   "part": 3
+  },
+  {
+   "start": 45.595,
+   "end": 50.339,
+   "show": "ウェイクワードの検出などを省電力で続けられるのがうれしいところです。",
+   "part": 3
+  },
+  {
+   "start": 51.389,
+   "end": 55.565,
+   "show": "そして東京大学から、1cm角のやわらかいセンサーです。",
+   "part": 4
+  },
+  {
+   "start": 55.815,
+   "end": 59.967,
+   "show": "貼りつけた対象を自分でつまんで、硬さまで測ってしまいます。",
+   "part": 4
+  },
+  {
+   "start": 60.217,
+   "end": 63.127,
+   "show": "トマトの熟成の変化まで記録できたそうです。",
+   "part": 4
+  },
+  {
+   "start": 64.177,
+   "end": 66.774,
+   "show": "最後は、自作キーボードのPagaroです。",
+   "part": 5
+  },
+  {
+   "start": 67.024,
+   "end": 71.606,
+   "show": "小さな画面とトラックボールまで載っていて、見ているだけでワクワクします。",
+   "part": 5
+  },
+  {
+   "start": 71.856,
+   "end": 74.766,
+   "show": "3Dプリントの部品データも配られています。",
+   "part": 5
+  },
+  {
+   "start": 75.816,
+   "end": 79.33,
+   "show": "今日の注目は、PhysikaとNDP130です。",
+   "part": 6
+  },
+  {
+   "start": 79.58,
+   "end": 84.917,
+   "show": "どちらも実際に動く事例なのが心強いですね。それでは、ものラジオでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.124
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.124,
+   "end": 23.934
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.934,
+   "end": 36.431
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.431,
+   "end": 51.389
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 51.389,
+   "end": 64.177
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 64.177,
+   "end": 75.816
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.816,
+   "end": 86.967
+  }
+ ],
+ "made_at": "2026-12-18T06:12:39"
+}

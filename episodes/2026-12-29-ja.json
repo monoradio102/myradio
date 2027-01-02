@@ -1,0 +1,329 @@
+{
+ "title": "194パラメータで描く雲とボイスキューブ",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十九日、火曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月29日、火曜日の朝のニュースです。"
+  },
+  {
+   "say": "今日はエーアイと三ディーまわりから、五本をお届けします。",
+   "show": "今日はAIと3Dまわりから、5本をお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Ling-3.3-flash公開",
+   "points": [
+    "総560B・活性25BのMoE",
+    "MITライセンスで公開",
+    "個人向けGPUでは難しい"
+   ],
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "lines": [
+    {
+     "say": "まずは中国のアントグループから。リング三・三フラッシュが、エムアイティーライセンスで公開されました。",
+     "show": "まずは中国のAnt Groupから。Ling-3.3-flashが、MITライセンスで公開されました。"
+    },
+    {
+     "say": "百万トークンの長い文脈に対応した、商用で使える大きなモデルです。",
+     "show": "100万トークンの長い文脈に対応した、商用で使える大きなモデルです。"
+    }
+   ],
+   "details": [
+    "テキスト・画像・動画入力と100万トークンの文脈長に対応します。",
+    "SGLangとvLLMの実行手順も公開されています。",
+    "公式の実行例はH200など8基またはGB300など4基です。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "title": "inclusionAI/Ling-3.3-flash · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Image-Text-to-Text model with 564B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "194パラメータの雲描画",
+   "points": [
+    "光の初回散乱は物理計算",
+    "追加負荷は約2.2%",
+    "コードもMITで公開"
+   ],
+   "url": "https://kylemcdonald.github.io/neural-clouds/process/",
+   "lines": [
+    {
+     "say": "続いては、雲の光をたった百九十四パラメータで描く実験です。",
+     "show": "続いては、雲の光をたった194パラメータで描く実験です。"
+    },
+    {
+     "say": "小さなニューラルネットを、シェーダーみたいに使うのが面白いんです。",
+     "show": "小さなニューラルネットを、シェーダーみたいに使うのが面白いんです。"
+    }
+   ],
+   "details": [
+    "多重散乱は194パラメータのニューラルネットワークで近似します。",
+    "RTX 5090での特定場面の測定結果です。",
+    "Kyle McDonald氏がWebGL 2で雲を描く実験として公開しました。"
+   ],
+   "link": {
+    "url": "https://tympanus.net/codrops/discover/neural-clouds/",
+    "title": "Neural Clouds: A WebGL demo of clouds with shadows lit by a tiny neural network | Codrops",
+    "site": "Codrops",
+    "description": "A WebGL demo of clouds with shadows lit by a tiny neural network. Neural Clouds is a WebGL demo that flies through cumulus clouds over the sea, with their …",
+    "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/neural-clouds-cover.jpg",
+    "icon": "https://tympanus.net/codrops/wp-content/themes/codropstheme03/favicons/apple-touch-icon.png?x51231",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://kylemcdonald.github.io/neural-clouds/process/",
+    "title": "Lighting clouds with a tiny network · Neural Clouds",
+    "site": "kylemcdonald.github.io",
+    "description": "How 194 learned values bring light into the shadows of a cloud, from tracing paths offline to rendering a moving sunset in WebGL 2.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "Simple Bevel 1.3.0",
+   "points": [
+    "ベベルをノーマルマップに",
+    "メッシュ形状は変えない",
+    "Blender 3.6〜5.3で確認"
+   ],
+   "url": "https://github.com/IuriiKruglov/SimpleBevel/releases/tag/v1.3.0",
+   "lines": [
+    {
+     "say": "次はブレンダーのアドオン、シンプルベベルの新版です。",
+     "show": "次はBlenderのアドオン、Simple Bevelの新版です。"
+    },
+    {
+     "say": "ポリゴンを増やさずに、角の丸みをノーマルマップに焼き込めます。",
+     "show": "ポリゴンを増やさずに、角の丸みをノーマルマップに焼き込めます。"
+    }
+   ],
+   "details": [
+    "シェーダーで表現したベベルを焼き込み、マテリアルごとに16bit TIFFで保存できます。",
+    "エッジのハイライトだけを作るので、3Dプリント用の面取りには使えません。",
+    "macOSとGPUベイクは開発元が未検証です。"
+   ],
+   "link": {
+    "url": "https://github.com/IuriiKruglov/SimpleBevel/releases/tag/v1.3.0",
+    "title": "Release Simple Bevel 1.3.0 · IuriiKruglov/SimpleBevel",
+    "site": "GitHub",
+    "description": "New: Bake Normals\nSimple Bevel adds bevels by shader. Now it can bake them, too. Set Width and Height in the new Bake section and press Bake Normals:\n\nEach material of the objects in Bevel Mode get...",
+    "image": "https://opengraph.githubassets.com/91316477ca1f6ceb0956664ba3299e349929fff8b30bd27119d0397e8384f3ae/IuriiKruglov/SimpleBevel/releases/tag/v1.3.0",
+    "icon": null
+   }
+  },
+  {
+   "label": "3D CAD「JKCAD」公開",
+   "points": [
+    "HTML1つで動く無料CAD",
+    "STL・3MF出力に対応",
+    "データは外部に送信せず"
+   ],
+   "url": "https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/",
+   "lines": [
+    {
+     "say": "日本からは、中学校の先生が作った三ディーキャド、ジェイケーキャドです。",
+     "show": "日本からは、中学校の先生が作った3D CAD、JKCADです。"
+    },
+    {
+     "say": "エイチティーエムエルファイル一つで動いて、インストールもログインもいりません。",
+     "show": "HTMLファイル一つで動いて、インストールもログインもいりません。"
+    }
+   ],
+   "details": [
+    "インストールもログインも不要で、WebGL 2対応のブラウザで動きます。",
+    "穴あけ・面取り・角の丸めもできます。",
+    "HTMLを保存すればオフラインでも設計できます。"
+   ],
+   "link": {
+    "url": "https://fabscene.com/new/make/jkcad-junior-high-3d-cad-single-html/",
+    "title": "中学校の教員が授業用3D CAD「JKCAD」を公開、HTMLファイルで動作 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "中学校の授業向けの3D CAD「JKCAD」を、GitHubで無料で公開している。作者は茨城県の公立中学校の技術科の教員、川俣純氏だ。本体はHTMLファイル1つだ。ログインも必要ない。STLや3MFでの書き出しにも対応する。2026年12月24日の中央教育審議会の答申は、授業の例に3D CADを挙げた。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-263.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "ESP32-S3のVoice Cube",
+   "points": [
+    "音声・人感・赤外線を統合",
+    "音声処理はHome Assistant",
+    "KiCad・OpenSCADも公開"
+   ],
+   "url": "https://www.it-admins.com/lab-projects/voice-cube/",
+   "lines": [
+    {
+     "say": "最後は、イーエスピーサーティーツーエススリーで作るボイスキューブです。",
+     "show": "最後は、ESP32-S3で作るVoice Cubeです。"
+    },
+    {
+     "say": "音声とセンサーと赤外線リモコンが、一つの三ディープリントの筐体にまとまっています。",
+     "show": "音声とセンサーと赤外線リモコンが、一つの3Dプリントの筐体にまとまっています。"
+    }
+   ],
+   "details": [
+    "温湿度・照度センサー、オプションのmmWave人感センサー、赤外線と433MHz無線を搭載します。",
+    "ウェイクワードは端末側で検出し、音声処理はローカルのサーバーが担います。",
+    "KiCad基板、OpenSCAD筐体、ESPHomeファームウェアが公開されています。"
+   ],
+   "link": {
+    "url": "https://www.it-admins.com/lab-projects/voice-cube/",
+    "title": "Voice Cube - IT-Admins",
+    "site": "IT-Admins",
+    "description": "Voice Cube: a complete Home Assistant room node in a 3D-printed cube. Local voice, LED ring, climate and light sensors, presence, IR and 433 MHz. Open source hardware.",
+    "image": "https://www.it-admins.com/wp-content/uploads/2026/12/voice-cube-red-1.jpg",
+    "icon": "https://www.it-admins.com/wp-content/uploads/2026/12/it-admins-icon-transparent-200x200.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ニューラルクラウズとボイスキューブ、発想の面白さが光っていました。",
+   "show": "今日の注目は、Neural CloudsとVoice Cube、発想の面白さが光っていました。"
+  },
+  {
+   "say": "それでは、また明日の朝にお会いしましょう。",
+   "show": "それでは、また明日の朝にお会いしましょう。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-29",
+ "lang": "ja",
+ "seconds": 76.26,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.529,
+   "show": "おはようございます、ものラジオです。12月29日、火曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 6.779,
+   "end": 10.281,
+   "show": "今日はAIと3Dまわりから、5本をお届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.331,
+   "end": 18.003,
+   "show": "まずは中国のAnt Groupから。Ling-3.3-flashが、MITライセンスで公開されました。",
+   "part": 1
+  },
+  {
+   "start": 18.253,
+   "end": 23.392,
+   "show": "100万トークンの長い文脈に対応した、商用で使える大きなモデルです。",
+   "part": 1
+  },
+  {
+   "start": 24.442,
+   "end": 29.291,
+   "show": "続いては、雲の光をたった194パラメータで描く実験です。",
+   "part": 2
+  },
+  {
+   "start": 29.541,
+   "end": 33.612,
+   "show": "小さなニューラルネットを、シェーダーみたいに使うのが面白いんです。",
+   "part": 2
+  },
+  {
+   "start": 34.662,
+   "end": 38.083,
+   "show": "次はBlenderのアドオン、Simple Bevelの新版です。",
+   "part": 3
+  },
+  {
+   "start": 38.333,
+   "end": 42.601,
+   "show": "ポリゴンを増やさずに、角の丸みをノーマルマップに焼き込めます。",
+   "part": 3
+  },
+  {
+   "start": 43.651,
+   "end": 48.477,
+   "show": "日本からは、中学校の先生が作った3D CAD、JKCADです。",
+   "part": 4
+  },
+  {
+   "start": 48.727,
+   "end": 53.402,
+   "show": "HTMLファイル一つで動いて、インストールもログインもいりません。",
+   "part": 4
+  },
+  {
+   "start": 54.452,
+   "end": 58.453,
+   "show": "最後は、ESP32-S3で作るVoice Cubeです。",
+   "part": 5
+  },
+  {
+   "start": 58.703,
+   "end": 64.458,
+   "show": "音声とセンサーと赤外線リモコンが、一つの3Dプリントの筐体にまとまっています。",
+   "part": 5
+  },
+  {
+   "start": 65.508,
+   "end": 71.239,
+   "show": "今日の注目は、Neural CloudsとVoice Cube、発想の面白さが光っていました。",
+   "part": 6
+  },
+  {
+   "start": 71.489,
+   "end": 74.213,
+   "show": "それでは、また明日の朝にお会いしましょう。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.331
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.331,
+   "end": 24.442
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.442,
+   "end": 34.662
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 34.662,
+   "end": 43.651
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 43.651,
+   "end": 54.452
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 54.452,
+   "end": 65.508
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 65.508,
+   "end": 76.263
+  }
+ ],
+ "made_at": "2026-12-29T06:32:17"
+}

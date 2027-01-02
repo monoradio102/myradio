@@ -1,0 +1,336 @@
+{
+ "title": "Metal 3D Printing Now Comes in Nine Anodized Colors",
+ "opening": [
+  {
+   "say": "Good morning, this is Mono Radio. It's Sunday morning, December twentieth.",
+   "show": "Good morning, this is Mono Radio. It's Sunday morning, December 20."
+  },
+  {
+   "say": "Today we have five stories for you, from metal three D printing to homegrown A I.",
+   "show": "Today we have five stories for you, from metal 3D printing to homegrown AI."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Our pick of the day is anodized metal three D printing. Even in small batches, you can make metal enclosures that look like real products.",
+   "show": "Our pick of the day is anodized metal 3D printing, which gives small batches a real product look."
+  },
+  {
+   "say": "Have a lovely Sunday. This was Mono Radio.",
+   "show": "Have a lovely Sunday. This was Mono Radio."
+  }
+ ],
+ "news": [
+  {
+   "label": "Nine anodized colors for metal 3D prints",
+   "points": [
+    "JLC3DP launches nine anodized colors",
+    "Glossy and matte finishes available",
+    "Watch for uneven color or bare spots"
+   ],
+   "details": [
+    "Parts printed in 6061 aluminum alloy using SLM can now be anodized in nine colors.",
+    "Each color comes in glossy or matte, and you can order just one piece. The oxide layer is typically 8 to 25 micrometers thick, and deep blind holes or fixture contact points may show uneven color or untreated spots."
+   ],
+   "lines": [
+    {
+     "say": "First up, metal three D printing. J L C three D P has started offering anodizing in nine colors for aluminum parts.",
+     "show": "First up, metal 3D printing. JLC3DP now offers nine anodized colors for aluminum parts."
+    },
+    {
+     "say": "There are glossy and matte options, and you can order just one piece.",
+     "show": "There are glossy and matte options, and you can order just one piece."
+    }
+   ],
+   "url": "https://jlc3dp.com/help/article/aluminum-anodizing-service",
+   "link": {
+    "url": "https://jlc3dp.com/help/article/aluminum-anodizing-service",
+    "title": "Aluminum Anodizing Service: Colors & Finishes",
+    "site": "jlc3dp.com",
+    "description": "Explore JLC3DP's aluminum anodizing service. 9 Aluminum anodizing colors and matte or glossy finishes. Learn about design limitations and color variation.",
+    "image": "https://jlc3dp.com/logo-og.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Japan's homegrown LLM Noetra opens applications",
+   "points": [
+    "110B and MoE 226B-A20B models",
+    "Applications open for trained weights",
+    "Limited to non-commercial use in Japan"
+   ],
+   "details": [
+    "As the first result of the FRONTia project, a 110B standard model and a MoE model with 226B total and 20B active parameters were announced.",
+    "Applications for trained weights have been open since December 18, with a results briefing planned for December 22. Use is limited to non-commercial purposes by organizations in Japan, so this is not a free public weight release."
+   ],
+   "lines": [
+    {
+     "say": "Next, homegrown A I. Two Noetra large language models were announced, and applications for access are now open.",
+     "show": "Next, homegrown AI. Two Noetra large language models were announced, and applications are now open."
+    },
+    {
+     "say": "But there's a catch: they're only for non-commercial use by organizations in Japan.",
+     "show": "But there's a catch: they're only for non-commercial use by organizations in Japan."
+    }
+   ],
+   "url": "https://www.nedo.go.jp/news/press/AA5_101993.html",
+   "link": {
+    "url": "https://businessnetwork.jp/article/39190/",
+    "title": "ソフトバンクらが主導するノエトラ、1100億・2260億パラメーターの国産LLMを開発｜BUSINESS NETWORK",
+    "site": "BUSINESS NETWORK",
+    "description": null,
+    "image": "https://businessnetwork.jp/wp-content/uploads/2026/12/1-15.jpg",
+    "icon": null,
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.nedo.go.jp/news/press/AA5_101993.html",
+    "title": "AIロボットやフィジカルAIを見据えた国産マルチモーダル基盤モデルの実現に向けた第一歩として、大規模言語モデルを開発しました | ニュース | NEDO",
+    "site": "www.nedo.go.jp",
+    "description": "NEDOと経済産業省が推進する「FRONTiaプロジェクト」において、Noetra株式会社が1100億・2260億パラメーターの大規模言語モデルを開発しました。モデルの利用申請受付を開始するとともに、2026年12月22日に成果報告会を開催します。",
+    "image": null,
+    "icon": "https://www.nedo.go.jp/content/800059315.png"
+   }
+  },
+  {
+   "label": "Meta Muse Image 2 and Video 2",
+   "points": [
+    "Videos from reference images",
+    "720p, 4 to 30 seconds, with audio",
+    "Images: multiple references, partial edits"
+   ],
+   "details": [
+    "The video model accepts text, images, video, and audio as input, and can extend or edit existing clips.",
+    null,
+    "The image model supports multiple reference images and partial edits."
+   ],
+   "lines": [
+    {
+     "say": "Now for video generation. Meta has announced Muse Image two and Muse Video two.",
+     "show": "Now for video generation. Meta has announced Muse Image 2 and Muse Video 2."
+    },
+    {
+     "say": "From reference images, you can create videos with audio of up to thirty seconds.",
+     "show": "From reference images, you can create videos with audio of up to 30 seconds."
+    }
+   ],
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+   "link": {
+    "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+    "title": "Start creating with Muse Image 2 and Muse Video 2",
+    "site": "Meta Model API",
+    "description": "Built to work together, Muse Image 2 and Muse Video 2 help you and your coding agent create the look you want and bring it to life with motion and sound.",
+    "image": "https://dev.meta.ai/media/1026",
+    "icon": "https://dev.meta.ai/favicon.ico?favicon.0__pei86aoyzg.ico"
+   }
+  },
+  {
+   "label": "M5Stack Cardputer UNO Q",
+   "points": [
+    "Kit turns UNO Q into a handheld",
+    "Runs Linux alongside an STM32U585",
+    "Shipping planned for Q2 2027"
+   ],
+   "details": [
+    "It comes with a 46-key keyboard, a 1.9-inch display, an 8 megapixel camera, a microphone, a speaker, and a battery.",
+    "It pairs a 2.0 gigahertz quad-core Linux processor with an STM32U585, and the bundled version has 2 gigabytes of RAM and 16 gigabytes of eMMC. Preorders are planned for Q1 2027 and shipping for Q2, with pricing not yet announced."
+   ],
+   "lines": [
+    {
+     "say": "Here's one for the electronics fans. M five Stack has announced the Cardputer UNO Q.",
+     "show": "Here's one for the electronics fans. M5Stack has announced the Cardputer UNO Q."
+    },
+    {
+     "say": "It's a handheld with a keyboard, packing a Linux processor and a microcontroller.",
+     "show": "It's a handheld with a keyboard, packing a Linux processor and a microcontroller."
+    },
+    {
+     "say": "Shipping is planned for the second quarter of next year.",
+     "show": "Shipping is planned for the second quarter of next year."
+    }
+   ],
+   "url": "https://shop.m5stack.com/blogs/news/m5stack-introduces-cardputer-x-arduino%C2%AE-uno%E2%84%A2-q-waitlist-now-open",
+   "link": {
+    "url": "https://shop.m5stack.com/blogs/news/m5stack-introduces-cardputer-x-arduino%C2%AE-uno%E2%84%A2-q-waitlist-now-open",
+    "title": "M5Stack Introduces Cardputer x Arduino® UNO™ Q, Waitlist Now Open",
+    "site": "M5Stack-Store",
+    "description": "Dec 18, 2026 — M5Stack has opened the waitlist for Cardputer x Arduino® UNO™ Q, a pocket computer that combines M5Stack's Cardputer hardware with the Arduino® UNO™ Q development board. Pre-orders open",
+    "image": "http://shop.m5stack.com/cdn/shop/articles/banner_final_1200x1200.jpg?v=1797566390",
+    "icon": null
+   }
+  },
+  {
+   "label": "Resin that hardens in seconds with CO₂",
+   "points": [
+    "Molecular assemblies grow in about 2 seconds",
+    "Made at room temperature, no catalyst",
+    "Reshape with heat, recover materials"
+   ],
+   "details": [
+    "When CO₂ is added to a mixture of polyamines and polyguanidines, molecular assemblies grow rapidly in solution in about two seconds.",
+    "For many of the materials, reshaping with heat and recovery and reuse of the raw materials were confirmed."
+   ],
+   "lines": [
+    {
+     "say": "Last, a new material. RIKEN and the University of Tokyo have developed a plastic that hardens in seconds with carbon dioxide.",
+     "show": "Last, a new material. RIKEN and the University of Tokyo developed a plastic that hardens in seconds with CO₂."
+    },
+    {
+     "say": "It can be reshaped with heat, and the raw materials can be reused, they say.",
+     "show": "It can be reshaped with heat, and the raw materials can be reused, they say."
+    }
+   ],
+   "url": "https://www.riken.jp/press/2026/20261218_1/index.html",
+   "link": {
+    "url": "https://www.riken.jp/press/2026/20261218_1/index.html",
+    "title": "二酸化炭素から「超分子プラスチック」を高速合成",
+    "site": "www.riken.jp",
+    "description": "理研は、低速の大強度ヘリウムイオンビームに対して、少量のフッ化物ガスを加えるだけで、ビームを効率よく輸送する方法を開発しました。この方法を使って、ヘリウム2価イオン（He2+）ビーム強度をこれまでの手法より倍増させることができました。",
+    "image": "https://www.riken.jp/medialibrary/riken/pr/press/2026/20261218_1/20261218_1_twitter.png",
+    "icon": "https://www.riken.jp/apple-touch-icon.png"
+   }
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-20",
+ "lang": "en",
+ "seconds": 91.36,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.165,
+   "show": "Good morning, this is Mono Radio. It's Sunday morning, December 20.",
+   "part": 0
+  },
+  {
+   "start": 5.415,
+   "end": 10.087,
+   "show": "Today we have five stories for you, from metal 3D printing to homegrown AI.",
+   "part": 0
+  },
+  {
+   "start": 11.137,
+   "end": 19.564,
+   "show": "First up, metal 3D printing. JLC3DP now offers nine anodized colors for aluminum parts.",
+   "part": 1
+  },
+  {
+   "start": 19.814,
+   "end": 23.547,
+   "show": "There are glossy and matte options, and you can order just one piece.",
+   "part": 1
+  },
+  {
+   "start": 24.597,
+   "end": 31.765,
+   "show": "Next, homegrown AI. Two Noetra large language models were announced, and applications are now open.",
+   "part": 2
+  },
+  {
+   "start": 32.015,
+   "end": 36.943,
+   "show": "But there's a catch: they're only for non-commercial use by organizations in Japan.",
+   "part": 2
+  },
+  {
+   "start": 37.993,
+   "end": 43.263,
+   "show": "Now for video generation. Meta has announced Muse Image 2 and Muse Video 2.",
+   "part": 3
+  },
+  {
+   "start": 43.513,
+   "end": 48.035,
+   "show": "From reference images, you can create videos with audio of up to 30 seconds.",
+   "part": 3
+  },
+  {
+   "start": 49.085,
+   "end": 54.611,
+   "show": "Here's one for the electronics fans. M5Stack has announced the Cardputer UNO Q.",
+   "part": 4
+  },
+  {
+   "start": 54.861,
+   "end": 59.469,
+   "show": "It's a handheld with a keyboard, packing a Linux processor and a microcontroller.",
+   "part": 4
+  },
+  {
+   "start": 59.719,
+   "end": 62.556,
+   "show": "Shipping is planned for the second quarter of next year.",
+   "part": 4
+  },
+  {
+   "start": 63.606,
+   "end": 72.395,
+   "show": "Last, a new material. RIKEN and the University of Tokyo developed a plastic that hardens in seconds with CO₂.",
+   "part": 5
+  },
+  {
+   "start": 72.645,
+   "end": 76.72,
+   "show": "It can be reshaped with heat, and the raw materials can be reused, they say.",
+   "part": 5
+  },
+  {
+   "start": 77.77,
+   "end": 86.303,
+   "show": "Our pick of the day is anodized metal 3D printing, which gives small batches a real product look.",
+   "part": 6
+  },
+  {
+   "start": 86.553,
+   "end": 89.305,
+   "show": "Have a lovely Sunday. This was Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.137
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.137,
+   "end": 24.597
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.597,
+   "end": 37.993
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.993,
+   "end": 49.085
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.085,
+   "end": 63.606
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.606,
+   "end": 77.77
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 77.77,
+   "end": 91.355
+  }
+ ],
+ "made_at": "2026-12-20T06:13:07"
+}

@@ -1,0 +1,329 @@
+{
+ "title": "Images, 3D and Voice: A Flurry of New Releases to End the Year",
+ "opening": [
+  {
+   "say": "This is Mono Radio. Good morning, it's Thursday, December thirty first.",
+   "show": "This is Mono Radio. Good morning, it's Thursday, December 31."
+  },
+  {
+   "say": "On this New Year's Eve morning, we have five stories from the worlds of A I and DIY electronics.",
+   "show": "On this New Year's Eve morning, we have five stories from the worlds of AI and DIY electronics."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Images, three D, voice, and even a bell. What a packed end to the year.",
+   "show": "Images, 3D, voice, and even a bell. What a packed end to the year."
+  },
+  {
+   "say": "Happy New Year, everyone. This was Mono Radio.",
+   "show": "Happy New Year, everyone. This was Mono Radio."
+  }
+ ],
+ "news": [
+  {
+   "label": "Qwen-Image-3.5 Released",
+   "points": [
+    "Handles 100+ consecutive edits",
+    "Up to 10 reference images, RGBA output",
+    "API: $0.012 per 1K image"
+   ],
+   "details": [
+    "According to its developers, it keeps untouched details intact even after more than 100 edits.",
+    "It supports up to 10 reference images and transparent RGBA output.",
+    "Output costs $0.024 for a 2K image, and each input image costs $0.008."
+   ],
+   "lines": [
+    {
+     "say": "Let's start with image generation. Alibaba's Qwen team has released Qwen Image three point five, which combines generating and editing in one model.",
+     "show": "Let's start with image generation. Alibaba's Qwen team has released Qwen-Image-3.5, combining generation and editing in one model."
+    },
+    {
+     "say": "It keeps fine details even after more than a hundred edits, and it can produce images with transparent backgrounds.",
+     "show": "It keeps fine details after 100+ edits, and it can produce images with transparent backgrounds."
+    }
+   ],
+   "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "link": {
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "title": "Qwen-Image-3.5正式发布：生编一体，百轮如初",
+    "site": "qwen.ai",
+    "description": "今天，阿里巴巴ATH正式发布Qwen-Image-3.5，新一代图像生成与编辑一体模型。一盘象棋，从上海的弄堂一路下到千军万马的战场。写在纸上的地址逐字变长，孩子的衣着不断变化，一枚棋子又把我们带进另一个世界。先来看这支短片。Qwen-Image-3.5支持文生图、图生图和多轮连续编辑。相比上一代，模型生成图像更快，对指令的理解更准确，也更善于保留画面中不需要改动的部分。从电商和品牌广告到影视分镜",
+    "image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "Kandinsky 3D Released",
+   "points": [
+    "Code and model weights released",
+    "Outputs GLB files with PBR materials",
+    "Shape generation: 105.6 s median on H100"
+   ],
+   "details": [
+    null,
+    "It can output GLB files with PBR textures, including base color, metallic and roughness maps.",
+    "It's designed to run on 16 gigabytes of VRAM with offloading, but there's no guarantee it works for every input."
+   ],
+   "lines": [
+    {
+     "say": "Next up, three D. Russia's Sber has released a new version of Kandinsky three D, which builds three D models from images.",
+     "show": "Next up, 3D. Russia's Sber has released a new version of Kandinsky 3D, which builds 3D models from images."
+    },
+    {
+     "say": "It can create assets with color and a metallic look, and the weights are public too.",
+     "show": "It can create assets with color and a metallic look, and the weights are public too."
+    }
+   ],
+   "url": "https://habr.com/ru/companies/sberbank/articles/1126662/",
+   "link": {
+    "url": "https://habr.com/ru/companies/sberbank/articles/1126662/",
+    "title": "Kandinsky 3D — новая версия генеративной модели для создания 3D-объектов теперь в Open Source",
+    "site": "Хабр",
+    "description": "Привет, Хабр! В прошлой статье мы рассказывали о первой версии Kandinsky 3D и о том, как научили нейросеть создавать трёхмерные объекты по текстовому описанию или изображению. С тех пор в мире...",
+    "image": "https://habrastorage.org/extt/e8/77/ad/e877ad0d80c04c90c474500abc57ff74.jpg",
+    "icon": "https://assets.habr.com/habr-web/release_2.380.2/client/img/favicons/apple-touch-icon-256.png"
+   }
+  },
+  {
+   "label": "MiniCPM-o 5.5 Released",
+   "points": [
+    "35B total, 3B active MoE",
+    "Takes video and audio while speaking",
+    "GGUF runtime for Mac also released"
+   ],
+   "details": [
+    "It's released under the Apache 2.0 license.",
+    "It can speak, reason and run external tools at the same time.",
+    "The Mac desktop app recommends 32 gigabytes of unified memory."
+   ],
+   "lines": [
+    {
+     "say": "Now for voice A I. Open B M B's MiniCPM o five point five is a model that talks while taking in video and audio, and it can use tools too.",
+     "show": "Now for voice AI. OpenBMB's MiniCPM-o 5.5 talks while taking in video and audio, and it can use tools too."
+    },
+    {
+     "say": "It's licensed under Apache two point zero, and an environment for Mac is available as well.",
+     "show": "It's licensed under Apache 2.0, and an environment for Mac is available as well."
+    }
+   ],
+   "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+   "link": {
+    "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+    "title": "MiniCPM-o 5.5 Overview | OpenBMB Docs",
+    "site": "OpenBMB 文档中心",
+    "description": "MiniCPM-o 5.5 is the latest generation in the MiniCPM-o series and the world's first native full-duplex omni-modal agent model, built on a 35B-A3B MoE architecture. It moves from full-duplex conversat",
+    "image": "https://openbmb.cn/docs/en/img/openbmb-social-card.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "THE BELL Rings for Muons",
+   "points": [
+    "Detects with scintillators and SiPMs",
+    "ESP32-S3 drives the bell and LEDs",
+    "Parts cost about $150"
+   ],
+   "details": [
+    "It's a detector built with two plastic scintillators and SiPMs.",
+    "When both detect an event at once, it lights LEDs and moves a servo to ring a brass bell.",
+    "The circuit, firmware and enclosure files are public. You can check the observation log over Wi-Fi."
+   ],
+   "lines": [
+    {
+     "say": "Now for some DIY electronics. THE BELL is an ornament that rings a brass bell whenever it detects a muon arriving from space.",
+     "show": "Now for some DIY electronics. THE BELL is an ornament that rings a brass bell whenever it detects a muon from space."
+    },
+    {
+     "say": "It reportedly rings about once or twice a minute.",
+     "show": "It reportedly rings about once or twice a minute."
+    }
+   ],
+   "url": "https://fabscene.com/new/make/the-bell-muon-detector-christmas-ornament-sean-hodgins/",
+   "link": {
+    "url": "https://fabscene.com/new/make/the-bell-muon-detector-christmas-ornament-sean-hodgins/",
+    "title": "宇宙線のミューオン検出器付きオーナメントを自作 - FabScene（ファブシーン）",
+    "site": "FabScene（ファブシーン） - ハードウェア開発、電子工作からディープテックまで、新しいものづくりの現場とカルチャ",
+    "description": "ミューオン検出器付きのクリスマスオーナメント「THE BELL」の設計データが、GitHubで公開された。ミューオンの通過ごとに真ちゅうのベルが鳴る。作者のSean Hodgins氏によると、部品代は約150ドル（約2万4000円）だ。ライセンスはGPL-3.0だ。",
+    "image": "https://fabscene.com/wp-content/uploads/2026/12/image-285.webp",
+    "icon": "https://fabscene.com/wp-content/uploads/2025/05/cropped-FabScene編集部-192x192.jpg"
+   }
+  },
+  {
+   "label": "NII's Science-Focused 8B Model",
+   "points": [
+    "8B model with Japanese support",
+    "Averages 64.9 across 11 tasks",
+    "sci-llm-jp-4-8b-thinking"
+   ],
+   "details": [
+    "It's strengthened for scientific reasoning, math problems, scientific computing code and external tool use.",
+    "It beats the earlier LLM-jp-4.1-8B, which scored 53.2, but falls short of Qwen3.5-9B at 73.6.",
+    null
+   ],
+   "lines": [
+    {
+     "say": "And finally, a story from Japan. The National Institute of Informatics has released a Japanese-capable model that's strong in science and research.",
+     "show": "Finally, a story from Japan. The National Institute of Informatics has released a Japanese-capable model strong in science and research."
+    },
+    {
+     "say": "Its average score is higher than the previous model, and it's a size that's easy to try out.",
+     "show": "Its average score is higher than the previous model, and it's a size that's easy to try out."
+    }
+   ],
+   "url": "https://llmc.nii.ac.jp/topics/20261228/",
+   "link": {
+    "url": "https://labmemo.com/nii-sci-llm-jp-4-8b-thinking/",
+    "title": "NII、学術特化LLM「sci-llm-jp-4-8b-thinking」公開、GPQAでQwen3-8B超え",
+    "site": "ラボメモ",
+    "description": "NIIのLLM-jpが学術特化モデル「sci-llm-jp-4-8b-thinking」をApache 2.0で公開。8Bで日英対応し、SciBench v1.1の平均65.8はQwen3-8B超え。GPQA Diamondも日英で上回る。推奨設定と注意点を解説します。",
+    "image": "https://labmemo.com/wp-content/uploads/2026/12/nii-sci-llm-jp-4-8b-thinking-eyecatch.png",
+    "icon": "https://labmemo.com/wp-content/uploads/2026/09/cropped-099bd2467e9a9c2c92336191b19d9d17-192x192.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://llmc.nii.ac.jp/topics/20261228/",
+    "title": "学術分野に特化した大規模言語モデル「sci-llm-jp-4-8b-thinking」を公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター",
+    "site": "llmc.nii.ac.jp",
+    "description": "国立情報学研究所 大規模言語モデル研究開発センターのWebサイトです。",
+    "image": null,
+    "icon": "https://llmc.nii.ac.jp/wp-content/uploads/2024/08/fabicon-300x300.png"
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-31",
+ "lang": "en",
+ "seconds": 99.55,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.101,
+   "show": "This is Mono Radio. Good morning, it's Thursday, December 31.",
+   "part": 0
+  },
+  {
+   "start": 5.351,
+   "end": 11.346,
+   "show": "On this New Year's Eve morning, we have five stories from the worlds of AI and DIY electronics.",
+   "part": 0
+  },
+  {
+   "start": 12.396,
+   "end": 22.337,
+   "show": "Let's start with image generation. Alibaba's Qwen team has released Qwen-Image-3.5, combining generation and editing in one model.",
+   "part": 1
+  },
+  {
+   "start": 22.587,
+   "end": 29.243,
+   "show": "It keeps fine details after 100+ edits, and it can produce images with transparent backgrounds.",
+   "part": 1
+  },
+  {
+   "start": 30.293,
+   "end": 38.443,
+   "show": "Next up, 3D. Russia's Sber has released a new version of Kandinsky 3D, which builds 3D models from images.",
+   "part": 2
+  },
+  {
+   "start": 38.693,
+   "end": 43.258,
+   "show": "It can create assets with color and a metallic look, and the weights are public too.",
+   "part": 2
+  },
+  {
+   "start": 44.308,
+   "end": 54.697,
+   "show": "Now for voice AI. OpenBMB's MiniCPM-o 5.5 talks while taking in video and audio, and it can use tools too.",
+   "part": 3
+  },
+  {
+   "start": 54.947,
+   "end": 60.43,
+   "show": "It's licensed under Apache 2.0, and an environment for Mac is available as well.",
+   "part": 3
+  },
+  {
+   "start": 61.48,
+   "end": 69.8,
+   "show": "Now for some DIY electronics. THE BELL is an ornament that rings a brass bell whenever it detects a muon from space.",
+   "part": 4
+  },
+  {
+   "start": 70.05,
+   "end": 72.61,
+   "show": "It reportedly rings about once or twice a minute.",
+   "part": 4
+  },
+  {
+   "start": 73.66,
+   "end": 83.324,
+   "show": "Finally, a story from Japan. The National Institute of Informatics has released a Japanese-capable model strong in science and research.",
+   "part": 5
+  },
+  {
+   "start": 83.574,
+   "end": 88.843,
+   "show": "Its average score is higher than the previous model, and it's a size that's easy to try out.",
+   "part": 5
+  },
+  {
+   "start": 89.893,
+   "end": 94.181,
+   "show": "Images, 3D, voice, and even a bell. What a packed end to the year.",
+   "part": 6
+  },
+  {
+   "start": 94.431,
+   "end": 97.503,
+   "show": "Happy New Year, everyone. This was Mono Radio.",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.396
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.396,
+   "end": 30.293
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.293,
+   "end": 44.308
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 44.308,
+   "end": 61.48
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 61.48,
+   "end": 73.66
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 73.66,
+   "end": 89.893
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 89.893,
+   "end": 99.553
+  }
+ ],
+ "made_at": "2026-12-31T08:34:32"
+}

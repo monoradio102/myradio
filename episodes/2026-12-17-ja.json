@@ -1,0 +1,370 @@
+{
+ "title": "ブラウザで画像生成、AI設計の基板も",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十七日木曜日の朝のニュースです。",
+   "show": "おはようございます、ものラジオです。12月17日木曜日の朝のニュースです。"
+  },
+  {
+   "say": "今日はエーアイとスリーディーまわりの話題を、五本お届けします。",
+   "show": "今日はAIと3Dまわりの話題を、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Diffusers.js公開",
+   "points": [
+    "ブラウザ内で画像・動画・音楽生成",
+    "8系統のモデルに対応",
+    "サーバーとAPIキーが不要"
+   ],
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "lines": [
+    {
+     "say": "まずはハギングフェイスから、ディフューザーズジェイエスが出ました。",
+     "show": "まずはHugging Faceから、Diffusers.jsが出ました。"
+    },
+    {
+     "say": "画像や動画、音楽の生成が、ブラウザの中だけで動くんです。",
+     "show": "画像や動画、音楽の生成が、ブラウザの中だけで動くんです。"
+    },
+    {
+     "say": "サーバーもエーピーアイキーもいらないのが面白いところですね。",
+     "show": "サーバーもAPIキーもいらないのが面白いところですね。"
+    }
+   ],
+   "details": [
+    "WebGPUを利用し、画像生成・編集・超解像、短い動画、音楽をブラウザ内で生成できます。",
+    "Qwen-Image 2.1やFLUX.3 Klein、Wan 2.1などに対応し、重みを変換せず読み込めます。",
+    "初回に数GBのモデルをダウンロードする必要があります。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "site": "huggingface.co",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "AI設計のUSBオーディオ機器",
+   "points": [
+    "Claudeが基板とFWを設計",
+    "測定した機能は修正なしで動作",
+    "実費は143.06ドル"
+   ],
+   "url": "https://people.ee.ethz.ch/~atuzlak/ai-hardware/",
+   "lines": [
+    {
+     "say": "続いては電子工作です。",
+     "show": "続いては電子工作です。"
+    },
+    {
+     "say": "クロードが設計したユーエスビーのオーディオ機器を、スイスの研究者が実際に作って測りました。",
+     "show": "Claudeが設計したUSBのオーディオ機器を、スイスの研究者が実際に作って測りました。"
+    },
+    {
+     "say": "測った機能は、回路を直さずに動いたそうですよ。",
+     "show": "測った機能は、回路を直さずに動いたそうですよ。"
+    }
+   ],
+   "details": [
+    "100×100mmの4層基板と2,316行のファームウェアをClaudeが設計しました。",
+    "158項目のシミュレーション基準と別のAIによるレビューを通しています。",
+    "基板・部品・送料の実費で輸入税別です。AIの作業時間は合計19.6時間でした。"
+   ],
+   "link": {
+    "url": "https://people.ee.ethz.ch/~atuzlak/ai-hardware/",
+    "title": "Can an AI design real hardware?",
+    "site": "people.ee.ethz.ch",
+    "description": "I gave an AI model the specification of a USB audio interface for electric bass. It designed the circuit, the four-layer board and the firmware. I had it made and measured it next to a commercial inte",
+    "image": "https://people.ee.ethz.ch/~atuzlak/ai-hardware/img/photo_angled.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "Rust製CAD「CADIO」",
+   "points": [
+    "GUIとRustコードを双方向編集",
+    "AIがCLI・MCPで設計変更",
+    "STEP・STL・3MFに対応"
+   ],
+   "url": "https://github.com/thinksmart-systems/cadio#one-part-three-ways-in",
+   "lines": [
+    {
+     "say": "次はシーエーディーの話です。",
+     "show": "次はCADの話です。"
+    },
+    {
+     "say": "ラスト製のオープンソースのシーエーディー、キャディオがベータ公開です。",
+     "show": "Rust製のオープンソースのCAD、CADIOがベータ公開です。"
+    },
+    {
+     "say": "エーアイが設計を変えて、自動で検証までしてくれるのがポイントです。",
+     "show": "AIが設計を変えて、自動で検証までしてくれるのがポイントです。"
+    }
+   ],
+   "details": [
+    "Apache 2.0で公開され、人間はGitで差分を確認できます。",
+    "AIは形状を再生成してテストも実行できます。",
+    "macOS（Apple Silicon）とLinux（x86_64）向けにベータ版を配布しています。"
+   ],
+   "link": {
+    "url": "https://github.com/thinksmart-systems/cadio#one-part-three-ways-in",
+    "title": "GitHub - thinksmart-systems/cadio: 3D CAD for people and agents. Model visually or in Rust, verify geometry with the CADIO CLI and review changes in Git. Open-s",
+    "site": "GitHub",
+    "description": "3D CAD for people and agents. Model visually or in Rust, verify geometry with the CADIO CLI and review changes in Git. Open-source, pure Rust B-Rep and NURBS kernel. - thinksmart-systems/cadio",
+    "image": "https://repository-images.githubusercontent.com/1489599474/124e50a6-04eb-4ce0-960e-dbfc0cd8081e",
+    "icon": null
+   }
+  },
+  {
+   "label": "Google「Lyria 4」登場",
+   "points": [
+    "鼻歌から楽曲を生成",
+    "45秒〜最大5分の曲に対応",
+    "楽器や区間を個別編集"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "lines": [
+    {
+     "say": "音楽もいきましょう。グーグルからリリアフォーが発表されました。",
+     "show": "音楽もいきましょう。GoogleからLyria 4が発表されました。"
+    },
+    {
+     "say": "鼻歌から曲を作れて、楽器や区間ごとに直せるんです。",
+     "show": "鼻歌から曲を作れて、楽器や区間ごとに直せるんです。"
+    },
+    {
+     "say": "最大五分の曲に対応しています。",
+     "show": "最大5分の曲に対応しています。"
+    }
+   ],
+   "details": [
+    "自分の演奏も素材にでき、Google Flow MusicやGemini APIなどで提供が始まりました。",
+    null,
+    "テンポ・楽器・歌詞などを時刻付きの構成として事前に計画するため、特定区間やパートを変更できます。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "site": "Google",
+    "description": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+   }
+  },
+  {
+   "label": "磁石入り「宇宙ドミノ」",
+   "points": [
+    "磁石内蔵の3Dプリント製ピース",
+    "逆さまでも連鎖して倒れる",
+    "卓上20ピースは3,850円"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000006.000114176.html",
+   "lines": [
+    {
+     "say": "最後はスリーディープリントの話題です。",
+     "show": "最後は3Dプリントの話題です。"
+    },
+    {
+     "say": "磁石入りの宇宙ドミノが、国内で小ロット販売スタートです。",
+     "show": "磁石入りの宇宙ドミノが、国内で小ロット販売スタートです。"
+    },
+    {
+     "say": "逆さまでも連鎖して倒れるのが楽しいですね。",
+     "show": "逆さまでも連鎖して倒れるのが楽しいですね。"
+    }
+   ],
+   "details": [
+    "従来のアクリル製などのピースを、磁石内蔵の3Dプリント製に変更しました。",
+    "磁石入りのピースと金属製コースで、垂直面でも連鎖して倒せます。",
+    "100ピースと約1.8mのコースのセットは24,000円（税込・送料別）です。"
+   ],
+   "link": {
+    "url": "https://prtimes.jp/main/html/rd/p/000000006.000114176.html",
+    "title": "発想力で、どこでもドミノコースに。机から壁へコースがつながる磁石入り玩具「宇宙ドミノ」、ECで先行発売",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "アトリエヤマダ株式会社のプレスリリース（2026年12月12日 18時00分）発想力で、どこでもドミノコースに。机から壁へコースがつながる磁石入り玩具「宇宙ドミノ」、ECで先行発売",
+    "image": "https://prcdn.freetls.fastly.net/release_image/114176/6/114176-6-43fbff2fea6a4cfb046e19d5d591f592-3900x2595.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.jp/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ブラウザで動くディフューザーズジェイエスと、エーアイが設計したオーディオ基板でした。",
+   "show": "今日の注目は、ブラウザで動くDiffusers.jsと、AIが設計したオーディオ基板でした。"
+  },
+  {
+   "say": "それではまた明日、ものラジオでお会いしましょう。",
+   "show": "それではまた明日、ものラジオでお会いしましょう。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-17",
+ "lang": "ja",
+ "seconds": 83.17,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.192,
+   "show": "おはようございます、ものラジオです。12月17日木曜日の朝のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 6.442,
+   "end": 10.281,
+   "show": "今日はAIと3Dまわりの話題を、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.331,
+   "end": 15.031,
+   "show": "まずはHugging Faceから、Diffusers.jsが出ました。",
+   "part": 1
+  },
+  {
+   "start": 15.281,
+   "end": 19.805,
+   "show": "画像や動画、音楽の生成が、ブラウザの中だけで動くんです。",
+   "part": 1
+  },
+  {
+   "start": 20.055,
+   "end": 23.847,
+   "show": "サーバーもAPIキーもいらないのが面白いところですね。",
+   "part": 1
+  },
+  {
+   "start": 24.897,
+   "end": 26.565,
+   "show": "続いては電子工作です。",
+   "part": 2
+  },
+  {
+   "start": 26.815,
+   "end": 32.697,
+   "show": "Claudeが設計したUSBのオーディオ機器を、スイスの研究者が実際に作って測りました。",
+   "part": 2
+  },
+  {
+   "start": 32.947,
+   "end": 36.391,
+   "show": "測った機能は、回路を直さずに動いたそうですよ。",
+   "part": 2
+  },
+  {
+   "start": 37.441,
+   "end": 39.318,
+   "show": "次はCADの話です。",
+   "part": 3
+  },
+  {
+   "start": 39.568,
+   "end": 43.709,
+   "show": "Rust製のオープンソースのCAD、CADIOがベータ公開です。",
+   "part": 3
+  },
+  {
+   "start": 43.959,
+   "end": 48.32,
+   "show": "AIが設計を変えて、自動で検証までしてくれるのがポイントです。",
+   "part": 3
+  },
+  {
+   "start": 49.37,
+   "end": 53.209,
+   "show": "音楽もいきましょう。GoogleからLyria 4が発表されました。",
+   "part": 4
+  },
+  {
+   "start": 53.459,
+   "end": 57.298,
+   "show": "鼻歌から曲を作れて、楽器や区間ごとに直せるんです。",
+   "part": 4
+  },
+  {
+   "start": 57.548,
+   "end": 59.889,
+   "show": "最大5分の曲に対応しています。",
+   "part": 4
+  },
+  {
+   "start": 60.939,
+   "end": 63.118,
+   "show": "最後は3Dプリントの話題です。",
+   "part": 5
+  },
+  {
+   "start": 63.368,
+   "end": 67.532,
+   "show": "磁石入りの宇宙ドミノが、国内で小ロット販売スタートです。",
+   "part": 5
+  },
+  {
+   "start": 67.782,
+   "end": 70.762,
+   "show": "逆さまでも連鎖して倒れるのが楽しいですね。",
+   "part": 5
+  },
+  {
+   "start": 71.812,
+   "end": 77.845,
+   "show": "今日の注目は、ブラウザで動くDiffusers.jsと、AIが設計したオーディオ基板でした。",
+   "part": 6
+  },
+  {
+   "start": 78.095,
+   "end": 81.121,
+   "show": "それではまた明日、ものラジオでお会いしましょう。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.331
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.331,
+   "end": 24.897
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.897,
+   "end": 37.441
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.441,
+   "end": 49.37
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.37,
+   "end": 60.939
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 60.939,
+   "end": 71.812
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 71.812,
+   "end": 83.171
+  }
+ ],
+ "made_at": "2026-12-17T06:11:48"
+}

@@ -1,0 +1,360 @@
+{
+ "title": "ブレンダー派生のアンジェロとペブルレディオ、三Dと電子工作の朝",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月二十四日、木曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月24日、木曜日の朝です。"
+  },
+  {
+   "say": "今日は注目のニュースを五本お届けします。",
+   "show": "今日は注目のニュースを5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Kimi K3.2 Flash登場",
+   "points": [
+    "100万トークンに対応",
+    "API料金は入力0.30ドル",
+    "APIと重みは数週間後"
+   ],
+   "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+   "lines": [
+    {
+     "say": "まずはムーンショットエーアイの新モデル、キミ ケイスリーツー フラッシュです。",
+     "show": "まずはMoonshot AIの新モデル、Kimi K3.2 Flashです。"
+    },
+    {
+     "say": "百万トークンに対応して、画像や動画も読める、速さと安さ重視のモデルなんです。",
+     "show": "100万トークンに対応して、画像や動画も読める、速さと安さ重視のモデルなんです。"
+    },
+    {
+     "say": "エージェントの運用費が抑えられそうなのが、うれしいところですね。",
+     "show": "エージェントの運用費が抑えられそうなのが、うれしいところですね。"
+    }
+   ],
+   "details": [
+    "速度とコストを重視したモデルで、画像・動画入力にも対応しています。",
+    "予定料金は100万トークン当たり入力0.30ドル、出力1.20ドル、キャッシュ済み入力0.006ドルです。",
+    "Kimiの各サービスでは提供開始済みで、APIとモデルの重みは今後数週間で公開予定です。"
+   ],
+   "link": {
+    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+    "site": "www.kimi.com",
+    "description": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks.",
+    "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
+    "icon": "https://www.kimi.com/favicon.ico?favicon.36c2dc54.ico"
+   }
+  },
+  {
+   "label": "Angeloがヘッドレス対応",
+   "points": [
+    "画面なしで3D入出力",
+    "写真からPBR素材を生成",
+    "反復レンダリング最大75倍"
+   ],
+   "url": "https://angelo.studio/whats-new",
+   "lines": [
+    {
+     "say": "続いては三Dの話題、ブレンダーベースのアンジェロです。",
+     "show": "続いては3Dの話題、BlenderベースのAngeloです。"
+    },
+    {
+     "say": "画面を開かなくても、エムシーピーやシーエルアイから形式を変換できるようになりました。",
+     "show": "画面を開かなくても、MCPやCLIから形式を変換できるようになりました。"
+    },
+    {
+     "say": "三Dの自動処理の土台として、面白いですよ。",
+     "show": "3Dの自動処理の土台として、面白いですよ。"
+    }
+   ],
+   "details": [
+    "MCPやCLIから、STL、STEP、3MF、GLBなどを画面を開かずに入出力できます。",
+    "写真からPBR素材をローカルで生成する機能も搭載されています。",
+    "開発元の測定で、カメラ角度を変えた反復Cyclesレンダリングが最大75.3倍です。特定条件での値です。"
+   ],
+   "link": {
+    "url": "https://angelo.studio/whats-new",
+    "title": "What's new in Angelo 3.3.1 — Hair Studios, Image to PBR, Fracture, Live-Link v2 & 3-OS Speed",
+    "site": "Angelo",
+    "description": "Explore Angelo 3.3.1 (macOS, Windows & Linux (beta)): Hair Card & Stylized Hair Studios, local Image to PBR, Procedural Fracture, Reference Studio, per-light anime shading, Live-Link v2, all-format he",
+    "image": "https://angelo.studio/og/features.jpg",
+    "icon": null
+   }
+  },
+  {
+   "label": "国産YUBI Gripper発売",
+   "points": [
+    "データ収集グローブと一体",
+    "約244gで11万5000円",
+    "LeRobot形式に変換対応"
+   ],
+   "url": "https://prtimes.com/main/html/rd/p/000000005.000186966.html",
+   "lines": [
+    {
+     "say": "ロボットの話にも行きましょう、国産のユビ グリッパーです。",
+     "show": "ロボットの話にも行きましょう、国産のYUBI Gripperです。"
+    },
+    {
+     "say": "人の作業データを集めるグローブと、指の構造をそろえたグリッパーのセットなんです。",
+     "show": "人の作業データを集めるグローブと、指の構造をそろえたグリッパーのセットなんです。"
+    },
+    {
+     "say": "手の違いをハードで埋める発想が面白いですね。",
+     "show": "手の違いをハードで埋める発想が面白いですね。"
+    }
+   ],
+   "details": [
+    "データ収集用グローブと指の構造を揃えた二指グリッパーを、Algomatic Dynamicsが発売しました。",
+    "重量は取付金具を除いて約244g、価格は税抜11万5000円です。",
+    "グローブは映像を最大120fps、指の開閉を100Hzで記録し、LeRobot形式への変換に対応します。"
+   ],
+   "link": {
+    "url": "https://prtimes.com/main/html/rd/p/000000005.000186966.html",
+    "title": "Algomatic Dynamics、データ収集用グローブと対になる二指グリッパー「AD YUBI Gripper」を12月23日より販売開始",
+    "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR TIMES",
+    "description": "株式会社Algomatic Dynamicsのプレスリリース（2026年12月23日 13時00分）Algomatic Dynamics、データ収集用グローブと対になる二指グリッパー「AD YUBI Gripper」を12月23日より販売開始",
+    "image": "https://prcdn.freetls.fastly.net/release_image/186966/5/186966-5-2e188356d38fda861e2cfb65e949aeae-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+    "icon": "https://prtimes.com/common/v4.1/images/html/favicon/favicon-196x196.png"
+   }
+  },
+  {
+   "label": "ComfyUIが3Dゲーム制作",
+   "points": [
+    "5回の配信で開発",
+    "生成役と実装役でAI分担",
+    "ソースコードも公開"
+   ],
+   "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+   "lines": [
+    {
+     "say": "さらに、コンフィーユーアイのチームが、エーアイエージェントで三Dゲームを作りました。",
+     "show": "さらに、ComfyUIのチームが、AIエージェントで3Dゲームを作りました。"
+    },
+    {
+     "say": "キャラの生成担当とゲーム実装担当で、エーアイを分けたのがポイントです。",
+     "show": "キャラの生成担当とゲーム実装担当で、AIを分けたのがポイントです。"
+    }
+   ],
+   "details": [
+    "Claude CodeやComfy Cloud MCPなどを組み合わせ、計5時間23分の配信でブラウザ向け3Dゲームを作りました。",
+    "キャラや家具の生成を担当するAIと、ゲーム実装を担当するAIを分けています。",
+    "three.js、WebSocket、Viteで実装され、ソースコードが公開されています。"
+   ],
+   "link": {
+    "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+    "title": "We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+    "site": "blog.comfy.org",
+    "description": "How we used Claude Code and Comfy to build a multiplayer 3D world from scratch.",
+    "image": "https://substackcdn.com/image/fetch/$s_!Bzei!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dc907c1-f13f-4675-9298-50d46cc63c84_1920x1080.png",
+    "icon": "https://substackcdn.com/image/fetch/$s_!mRLw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa818d99a-56bb-47b9-a144-434ed0417e7e%2Fapple-touch-icon-1024x1024.png"
+   }
+  },
+  {
+   "label": "Pebble Radio 高速起動",
+   "points": [
+    "起動から4.7秒で音が鳴る",
+    "Pi Zero Wと3Dプリント筐体",
+    "STL・STEPがMITで公開"
+   ],
+   "url": "https://github.com/Tinymaxi/Pebble-Radio/blob/main/README.md",
+   "lines": [
+    {
+     "say": "最後は電子工作から、ペブルレディオです。",
+     "show": "最後は電子工作から、Pebble Radioです。"
+    },
+    {
+     "say": "ラズパイゼロダブリューの小さな音楽プレーヤーで、カーネル起動から四点七秒で音が鳴ります。",
+     "show": "ラズパイZero Wの小さな音楽プレーヤーで、カーネル起動から4.7秒で音が鳴ります。"
+    },
+    {
+     "say": "起動を速くする工夫が、参考になりますよ。",
+     "show": "起動を速くする工夫が、参考になりますよ。"
+    }
+   ],
+   "details": [
+    "カーネル起動から最初の音まで4.7秒、楽曲開始まで約6.7秒です。電源投入からの測定ではありません。",
+    "筐体は82×82×76mmで、バッテリーは未搭載です。",
+    "STL・STEP・プログラムがMITライセンスで公開されています。"
+   ],
+   "link": {
+    "url": "https://github.com/Tinymaxi/Pebble-Radio/blob/main/README.md",
+    "title": "Pebble-Radio/README.md at main · Tinymaxi/Pebble-Radio",
+    "site": "GitHub",
+    "description": "A music player the size of a fist: a Raspberry Pi Zero W whose first sound comes 5 seconds after Linux starts. C, Python, electronics and a 3D-printed housing. - Tinymaxi/Pebble-Radio",
+    "image": "https://opengraph.githubassets.com/5fa5a9029b91cbedd0f2ec31b0de4b0c0ad626ba8c0d7a10f0217b6edfef144a/Tinymaxi/Pebble-Radio",
+    "icon": null
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、アンジェロとペブルレディオ。三Dの自動処理も起動の最適化も、個人開発に応用しやすいです。",
+   "show": "今日の注目は、AngeloとPebble Radio。3Dの自動処理も起動の最適化も、個人開発に応用しやすいです。"
+  },
+  {
+   "say": "ものラジオでした、今日もいい一日を。",
+   "show": "ものラジオでした、今日もいい一日を。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-24",
+ "lang": "ja",
+ "seconds": 92.76,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.099,
+   "show": "おはようございます、ものラジオです。12月24日、木曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.349,
+   "end": 9.12,
+   "show": "今日は注目のニュースを5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 10.17,
+   "end": 15.077,
+   "show": "まずはMoonshot AIの新モデル、Kimi K3.2 Flashです。",
+   "part": 1
+  },
+  {
+   "start": 15.327,
+   "end": 21.116,
+   "show": "100万トークンに対応して、画像や動画も読める、速さと安さ重視のモデルなんです。",
+   "part": 1
+  },
+  {
+   "start": 21.366,
+   "end": 25.634,
+   "show": "エージェントの運用費が抑えられそうなのが、うれしいところですね。",
+   "part": 1
+  },
+  {
+   "start": 26.684,
+   "end": 30.163,
+   "show": "続いては3Dの話題、BlenderベースのAngeloです。",
+   "part": 2
+  },
+  {
+   "start": 30.413,
+   "end": 36.237,
+   "show": "画面を開かなくても、MCPやCLIから形式を変換できるようになりました。",
+   "part": 2
+  },
+  {
+   "start": 36.487,
+   "end": 39.954,
+   "show": "3Dの自動処理の土台として、面白いですよ。",
+   "part": 2
+  },
+  {
+   "start": 41.004,
+   "end": 45.122,
+   "show": "ロボットの話にも行きましょう、国産のYUBI Gripperです。",
+   "part": 3
+  },
+  {
+   "start": 45.372,
+   "end": 50.651,
+   "show": "人の作業データを集めるグローブと、指の構造をそろえたグリッパーのセットなんです。",
+   "part": 3
+  },
+  {
+   "start": 50.901,
+   "end": 54.125,
+   "show": "手の違いをハードで埋める発想が面白いですね。",
+   "part": 3
+  },
+  {
+   "start": 55.175,
+   "end": 60.454,
+   "show": "さらに、ComfyUIのチームが、AIエージェントで3Dゲームを作りました。",
+   "part": 4
+  },
+  {
+   "start": 60.704,
+   "end": 65.565,
+   "show": "キャラの生成担当とゲーム実装担当で、AIを分けたのがポイントです。",
+   "part": 4
+  },
+  {
+   "start": 66.615,
+   "end": 69.339,
+   "show": "最後は電子工作から、Pebble Radioです。",
+   "part": 5
+  },
+  {
+   "start": 69.589,
+   "end": 75.703,
+   "show": "ラズパイZero Wの小さな音楽プレーヤーで、カーネル起動から4.7秒で音が鳴ります。",
+   "part": 5
+  },
+  {
+   "start": 75.953,
+   "end": 79.107,
+   "show": "起動を速くする工夫が、参考になりますよ。",
+   "part": 5
+  },
+  {
+   "start": 80.157,
+   "end": 87.897,
+   "show": "今日の注目は、AngeloとPebble Radio。3Dの自動処理も起動の最適化も、個人開発に応用しやすいです。",
+   "part": 6
+  },
+  {
+   "start": 88.147,
+   "end": 90.709,
+   "show": "ものラジオでした、今日もいい一日を。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.17
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.17,
+   "end": 26.684
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.684,
+   "end": 41.004
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 41.004,
+   "end": 55.175
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 55.175,
+   "end": 66.615
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 66.615,
+   "end": 80.157
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 80.157,
+   "end": 92.759
+  }
+ ],
+ "made_at": "2026-12-24T06:11:43"
+}

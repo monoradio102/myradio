@@ -1,0 +1,326 @@
+{
+ "title": "Electronic Parts 3D Library and OrcaSlicer Fix in the Spotlight",
+ "opening": [
+  {
+   "say": "Good morning, and welcome to Mono Radio. It's Wednesday, December thirtieth.",
+   "show": "Good morning, and welcome to Mono Radio. It's Wednesday, December 30."
+  },
+  {
+   "say": "We've got five stories for you today, so let's jump right in.",
+   "show": "We've got five stories for you today, so let's jump right in."
+  }
+ ],
+ "closing": [
+  {
+   "say": "Today's highlights were a three D library of electronic parts and a fix for Orca Slicer. Useful news for everything from enclosure design to printing.",
+   "show": "Today's highlights: a 3D electronic parts library and an OrcaSlicer fix, useful from enclosure design to printing."
+  },
+  {
+   "say": "That's Mono Radio. See you again tomorrow!",
+   "show": "That's Mono Radio. See you again tomorrow!"
+  }
+ ],
+ "news": [
+  {
+   "label": "Video AI with Sound Goes Public",
+   "points": [
+    "MAGI-2 model weights released",
+    "Generates video and audio together",
+    "Inference needs eight GPUs"
+   ],
+   "details": [
+    "Sand.ai has released the weights and inference code for a video generation model with 482B total and about 27B active parameters.",
+    "From text or reference material, it can generate up to 720p video and 44.1 kHz stereo audio at the same time.",
+    "Standard inference needs eight GPUs with about 240 GB of GPU memory, and commercial use requires separate written permission."
+   ],
+   "lines": [
+    {
+     "say": "First up, video generation A I. Sand A I has released the model weights for MAGI two, which can make video with sound.",
+     "show": "First up, video generation AI. Sand.ai has released the model weights for MAGI-2, which can make video with sound."
+    },
+    {
+     "say": "Making video and audio together is the exciting part, but running it takes eight GPUs!",
+     "show": "Making video and audio together is the exciting part, but running it takes eight GPUs!"
+    }
+   ],
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "link": {
+    "url": "https://huggingface.co/sand-ai/MAGI-2",
+    "title": "sand-ai/MAGI-2 · Hugging Face",
+    "site": "huggingface.co",
+    "description": "Text-to-Video model with 482B parameters. Download, explore files and run it on Hugging Face.",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sand-ai/MAGI-2.png",
+    "icon": null
+   }
+  },
+  {
+   "label": "OrcaSlicer 2.5.5 Fixes Thin Lattices",
+   "points": [
+    "Fixes thin lattice print defect",
+    "Affects four slicers",
+    "Resin use up as much as 82%"
+   ],
+   "details": [
+    "A problem where walls and infill overlapped in some layers when printing thin lattices with Arachne has been fixed.",
+    "Fixes were also proposed for PrusaSlicer, Bambu Studio and CuraEngine, but as of the 29th they had not been adopted.",
+    "In the submitter's tests, material in affected layers rose by 82 percent in OrcaSlicer and dropped by up to 76 percent in Bambu Studio."
+   ],
+   "lines": [
+    {
+     "say": "Next, a slicer update for three D printing. Orca Slicer two point five point five fixes a defect that showed up when printing thin lattices.",
+     "show": "Next, a slicer update for 3D printing. OrcaSlicer 2.5.5 fixes a defect when printing thin lattices."
+    },
+    {
+     "say": "Fixes have been proposed for other popular slicers too, so it will be interesting to see if they spread.",
+     "show": "Fixes have been proposed for other popular slicers too, so it will be interesting to see if they spread."
+    }
+   ],
+   "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.5",
+   "link": {
+    "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.5",
+    "title": "Release OrcaSlicer V2.5.5 Official Release · OrcaSlicer/OrcaSlicer",
+    "site": "GitHub",
+    "description": "What's Changed\nThis is the OrcaSlicer V2.5.5 release, a maintenance update on top of 2.5.4. Thank you to everyone who reported problems with 2.5.4!\nYour own presets are safer: a preset file that fa...",
+    "image": "https://opengraph.githubassets.com/363cfda7d9bc5affb1120badd5cd2610d753af54332bd027f3383a7a4734f959/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.5",
+    "icon": null
+   }
+  },
+  {
+   "label": "PrintBench for Blender",
+   "points": [
+    "Free, MIT-licensed add-on",
+    "Color-codes problem areas",
+    "Repair and batch export too"
+   ],
+   "details": [
+    "PrintBench 0.4.0 was introduced as a free, MIT-licensed Blender add-on.",
+    "It checks thin walls, overhangs and contact surfaces, and color-codes problem areas.",
+    "It also supports comparing print orientations, mesh repair, splitting, material estimates and batch export to STL and 3MF."
+   ],
+   "lines": [
+    {
+     "say": "Now, a Blender add-on. Print Bench is a free add-on that color-codes problems in your model before you print.",
+     "show": "Now, a Blender add-on. PrintBench is a free add-on that color-codes problems in your model before you print."
+    },
+    {
+     "say": "It spots thin walls and overhangs, so it could help cut down on failed prints.",
+     "show": "It spots thin walls and overhangs, so it could help cut down on failed prints."
+    }
+   ],
+   "url": "https://blenderartists.org/t/i-built-a-free-open-source-blender-add-on-to-help-prevent-failed-3d-prints/1662056",
+   "link": {
+    "url": "https://blenderartists.org/t/i-built-a-free-open-source-blender-add-on-to-help-prevent-failed-3d-prints/1662056",
+    "title": "I built a free, open-source Blender add-on to help prevent failed 3D prints",
+    "site": "Blender Artists Community",
+    "description": "The largest forum for Blender 3D artists",
+    "image": "https://blenderartists.org/uploads/default/original/4X/b/2/7/b277e0d1fae7ba105b6d03e603c55efe2f52b59d.png",
+    "icon": "https://blenderartists.org/uploads/default/optimized/4X/4/1/1/4118e510bdd20a6de9184915747bbb92df70e5e1_2_180x180.png"
+   }
+  },
+  {
+   "label": "Japanese Electronic Parts 3D Library",
+   "points": [
+    "Grew to 435 parts in two days",
+    "Mostly Akizuki Denshi items",
+    "Supports STEP, STL and 3MF"
+   ],
+   "details": [
+    "It grew from 216 parts at its December 27 release to 435 in total with version 1.15.0 dated the 29th.",
+    "The library offers electronic part models centered on items sold by Akizuki Denshi.",
+    "Licenses differ depending on where each piece of data comes from. Original models were not measured against real parts, so check dimensions before manufacturing."
+   ],
+   "lines": [
+    {
+     "say": "Next, some C A D news for electronics makers. A Japanese three D library of electronic parts has grown to four hundred thirty-five parts in just two days.",
+     "show": "Next, some CAD news for electronics makers. A Japanese 3D electronic parts library has grown to 435 parts in just two days."
+    },
+    {
+     "say": "You don't have to model every connector and switch from scratch, which makes designing enclosures much easier.",
+     "show": "You don't have to model every connector and switch from scratch, which makes designing enclosures much easier."
+    }
+   ],
+   "url": "https://github.com/sin1n24/electronic-parts-3d/blob/main/README.md",
+   "link": {
+    "url": "https://github.com/sin1n24/electronic-parts-3d/blob/main/README.md",
+    "title": "electronic-parts-3d/README.md at main · sin1n24/electronic-parts-3d",
+    "site": "GitHub",
+    "description": "電子部品 合計435種の3Dデータ (STEP / STL、うちM5Stack公式データ64種)。Free 3D models of electronic parts, drawn from datasheets. Unofficial. CC BY 4.0 (vendor folders have their own licenses) - sin1n24/electronic-parts-3d",
+    "image": "https://opengraph.githubassets.com/050272f96cfb8f1221685c275683fe127c66e1b9b658bb019889a71850dfba54/sin1n24/electronic-parts-3d",
+    "icon": null
+   }
+  },
+  {
+   "label": "One-Dollar XIAO CH32X035",
+   "points": [
+    "One-dollar RISC-V board",
+    "Up to 48 MHz, 18 GPIO pins",
+    "No wireless features"
+   ],
+   "details": [
+    "Seeed Studio announced a small development board built around WCH's CH32X035, priced at one dollar.",
+    "It has 20 KB of SRAM, 62 KB of Flash and USB Full Speed, and supports the Arduino IDE and PlatformIO.",
+    "With the standard bootloader setup, 46 KB of Flash is available for apps, and shipping costs and stock levels are worth checking."
+   ],
+   "lines": [
+    {
+     "say": "Last up, a microcontroller board. Seeed Studio has announced the XIAO C H thirty-two X zero three five, a one dollar risk five board.",
+     "show": "Last up, a microcontroller board. Seeed Studio has announced the XIAO CH32X035, a one-dollar RISC-V board."
+    },
+    {
+     "say": "It's cheap enough that you can try it out for prototypes without a second thought.",
+     "show": "It's cheap enough that you can try it out for prototypes without a second thought."
+    }
+   ],
+   "url": "https://www.seeedstudio.com/blog/2026/12/23/meet-the-seed-studio-xiao-ch32x035-a-risc-v-development-board-for-just-1/",
+   "link": {
+    "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
+    "title": "XIAO CH32X035 - A tiny, one-dollar USB-C RISC-V development board - CNX Software",
+    "site": "CNX Software - Embedded Systems News",
+    "description": "Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V",
+    "image": "https://www.cnx-software.com/wp-content/uploads/2026/12/XIAO-CH32X035.jpg",
+    "icon": "https://www.cnx-software.com/wp-content/uploads/2021/04/cropped-CNX-Software-Square-Logo-Light-Grey-1-192x192.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://www.seeedstudio.com/blog/2026/12/23/meet-the-seed-studio-xiao-ch32x035-a-risc-v-development-board-for-just-1/",
+    "error": "HTTPError",
+    "status": 403
+   }
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-30",
+ "lang": "en",
+ "seconds": 98.89,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.272,
+   "show": "Good morning, and welcome to Mono Radio. It's Wednesday, December 30.",
+   "part": 0
+  },
+  {
+   "start": 5.522,
+   "end": 8.957,
+   "show": "We've got five stories for you today, so let's jump right in.",
+   "part": 0
+  },
+  {
+   "start": 10.007,
+   "end": 17.644,
+   "show": "First up, video generation AI. Sand.ai has released the model weights for MAGI-2, which can make video with sound.",
+   "part": 1
+  },
+  {
+   "start": 17.894,
+   "end": 23.291,
+   "show": "Making video and audio together is the exciting part, but running it takes eight GPUs!",
+   "part": 1
+  },
+  {
+   "start": 24.341,
+   "end": 33.771,
+   "show": "Next, a slicer update for 3D printing. OrcaSlicer 2.5.5 fixes a defect when printing thin lattices.",
+   "part": 2
+  },
+  {
+   "start": 34.021,
+   "end": 39.759,
+   "show": "Fixes have been proposed for other popular slicers too, so it will be interesting to see if they spread.",
+   "part": 2
+  },
+  {
+   "start": 40.809,
+   "end": 47.145,
+   "show": "Now, a Blender add-on. PrintBench is a free add-on that color-codes problems in your model before you print.",
+   "part": 3
+  },
+  {
+   "start": 47.395,
+   "end": 51.726,
+   "show": "It spots thin walls and overhangs, so it could help cut down on failed prints.",
+   "part": 3
+  },
+  {
+   "start": 52.776,
+   "end": 62.739,
+   "show": "Next, some CAD news for electronics makers. A Japanese 3D electronic parts library has grown to 435 parts in just two days.",
+   "part": 4
+  },
+  {
+   "start": 62.989,
+   "end": 69.005,
+   "show": "You don't have to model every connector and switch from scratch, which makes designing enclosures much easier.",
+   "part": 4
+  },
+  {
+   "start": 70.055,
+   "end": 79.228,
+   "show": "Last up, a microcontroller board. Seeed Studio has announced the XIAO CH32X035, a one-dollar RISC-V board.",
+   "part": 5
+  },
+  {
+   "start": 79.478,
+   "end": 83.467,
+   "show": "It's cheap enough that you can try it out for prototypes without a second thought.",
+   "part": 5
+  },
+  {
+   "start": 84.517,
+   "end": 94.011,
+   "show": "Today's highlights: a 3D electronic parts library and an OrcaSlicer fix, useful from enclosure design to printing.",
+   "part": 6
+  },
+  {
+   "start": 94.261,
+   "end": 96.842,
+   "show": "That's Mono Radio. See you again tomorrow!",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 10.007
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.007,
+   "end": 24.341
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 24.341,
+   "end": 40.809
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 40.809,
+   "end": 52.776
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 52.776,
+   "end": 70.055
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 70.055,
+   "end": 84.517
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 84.517,
+   "end": 98.892
+  }
+ ],
+ "made_at": "2026-12-30T06:13:02"
+}

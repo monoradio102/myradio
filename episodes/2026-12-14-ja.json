@@ -1,0 +1,371 @@
+{
+ "title": "マイコンでチェス！TinyPawn登場",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。十二月十四日、月曜日の朝です。",
+   "show": "おはようございます、ものラジオです。12月14日、月曜日の朝です。"
+  },
+  {
+   "say": "今日は五本のニュースをお届けします。",
+   "show": "今日は5本のニュースをお届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ESP8266でチェスAI",
+   "points": [
+    "ESP8266で1手2.82秒",
+    "作業用RAMは36.6KB",
+    "問題評価で正答率77.1%"
+   ],
+   "url": "https://github.com/Xtardy/tinypawn#making-it-fit",
+   "lines": [
+    {
+     "say": "まずはマイコンでチェスをするエーアイ、ティニーポーンです。",
+     "show": "まずはマイコンでチェスをするAI、TinyPawnです。"
+    },
+    {
+     "say": "イーエスピーエイトニーロクロクで、八十八万パラメータのトランスフォーマーが動きます。",
+     "show": "ESP8266で、88万パラメータのTransformerが動きます。"
+    },
+    {
+     "say": "重みを分けて読み込み、ラムを節約したのがポイントです。",
+     "show": "重みを分けて読み込み、RAMを節約したのがポイントです。"
+    }
+   ],
+   "details": [
+    "ESP32-S3では620万パラメータのモデルが約3秒で動きます。",
+    "8ビット量子化した重みをフラッシュから分割して読み出す方式です。",
+    "開発者の1万問のチェス問題評価で、ESP8266版が77.1%を記録しました。"
+   ],
+   "link": {
+    "url": "https://github.com/Xtardy/tinypawn#making-it-fit",
+    "title": "GitHub - Xtardy/tinypawn: Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess",
+    "site": "GitHub",
+    "description": "Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess - Xtardy/tinypawn",
+    "image": "https://repository-images.githubusercontent.com/1493766592/87c1c8b7-6337-44a2-9214-fa3f675192a0",
+    "icon": null
+   }
+  },
+  {
+   "label": "EEVEEのライト別陰影",
+   "points": [
+    "ライトごとに陰影を加工",
+    "Blender 5.3の新機能",
+    "計算段階でトゥーン表現"
+   ],
+   "url": "https://modelingtechnote.com/2026/12/12/eevee-material-lighting-nodes/",
+   "lines": [
+    {
+     "say": "続いてはブレンダー。",
+     "show": "続いてはBlender。"
+    },
+    {
+     "say": "イーヴィーイーイーで、ライトごとに陰影を作れるマテリアルライティングノードの解説が出ました。",
+     "show": "EEVEEで、ライトごとに陰影を作れるMaterial Lighting Nodesの解説が出ました。"
+    },
+    {
+     "say": "トゥーン調の表現を、光の計算段階から作れるそうです。",
+     "show": "トゥーン調の表現を、光の計算段階から作れるそうです。"
+    }
+   ],
+   "details": [
+    "色・影・減衰をライトごとに個別に加工できます。",
+    "開発者による技術解説が公開されました。新機能の初公開ではなく解説の公開です。",
+    "従来のShader to RGBでは合成後の光しか扱えませんでしたが、各ライトの計算段階で加工できます。"
+   ],
+   "link": {
+    "url": "https://modelingtechnote.com/2026/12/12/eevee-material-lighting-nodes/",
+    "title": "Material Lighting Nodes｜BlenderのEEVEEでライトごとにトゥーンの陰影を作れる",
+    "site": "ModelingTechNote",
+    "description": "Blender 5.3でEEVEEに入ったMaterial Lighting Nodesの解説を、開発者のMiguel Pozo Cantón氏が12月11日にBlenderの開発ブログで公開しました。マテリアルがライトの光をどう受けるかをシェーダーノードで組めるので、トゥーン調の陰影をライト1灯ごとに作り分けられます。",
+    "image": "https://modelingtechnote.com/wp-content/uploads/2026/12/featured.webp",
+    "icon": "https://modelingtechnote.com/wp-content/uploads/2026/07/mtn-icon-512-300x300.png"
+   }
+  },
+  {
+   "label": "LEGOで自動スキャン台",
+   "points": [
+    "SG90サーボ2個で制御",
+    "音量信号でシャッター",
+    "32方向×5段階で撮影",
+    "コードはMITで公開"
+   ],
+   "url": "https://github.com/GoHoHa/OpenScan-Bricked#how-it-works",
+   "lines": [
+    {
+     "say": "お次はレゴで作る自動三ディースキャン台、オープンスキャンブリックドです。",
+     "show": "お次はLEGOで作る自動3Dスキャン台、OpenScan-Brickedです。"
+    },
+    {
+     "say": "イーエスピーサンジュウニがスマホのシャッターを切って、ぐるぐる回しながら撮影します。",
+     "show": "ESP32がスマホのシャッターを切って、ぐるぐる回しながら撮影します。"
+    }
+   ],
+   "details": [
+    "対象物の回転と傾きを2個のサーボで制御します。",
+    "ESP32からBluetooth HIDの音量アップ信号を送り、スマートフォンのシャッターを切ります。",
+    "撮影画像はMeshroomなどで3Dモデルへ復元できます。",
+    "MicroPythonのコードがMITライセンスで公開されています。"
+   ],
+   "link": {
+    "url": "https://github.com/GoHoHa/OpenScan-Bricked#how-it-works",
+    "title": "GitHub - GoHoHa/OpenScan-Bricked: A 3D-scanner made with LEGO, ESP32 and Micro Python",
+    "site": "GitHub",
+    "description": "A 3D-scanner made with LEGO, ESP32 and Micro Python - GoHoHa/OpenScan-Bricked",
+    "image": "https://opengraph.githubassets.com/c3b2e6425930c2dd15c3db2054d61fdf08d161c4d3e3bbfb6b261b603ec6bc25/GoHoHa/OpenScan-Bricked",
+    "icon": null
+   }
+  },
+  {
+   "label": "Gemini Transcribe 1公開",
+   "points": [
+    "最大8時間の録音に対応",
+    "録音用とリアルタイム用",
+    "専門用語を1,000語指定",
+    "15分未満なら8人識別"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "lines": [
+    {
+     "say": "エーアイ関連では、グーグルがジェミニトランスクライブワンを公開しました。",
+     "show": "AI関連では、GoogleがGemini Transcribe 1を公開しました。"
+    },
+    {
+     "say": "最大八時間の録音を、九十三言語で文字起こしできます。",
+     "show": "最大8時間の録音を、93言語で文字起こしできます。"
+    },
+    {
+     "say": "専門用語も千語まで指定できます。",
+     "show": "専門用語も1,000語まで指定できます。"
+    }
+   ],
+   "details": [
+    "録音版は日本語を含む93言語に対応し、単語単位のタイムスタンプも付きます。",
+    "2種類の音声認識モデルが公開され、Gemini APIで利用できます。",
+    "両モデルとも最大1,000語の専門用語を指定できます。",
+    "録音版は15分未満の音声で最大8人を識別できます。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "title": "Accurate, robust transcription for real-world audio",
+    "site": "Google",
+    "description": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+    "icon": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+   }
+  },
+  {
+   "label": "富士通のロボット協調OS",
+   "points": [
+    "Kozuchi Physical OS V1.0",
+    "指示をタスクへ分解",
+    "成功率81.3%から98.3%"
+   ],
+   "url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01",
+   "lines": [
+    {
+     "say": "最後は富士通のロボットのニュース。",
+     "show": "最後は富士通のロボットのニュース。"
+    },
+    {
+     "say": "コヅチフィジカルオーエスで、複数のロボットが役割を分担して動きます。",
+     "show": "Kozuchi Physical OSで、複数のロボットが役割を分担して動きます。"
+    },
+    {
+     "say": "協調タスクの成功率は、八十一点三パーセントから九十八点三パーセントに上がったそうです。",
+     "show": "協調タスクの成功率は、81.3%から98.3%に上がったそうです。"
+    }
+   ],
+   "details": [
+    "行動知能、3Dデジタルツインによる空間認識、複数ロボットの役割分担を統合する基盤です。",
+    "自然言語の業務指示をタスクに分け、ロボットの稼働状況を踏まえて作業順序を決めます。",
+    "自社評価の数値で、動作も平均2.4倍に高速化しました。"
+   ],
+   "link": {
+    "url": "https://it.impress.co.jp/articles/-/30092",
+    "title": "富士通、複数ロボットに作業を割り振るフィジカルAI基盤「Fujitsu Kozuchi Physical OS」を開発 | IT Leaders",
+    "site": "IT Leaders",
+    "description": "富士通は2026年12月9日、複数のロボットを協調させて現場の作業をこなすフィジカルAI基盤ソフトウェア「Fujitsu Kozuchi Physical OS」のバージョン1.0（V1.0）を開発したと発表した。同日、トライアルを始めた。自然言語の業務指示をもとに、どのロボットが何をどの順番で実行するかを計画し、各ロボットを動かす。",
+    "image": "https://it.impress.co.jp/mwimgs/7/c/400/img_7c6f41f84513c4fa93a02e1fb7746b3a173985.jpg",
+    "icon": null,
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://global.fujitsu/ja-jp/pr/news/2026/12/09-01",
+    "error": "HTTPError",
+    "status": 429
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ティニーポーン。小さなマイコンでも専用エーアイが動く、その工夫が面白いですね。",
+   "show": "今日の注目は、TinyPawn。小さなマイコンでも専用AIが動く、その工夫が面白いですね。"
+  },
+  {
+   "say": "以上、ものラジオでした。今日も良い一日を。",
+   "show": "以上、ものラジオでした。今日も良い一日を。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-14",
+ "lang": "ja",
+ "seconds": 87.21,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.902,
+   "show": "おはようございます、ものラジオです。12月14日、月曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.152,
+   "end": 8.331,
+   "show": "今日は5本のニュースをお届けします。",
+   "part": 0
+  },
+  {
+   "start": 9.381,
+   "end": 12.616,
+   "show": "まずはマイコンでチェスをするAI、TinyPawnです。",
+   "part": 1
+  },
+  {
+   "start": 12.866,
+   "end": 18.354,
+   "show": "ESP8266で、88万パラメータのTransformerが動きます。",
+   "part": 1
+  },
+  {
+   "start": 18.604,
+   "end": 22.431,
+   "show": "重みを分けて読み込み、RAMを節約したのがポイントです。",
+   "part": 1
+  },
+  {
+   "start": 23.481,
+   "end": 24.754,
+   "show": "続いてはBlender。",
+   "part": 2
+  },
+  {
+   "start": 25.004,
+   "end": 30.701,
+   "show": "EEVEEで、ライトごとに陰影を作れるMaterial Lighting Nodesの解説が出ました。",
+   "part": 2
+  },
+  {
+   "start": 30.951,
+   "end": 35.069,
+   "show": "トゥーン調の表現を、光の計算段階から作れるそうです。",
+   "part": 2
+  },
+  {
+   "start": 36.119,
+   "end": 40.446,
+   "show": "お次はLEGOで作る自動3Dスキャン台、OpenScan-Brickedです。",
+   "part": 3
+  },
+  {
+   "start": 40.696,
+   "end": 45.835,
+   "show": "ESP32がスマホのシャッターを切って、ぐるぐる回しながら撮影します。",
+   "part": 3
+  },
+  {
+   "start": 46.885,
+   "end": 51.502,
+   "show": "AI関連では、GoogleがGemini Transcribe 1を公開しました。",
+   "part": 4
+  },
+  {
+   "start": 51.752,
+   "end": 55.962,
+   "show": "最大8時間の録音を、93言語で文字起こしできます。",
+   "part": 4
+  },
+  {
+   "start": 56.212,
+   "end": 58.565,
+   "show": "専門用語も1,000語まで指定できます。",
+   "part": 4
+  },
+  {
+   "start": 59.615,
+   "end": 61.794,
+   "show": "最後は富士通のロボットのニュース。",
+   "part": 5
+  },
+  {
+   "start": 62.044,
+   "end": 66.684,
+   "show": "Kozuchi Physical OSで、複数のロボットが役割を分担して動きます。",
+   "part": 5
+  },
+  {
+   "start": 66.934,
+   "end": 73.641,
+   "show": "協調タスクの成功率は、81.3%から98.3%に上がったそうです。",
+   "part": 5
+  },
+  {
+   "start": 74.691,
+   "end": 81.607,
+   "show": "今日の注目は、TinyPawn。小さなマイコンでも専用AIが動く、その工夫が面白いですね。",
+   "part": 6
+  },
+  {
+   "start": 81.857,
+   "end": 85.162,
+   "show": "以上、ものラジオでした。今日も良い一日を。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 9.381
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.381,
+   "end": 23.481
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.481,
+   "end": 36.119
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.119,
+   "end": 46.885
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 46.885,
+   "end": 59.615
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.615,
+   "end": 74.691
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 74.691,
+   "end": 87.212
+  }
+ ],
+ "made_at": "2026-12-14T06:12:02"
+}

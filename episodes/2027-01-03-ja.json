@@ -1,0 +1,379 @@
+{
+ "title": "3Dモデルの部分修正AIとA1のペンプロッター化",
+ "opening": [
+  {
+   "say": "おはようございます、ものラジオです。一月三日、日曜日の朝ですね。",
+   "show": "おはようございます、ものラジオです。1月3日、日曜日の朝ですね。"
+  },
+  {
+   "say": "今日は、エーアイと三Dと電子工作の話題を、五本お届けします。",
+   "show": "今日は、AIと3Dと電子工作の話題を、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "TRELLIS.3 発表",
+   "points": [
+    "3.88Bパラメータの3D生成モデル",
+    "指定部分だけ再生成・細部追加",
+    "推論コードはMITライセンス"
+   ],
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "lines": [
+    {
+     "say": "まずはマイクロソフトの三Dモデル生成エーアイ、トレリススリー。",
+     "show": "まずはMicrosoftの3Dモデル生成AI、TRELLIS.3。"
+    },
+    {
+     "say": "指定した部分だけを作り直せるのが面白いところです。",
+     "show": "指定した部分だけを作り直せるのが面白いところです。"
+    },
+    {
+     "say": "まだ研究の公開段階ですけどね。",
+     "show": "まだ研究の公開段階ですけどね。"
+    }
+   ],
+   "details": [
+    "最大8枚の参照画像と文章を利用でき、専用の3D VAEを介さずに最大2048³の形状生成を行います。",
+    "指定部分だけの再生成や細部の追加を研究デモで示しました。",
+    "形状生成用の推論コードが公開されましたが、学習済み重みは承認待ちで、部分編集機能の実装一式も未公開です。"
+   ],
+   "link": {
+    "url": "https://aiweekly.co/alerts/microsoft-trellis3-ships-vae-free-3d-generator-with-mit-code",
+    "title": "Microsoft TRELLIS.3 ships VAE-free 3D generator with MIT code | AI Weekly",
+    "site": "AI Weekly",
+    "description": "The arXiv paper posted on December 30, 2026 gives Microsoft's new 3D model a plain name, TRELLIS.3, and two numbers: 3.88B trainable parameters, plus a…",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-30131-e18eca7d49.png",
+    "icon": "https://aiweekly.co/themes/custom/aiweekly/images/apple-touch-icon.png",
+    "found_by": "search"
+   },
+   "source_link": {
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "title": "TRELLIS.3: A Unified 3D Generation Model for the Agent Era",
+    "site": "microsoft.github.io",
+    "description": "TRELLIS.3: A Unified, VAE-Free 3D Generation Model for the Agent Era.",
+    "image": null,
+    "icon": null
+   }
+  },
+  {
+   "label": "MatDuet 素材生成",
+   "points": [
+    "写真や文章から素材を生成",
+    "LPIPSを9.3〜26.1%低減",
+    "写真利用は別途VideoNeuMat"
+   ],
+   "url": "https://arxiv.org/abs/2612.49288",
+   "lines": [
+    {
+     "say": "続いては、写真から素材を作る技術、マットデュエットです。",
+     "show": "続いては、写真から素材を作る技術、MatDuetです。"
+    },
+    {
+     "say": "木目や金属を、あとから編集できるブレンダーのシェーダーにしてくれます。",
+     "show": "木目や金属を、あとから編集できるBlenderのシェーダーにしてくれます。"
+    },
+    {
+     "say": "コードも公開されました。",
+     "show": "コードも公開されました。"
+    }
+   ],
+   "details": [
+    "写真や文章からプロシージャルマテリアルを作る技術のコードを公開しました。",
+    "従来の最良比較手法に対する、知覚的画像誤差の低減幅です。",
+    "写真から使う場合は別途VideoNeuMatが必要で、生成コードは隔離環境での実行が推奨されます。"
+   ],
+   "link": {
+    "url": "https://arxiv.org/abs/2612.49288",
+    "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+    "site": "arXiv.org",
+    "description": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging p",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "icon": "https://arxiv.org/static/browse/0.3.4/images/icons/apple-touch-icon.png"
+   }
+  },
+  {
+   "label": "A1をペンプロッターに",
+   "points": [
+    "ペン用ホルダーと用紙台を公開",
+    "文字・SVG・PDFを線に変換",
+    "対応機は通常サイズのA1のみ"
+   ],
+   "url": "https://github.com/basicallysource/plotter-adapter#readme",
+   "lines": [
+    {
+     "say": "お次は三Dプリンターの改造ネタ。",
+     "show": "お次は3Dプリンターの改造ネタ。"
+    },
+    {
+     "say": "バンブーラボのエーワンを、ペンプロッターに変えるキットが公開されました。",
+     "show": "Bambu LabのA1を、ペンプロッターに変えるキットが公開されました。"
+    },
+    {
+     "say": "ペンのホルダーは、三Dプリントで作れます。",
+     "show": "ペンのホルダーは、3Dプリントで作れます。"
+    }
+   ],
+   "details": [
+    "印刷された板ばねでペン圧を生み、直径7〜18.5mmのペンに対応します。",
+    "専用ソフトが文字・SVG・PDF書式を描画用の線に変換します。STL・STEPとAIエージェント向け手順も公開されています。",
+    "改良版は未試験で、現時点の対応機は通常サイズのA1のみです。"
+   ],
+   "link": {
+    "url": "https://github.com/basicallysource/plotter-adapter#readme",
+    "title": "GitHub - basicallysource/plotter-adapter: Turn your 3D printer into 2D printer",
+    "site": "GitHub",
+    "description": "Turn your 3D printer into 2D printer. Contribute to basicallysource/plotter-adapter development by creating an account on GitHub.",
+    "image": "https://repository-images.githubusercontent.com/1519956485/22da41c5-24fd-4afb-9172-fff08019d713",
+    "icon": null
+   }
+  },
+  {
+   "label": "NihiPerfCAD 公開",
+   "points": [
+    "18種類の基板と147種類の部品",
+    "表裏配線・DRC・3Dプレビュー",
+    "KiCadやSTL・GLBに出力"
+   ],
+   "url": "https://github.com/nihinihikun/NihiPerfCAD#readme",
+   "lines": [
+    {
+     "say": "電子工作からは、ユニバーサル基板専用のキャド、ニヒニヒパーフキャドです。",
+     "show": "電子工作からは、ユニバーサル基板専用のCAD、NihiPerfCADです。"
+    },
+    {
+     "say": "配線を三Dで確認できて、ライセンスもエムアイティーです。",
+     "show": "配線を3Dで確認できて、ライセンスもMITです。"
+    },
+    {
+     "say": "手はんだの前にミスを見つけられそう。",
+     "show": "手はんだの前にミスを見つけられそう。"
+    }
+   ],
+   "details": [
+    "秋月電子の定番基板を含みます。",
+    "表裏の配線、リアルタイムDRC、3Dプレビューに対応します。",
+    "KiCadのネットリスト入出力や実寸PDF、STL・GLB、部品表の出力ができ、AI自動化向けCLIも備えます。"
+   ],
+   "link": {
+    "url": "https://github.com/nihinihikun/NihiPerfCAD#readme",
+    "title": "GitHub - nihinihikun/NihiPerfCAD: Cross-platform Rust Perfboard / Universal PCB Layout & Wiring CAD (KiCad-style workflow, 3D Viewer, 165 built-in libraries)",
+    "site": "GitHub",
+    "description": "Cross-platform Rust Perfboard / Universal PCB Layout & Wiring CAD (KiCad-style workflow, 3D Viewer, 165 built-in libraries) - nihinihikun/NihiPerfCAD",
+    "image": "https://repository-images.githubusercontent.com/1519140307/37878e91-813e-4a5c-97c6-da0c755f5990",
+    "icon": null
+   }
+  },
+  {
+   "label": "Arcee Neo-Flash",
+   "points": [
+    "中間24層を3回処理",
+    "総426BのNeo-Flash-Base",
+    "推論計算は増え、個人GPUは困難"
+   ],
+   "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+   "lines": [
+    {
+     "say": "最後はアルシーエーアイの、ネオフラッシュベースです。",
+     "show": "最後はArcee AIの、Neo-Flash-Baseです。"
+    },
+    {
+     "say": "中間の層を三回くり返して使い、計算の深さを稼ぐ新型の言語モデルです。",
+     "show": "中間の層を3回くり返して使い、計算の深さを稼ぐ新型の言語モデルです。"
+    },
+    {
+     "say": "個人のジーピーユーで動かすのは、ちょっと難しそう。",
+     "show": "個人のGPUで動かすのは、ちょっと難しそう。"
+    }
+   ],
+   "details": [
+    "48層のうち中間24層を同じ重みで3回処理し、実効96層とします。",
+    "総206BのNeo-Lite-Baseも公開され、Liteは65兆トークンで事前学習されています。",
+    "保存パラメータを増やさず計算の深さを増す手法ですが、総パラメータ規模から個人GPUでの実行は難しいです。"
+   ],
+   "link": {
+    "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+    "title": "Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs",
+    "site": "Arcee AI",
+    "description": "Inside Arcee’s second-gen open base models: 13.2B looped activations, 65T training tokens, 512K context, and custom NVFP4/MXFP8 kernels on GB300 NVL72.",
+    "image": "https://cdn.sanity.io/images/qmhg7q8j/prod/c33ace8896119546f652c63c53b08a123d173c1c-2400x1080.png?rect=172,0,2057,1080&w=1200&h=630&q=80&auto=format",
+    "icon": "https://www.arcee.ai/apple-icon.png?apple-icon.2qxq6mvnubshs.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、トレリススリーと、エーワンのプロッター改造です。",
+   "show": "今日の注目は、TRELLIS.3と、A1のプロッター改造です。"
+  },
+  {
+   "say": "三Dの部分修正と、プリンターの転用、どちらも楽しみですね。ものラジオでした、また明日。",
+   "show": "3Dの部分修正と、プリンターの転用、どちらも楽しみですね。ものラジオでした、また明日。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2027-01-03",
+ "lang": "ja",
+ "seconds": 86.94,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.844,
+   "show": "おはようございます、ものラジオです。1月3日、日曜日の朝ですね。",
+   "part": 0
+  },
+  {
+   "start": 6.094,
+   "end": 10.815,
+   "show": "今日は、AIと3Dと電子工作の話題を、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 11.865,
+   "end": 16.075,
+   "show": "まずはMicrosoftの3Dモデル生成AI、TRELLIS.3。",
+   "part": 1
+  },
+  {
+   "start": 16.325,
+   "end": 19.781,
+   "show": "指定した部分だけを作り直せるのが面白いところです。",
+   "part": 1
+  },
+  {
+   "start": 20.031,
+   "end": 22.465,
+   "show": "まだ研究の公開段階ですけどね。",
+   "part": 1
+  },
+  {
+   "start": 23.515,
+   "end": 27.656,
+   "show": "続いては、写真から素材を作る技術、MatDuetです。",
+   "part": 2
+  },
+  {
+   "start": 27.906,
+   "end": 32.546,
+   "show": "木目や金属を、あとから編集できるBlenderのシェーダーにしてくれます。",
+   "part": 2
+  },
+  {
+   "start": 32.796,
+   "end": 34.417,
+   "show": "コードも公開されました。",
+   "part": 2
+  },
+  {
+   "start": 35.467,
+   "end": 37.924,
+   "show": "お次は3Dプリンターの改造ネタ。",
+   "part": 3
+  },
+  {
+   "start": 38.174,
+   "end": 42.489,
+   "show": "Bambu LabのA1を、ペンプロッターに変えるキットが公開されました。",
+   "part": 3
+  },
+  {
+   "start": 42.739,
+   "end": 45.638,
+   "show": "ペンのホルダーは、3Dプリントで作れます。",
+   "part": 3
+  },
+  {
+   "start": 46.688,
+   "end": 51.816,
+   "show": "電子工作からは、ユニバーサル基板専用のCAD、NihiPerfCADです。",
+   "part": 4
+  },
+  {
+   "start": 52.066,
+   "end": 55.963,
+   "show": "配線を3Dで確認できて、ライセンスもMITです。",
+   "part": 4
+  },
+  {
+   "start": 56.213,
+   "end": 58.531,
+   "show": "手はんだの前にミスを見つけられそう。",
+   "part": 4
+  },
+  {
+   "start": 59.581,
+   "end": 62.607,
+   "show": "最後はArcee AIの、Neo-Flash-Baseです。",
+   "part": 5
+  },
+  {
+   "start": 62.857,
+   "end": 68.507,
+   "show": "中間の層を3回くり返して使い、計算の深さを稼ぐ新型の言語モデルです。",
+   "part": 5
+  },
+  {
+   "start": 68.757,
+   "end": 72.317,
+   "show": "個人のGPUで動かすのは、ちょっと難しそう。",
+   "part": 5
+  },
+  {
+   "start": 73.367,
+   "end": 77.728,
+   "show": "今日の注目は、TRELLIS.3と、A1のプロッター改造です。",
+   "part": 6
+  },
+  {
+   "start": 77.978,
+   "end": 84.894,
+   "show": "3Dの部分修正と、プリンターの転用、どちらも楽しみですね。ものラジオでした、また明日。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.865
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.865,
+   "end": 23.515
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.515,
+   "end": 35.467
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 35.467,
+   "end": 46.688
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 46.688,
+   "end": 59.581
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 59.581,
+   "end": 73.367
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 73.367,
+   "end": 86.944
+  }
+ ],
+ "made_at": "2027-01-03T06:12:25"
+}
